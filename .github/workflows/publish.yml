@@ -2,7 +2,7 @@ name: Update and publish
 
 on:
   schedule:
-    - cron: "23 */2 * * *"   # every two hours; the ads.txt check runs once a day
+    - cron: "41 * * * *"   # every hour; the ads.txt check runs once a day
   workflow_dispatch:
   push:
     branches: [main]

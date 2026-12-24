@@ -1,6 +1,6 @@
 # ProgrammaticAd Hub
 
-The whole of programmaticadhub.com in one repo. GitHub Actions rebuilds it every two hours and GitHub Pages serves it.
+The whole of programmaticadhub.com in one repo. GitHub Actions rebuilds it every hour and GitHub Pages serves it.
 
 | Address | What it is | Where it comes from |
 | --- | --- | --- |

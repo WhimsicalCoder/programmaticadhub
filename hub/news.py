@@ -203,7 +203,7 @@ def write(site, cfg, arts, evs, pubs, weights, now):
         also = f'<p class="also">More: {", ".join(others)}</p>' if others else ""
         main += (f'<article class="st"><div class="src">{h(lead["source"])}, {when(lead["date"])}</div>'
                  f"<h2>{link(lead)}</h2>{also}</article>")
-    main = main or '<p class="empty">No stories yet. The feeds are read every two hours.</p>'
+    main = main or '<p class="empty">No stories yet. The feeds are read every hour.</p>'
 
     names = {p["domain"]: p["name"] for p in pubs}
     week = (now.date() - dt.timedelta(days=6)).isoformat()
