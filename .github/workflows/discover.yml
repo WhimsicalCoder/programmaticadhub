@@ -9,17 +9,44 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: discover
+  cancel-in-progress: true
+
 jobs:
-  find:
+  search:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt tldextract
-      - run: python -m hub.discover
+      - run: python -m hub.discover --shard ${{ matrix.shard }} --of 12 --out part-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.shard }}
+          path: part-${{ matrix.shard }}.json
+
+  merge:
+    needs: search
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt tldextract
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - run: python -m hub.discover --merge parts
       - run: |
           git config user.name "hub-bot"
           git config user.email "hub-bot@users.noreply.github.com"

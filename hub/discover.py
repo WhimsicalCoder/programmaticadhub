@@ -1,4 +1,4 @@
-"""Find the most visited sites that sell programmatic ads: python -m hub.discover --want 5000
+"""Find the most visited sites that sell programmatic ads: see .github/workflows/discover.yml
 
 Candidates are sites in Google's public Chrome usage list (CrUX), most visited group first and
 ordered by Tranco rank inside each group. A site counts when its ads.txt lists at least 5 ad
@@ -7,10 +7,13 @@ import argparse
 import csv
 import gzip
 import io
+import json
+import os
 import re
+import time
 import zipfile
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -45,52 +48,94 @@ def candidates():
     return sorted(((b, tr.get(d, 10**7), d) for d, b in best.items() if not ADULT.search(d)))
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--want", type=int, default=5000)
-    ap.add_argument("--max", type=int, default=90000)
-    a = ap.parse_args()
-    adstxt.TIMEOUT = 8
-    base = Path(__file__).resolve().parent.parent
-    sess = adstxt.session("https://programmaticadhub.com")
-    ad = requests.adapters.HTTPAdapter(pool_connections=300, pool_maxsize=300)
-    sess.mount("https://", ad)
-    cand = candidates()[:a.max]
-
-    def check(c):
+def fetch(sess, domain):
+    """Like adstxt.fetch_ads_txt, but gives up on a site after 15 seconds in all."""
+    end = time.time() + 15
+    err = None
+    for host in (domain, "www." + domain):
+        if time.time() > end:
+            break
         try:
-            recs, err = adstxt.fetch_ads_txt(sess, c[2])
+            with sess.get(f"https://{host}/ads.txt", timeout=(5, 6), stream=True) as r:
+                if r.status_code != 200:
+                    err = err or f"HTTP {r.status_code}"
+                    continue
+                buf = bytearray()
+                for chunk in r.iter_content(8192):
+                    buf += chunk
+                    if len(buf) > 3_000_000 or time.time() > end:
+                        break
         except Exception as e:             # one odd server must not stop the search
-            return c, None, type(e).__name__
-        return c, recs, err
+            err = err or type(e).__name__
+            continue
+        text = bytes(buf).decode("utf-8", "replace")
+        if text.lstrip("\ufeff \r\n\t")[:1] == "<":
+            err = err or "web page instead of a text file"
+            continue
+        recs = adstxt.parse(text)
+        if recs:
+            return recs, None
+        err = err or "no seller lines"
+    return None, err
 
-    found, why, seen, lines = [], Counter(), 0, 0
-    with ThreadPoolExecutor(120) as ex:
-        for i in range(0, len(cand), 2000):
-            for c, recs, err in ex.map(check, cand[i:i + 2000]):
-                seen += 1
-                if not recs:
-                    why[err] += 1
-                    continue
-                partners = {canonical(r[0]) for r in recs}
-                if len(partners) < 5 or len(partners & KNOWN) < 3:
-                    why["too few ad partners"] += 1
-                    continue
-                if len(found) < a.want:
-                    lines += len(recs)
-                    direct = sum(r[2] == "DIRECT" for r in recs)
-                    found.append([c[2], c[0], c[1] if c[1] < 10**7 else "", len(partners), len(recs), direct])
-            print(f"checked {seen}, found {len(found)}, last group top {cand[min(i + 1999, len(cand) - 1)][0]:,}", flush=True)
-            if len(found) >= a.want:
-                break
-    with (base / "data" / "top_sites.csv").open("w", newline="") as f:
+
+def search(shard, of, top, minutes, out):
+    end = time.time() + minutes * 60
+    sess = adstxt.session("https://programmaticadhub.com")
+    sess.mount("https://", requests.adapters.HTTPAdapter(pool_connections=200, pool_maxsize=200))
+    cand = candidates()[:top][shard::of]
+    found, why, done = [], Counter(), 0
+    ex = ThreadPoolExecutor(90)
+    jobs = {ex.submit(fetch, sess, c[2]): c for c in cand}
+    try:
+        for f in as_completed(jobs, timeout=max(1, end - time.time())):
+            c, (recs, err) = jobs[f], f.result()
+            done += 1
+            if not recs:
+                why[err] += 1
+                continue
+            partners = {canonical(r[0]) for r in recs}
+            if len(partners) < 5 or len(partners & KNOWN) < 3:
+                why["too few ad partners"] += 1
+                continue
+            found.append([c[2], c[0], c[1] if c[1] < 10**7 else "", len(partners), len(recs), sum(r[2] == "DIRECT" for r in recs)])
+    except TimeoutError:
+        print("time is up")
+    Path(out).write_text(json.dumps({"found": found, "why": why, "done": done, "of": len(cand)}))
+    print(f"checked {done} of {len(cand)}, found {len(found)}", why.most_common(8), flush=True)
+    os._exit(0)                            # do not wait for stragglers
+
+
+def merge(folder, want):
+    found, why, done, of = [], Counter(), 0, 0
+    for p in Path(folder).rglob("*.json"):
+        d = json.loads(p.read_text())
+        found += d["found"]
+        why.update(d["why"])
+        done += d["done"]
+        of += d["of"]
+    found.sort(key=lambda x: (x[1], x[2] or 10**7))
+    print(f"checked {done} of {of}, found {len(found)}, not used: {why.most_common(12)}")
+    found = found[:want]
+    with (Path(__file__).resolve().parent.parent / "data" / "top_sites.csv").open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["domain", "chrome_top", "tranco_rank", "partners", "lines", "direct_lines"])
         w.writerows(found)
-    print("not used:", why.most_common(12))
-    print("total lines", lines, "groups", Counter(x[1] for x in found))
+    print("kept", len(found), "total lines", sum(x[4] for x in found), "groups", sorted(Counter(x[1] for x in found).items()))
     print("endings", Counter(x[0].rsplit(".", 1)[1] for x in found).most_common(15))
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--shard", type=int, default=0)
+    ap.add_argument("--of", type=int, default=1)
+    ap.add_argument("--top", type=int, default=72000)
+    ap.add_argument("--minutes", type=float, default=20)
+    ap.add_argument("--out", default="part.json")
+    ap.add_argument("--merge")
+    ap.add_argument("--want", type=int, default=5000)
+    a = ap.parse_args()
+    if a.merge:
+        merge(a.merge, a.want)
+    else:
+        search(a.shard, a.of, a.top, a.minutes, a.out)
