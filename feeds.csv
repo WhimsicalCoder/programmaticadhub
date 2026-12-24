@@ -5,15 +5,12 @@ ExchangeWire,https://www.exchangewire.com/feed/,1,
 AdMonsters,https://www.admonsters.com/feed/,1,
 IAB,https://www.iab.com/feed/,0.8,
 IAB Tech Lab,https://iabtechlab.com/feed/,1,
-PPC Land,https://ppc.land/rss/,1,
-Mobile Dev Memo,https://mobiledevmemo.com/feed/,1,
+PPC Land,https://ppc.land/rss/,0.9,ads
 Adweek,https://www.adweek.com/feed/,1,ads
 Ad Age,https://adage.com/arc/outboundfeeds/rss/,1,ads
-MediaPost,https://www.mediapost.com/publications/index.cfm?fa=rss,0.9,ads
+MediaPost,https://feeds.mediapost.com/mediadailynews,0.9,ads
 Marketing Dive,https://www.marketingdive.com/feeds/news/,0.9,ads
 TechCrunch,https://techcrunch.com/feed/,1,ads
 MarTech Series,https://martechseries.com/feed/,0.4,ads
-CMSWire,https://www.cmswire.com/feed/,0.5,ads
-ClickZ,https://www.clickz.com/feed/,0.5,ads
 OOH Today,https://oohtoday.com/feed/,0.7,
-Digital Signage Pulse,https://digitalsignagepulse.com/feed/,0.5,
+Digital Signage Pulse,https://digitalsignagepulse.com/feed/,0.4,

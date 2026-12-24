@@ -36,6 +36,8 @@ def test_group():
 def test_rank():
     front = news.rank(news.group(arts()), {"Digiday": 1.2}, NOW)
     assert front[0][0]["id"] == "a" and front[0][0]["source"] == "Digiday" and front[1][0]["id"] == "c"
+    pair = [[{**arts()[0], "title": t, "text": "", "url": t}] for t in ("Best holiday ads of the year", "DV360 blocks a new DSP feature")]
+    assert "DV360" in news.rank(pair, {}, NOW)[0][0]["title"], "ad tech stories outrank general ad news"
     many = [[{**arts()[0], "url": str(i)}] for i in range(9)]
     assert len(news.rank(many, {}, NOW)) == 4
 

@@ -24,6 +24,11 @@ ADS = re.compile(r"\b(ads?|adtech|advertis\w*|programmatic|ssps?|dsps?|ctv|conne
                  r"retail media|media buy\w*|ad[- ]?tech|attribution|third[- ]party cookies?|privacy sandbox|dooh|"
                  r"trade desk|magnite|pubmatic|criteo|taboola|outbrain|applovin|doubleverify|integral ad science|"
                  r"upfronts?|measurement|curation|identity graph|sell[- ]side|buy[- ]side|publishers?)\b", re.I)
+# Stories about buying, selling and measuring ads through software. These rank above general ad news.
+CORE = re.compile(r"\b(programmatic|ad[- ]?tech|ssps?|dsps?|dv360|openrtb|prebid|header bidding|ads\.txt|sellers\.json|openads|openpath|"
+                  r"supply[- ]path|curation|ad servers?|ad exchanges?|trade desk|magnite|pubmatic|index exchange|openx|criteo|taboola|"
+                  r"applovin|doubleverify|integral ad science|ctv|connected tv|retail media|identity|third[- ]party cookies?|"
+                  r"global privacy control|ad fraud|invalid traffic|viewability|iab tech lab|amazon ads|ad manager|agentic|ai agents|p?dooh)\b", re.I)
 STOP = set("a an and are as at be been but by can could for from has have how in into is it its more new not of on or our out over "
            "says say said than that the their this to up us was we what when where which who why will with you your after amid about "
            "ad ads advertising advertisers marketing marketers media digital brand brands today week year 2026 2027".split())
@@ -134,7 +139,8 @@ def rank(groups, weights, now):
         g = sorted(g, key=lambda a: -weights.get(a["source"], 1))
         age = (now - dt.datetime.fromisoformat(max(a["date"] for a in g))).total_seconds() / 3600
         w = sorted((weights.get(s, 1) for s in {a["source"] for a in g}), reverse=True)
-        out.append((sum(w) * 0.5 ** (age / 20), g))
+        core = 2.2 if any(CORE.search(a["title"]) for a in g) else 1.4 if any(CORE.search(a["text"]) for a in g) else 1
+        out.append((sum(w) * core * 0.5 ** (age / 20), g))
     out.sort(key=lambda x: -x[0])
     front, per = [], Counter()
     for _, g in out:                       # no outlet fills the page on its own
@@ -203,7 +209,7 @@ def write(site, cfg, arts, evs, pubs, weights, now):
     sp = cfg.get("sponsor")
     sponsor = (f'<section><p class="note" style="margin:0 0 6px">Sponsor</p><a class="sp" rel="sponsored noopener" href="{h(sp["url"])}">'
                f'<b>{h(sp["name"])}</b><br>{h(sp["text"])}</a></section>') if sp else ""
-    body = f"""<main><h1 class="front">Ad tech headlines</h1><p class="note" style="margin:0">From {len(weights)} publications, grouped by story. Updated {when(now.isoformat(timespec="seconds"))}.</p>
+    body = f"""<main><h1 class="front">Ad tech headlines</h1><p class="note" style="margin:0">From {len({a['source'] for a in arts})} publications, grouped by story. Updated {when(now.isoformat(timespec="seconds"))}.</p>
 <div class="cols news"><div>{main}</div><aside class="side">{sponsor}
 <section><h2>Ads.txt changes this week</h2>{moves}<p class="note"><a href="{h(root_url(cfg))}/ads-txt-tracker/">See every change</a></p></section>
 <section><h2>Weekly email</h2><p class="note" style="margin:2px 0 12px">Which publishers added or dropped which ad partners.</p>{signup(cfg)}</section>
