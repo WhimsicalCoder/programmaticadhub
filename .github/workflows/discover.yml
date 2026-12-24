@@ -1,0 +1,29 @@
+name: Find top sites
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [hub/discover.py]
+
+permissions:
+  contents: write
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt tldextract
+      - run: python -m hub.discover
+      - run: |
+          git config user.name "hub-bot"
+          git config user.email "hub-bot@users.noreply.github.com"
+          git add data/top_sites.csv
+          git commit -m "List the most visited sites that sell programmatic ads"
+          git pull --rebase
+          git push
