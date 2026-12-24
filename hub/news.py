@@ -14,7 +14,7 @@ import feedparser
 
 from . import adstxt
 from .diff import importance
-from .render import plural, say
+from .render import nice, plural, say
 from .shell import page, root as root_url, signup
 
 KEEP_DAYS, FRONT_HOURS, SAME = 7, 96, 0.34
@@ -27,7 +27,7 @@ ADS = re.compile(r"\b(ads?|adtech|advertis\w*|programmatic|ssps?|dsps?|ctv|conne
 # Stories about buying, selling and measuring ads through software. These rank above general ad news.
 CORE = re.compile(r"\b(programmatic|ad[- ]?tech|ssps?|dsps?|dv360|openrtb|prebid|header bidding|ads\.txt|sellers\.json|openads|openpath|"
                   r"supply[- ]path|curation|ad servers?|ad exchanges?|trade desk|magnite|pubmatic|index exchange|openx|criteo|taboola|"
-                  r"applovin|doubleverify|integral ad science|ctv|connected tv|retail media|identity|third[- ]party cookies?|"
+                  r"applovin|viant|doubleverify|integral ad science|ctv|connected tv|retail media|identity|third[- ]party cookies?|"
                   r"global privacy control|ad fraud|invalid traffic|viewability|iab tech lab|amazon ads|ad manager|p?dooh)\b", re.I)
 STOP = set("a an and are as at be been but by can could for from has have how in into is it its more new not of on or our out over "
            "says say said than that the their this to up us was we what when where which who why will with you your after amid about "
@@ -46,6 +46,11 @@ def canonical_url(u):
     return urlunsplit(("https", p.netloc.lower(), p.path, urlencode(q), ""))
 
 
+def about_ads(title, text):
+    """In the headline, or at least twice in the summary: one passing mention is not enough."""
+    return bool(ADS.search(title) or CORE.search(title)) or len({m.group(0).lower() for m in ADS.finditer(text)}) >= 2
+
+
 def parse_feed(body, feed, now):
     out = []
     for e in feedparser.parse(body).entries[:60]:
@@ -53,7 +58,7 @@ def parse_feed(body, feed, now):
         if not url or not title:
             continue
         text = clean(e.get("summary"))[:400]
-        if feed["filter"] == "ads" and not ADS.search(f"{title} {text}"):
+        if feed["filter"] == "ads" and not about_ads(title, text):
             continue
         t = e.get("published_parsed") or e.get("updated_parsed")
         when = min(dt.datetime.fromtimestamp(calendar.timegm(t), UTC), now) if t else now
@@ -80,8 +85,11 @@ def collect(root, cfg, old, now):
             if prev:                       # keep the first date, so an edited story does not jump back up
                 a["date"] = min(a["date"], prev["date"])
             seen[a["url"]] = a
+    # Saved stories are checked again, so editing feeds.csv takes effect at once.
+    rule = {f["name"]: f["filter"] for f in feeds}
     cut = (now - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    return sorted((a for a in seen.values() if a["date"] >= cut), key=lambda a: a["date"], reverse=True), ok
+    return sorted((a for a in seen.values() if a["date"] >= cut and a["source"] in rule
+                   and (rule[a["source"]] != "ads" or about_ads(a["title"], a["text"]))), key=lambda a: a["date"], reverse=True), ok
 
 
 def words(s):
@@ -151,20 +159,20 @@ def rank(groups, weights, now):
 
 
 CSS = """
-h1.front{font-size:22px;letter-spacing:0;margin:34px 0 2px;max-width:none}
-.news{margin-top:30px}
-.st{padding:18px 0;border-bottom:1px solid var(--line)}
-.st h2{font-size:19px;line-height:1.35;margin:3px 0 0;text-wrap:pretty}
-.st:first-of-type h2{font-size:clamp(25px,3.6vw,34px);line-height:1.18;letter-spacing:-.015em}
-.st h2 a,.new a,.also a{color:var(--ink);text-decoration:none}
-.st h2 a:hover,.new a:hover,.also a:hover{text-decoration:underline;text-decoration-color:var(--violet)}
-.src{font-size:14px;color:var(--dim)}.src b{font-weight:500;color:var(--violet)}
-.also{list-style:none;margin:9px 0 0;padding:0 0 0 14px;border-left:2px solid var(--line);font-size:15px}
-.also li{padding:3px 0}.also a{color:hsl(210 30% 86%)}
-.side>section{margin-bottom:46px}.side h2{font-size:18px}
-.mini{display:grid;grid-template-columns:20px 1fr;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
-.new{list-style:none;margin:8px 0 0;padding:0}.new li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
-.sp{border:1px solid var(--line);border-radius:10px;padding:16px;display:block;color:var(--ink);text-decoration:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+.news{margin-top:14px}
+.st{padding:0 0 20px}
+.src{font-size:14px;color:var(--dim)}
+.st h2{font-size:19px;line-height:1.32;margin:1px 0 0;font-weight:600;text-wrap:pretty}
+.st:first-child h2{font-size:clamp(24px,3.5vw,31px);line-height:1.17;letter-spacing:-.015em}
+.st h2 a,.new a{color:var(--ink);text-decoration:none}.st h2 a:visited,.new a:visited{color:var(--seen)}
+.st h2 a:hover,.new a:hover{text-decoration:underline}
+.also{font-size:14px;color:var(--dim);margin:4px 0 0}
+.side>section{margin-bottom:38px}.side h2{padding-bottom:7px;border-bottom:1px solid var(--line)}
+.mini{display:grid;grid-template-columns:18px 1fr;gap:6px;padding:5px 0;font-size:15px}
+.new{list-style:none;margin:0;padding:0}.new li{padding:8px 0;font-size:15px;line-height:1.38}
+.river{max-width:720px}.river .new li{padding:7px 0;font-size:16px}
+.sp{display:block;color:var(--ink);text-decoration:none;font-size:15px}
 """
 JS = """
 document.querySelectorAll('time').forEach(t=>{const m=Math.max(0,(Date.now()-new Date(t.dateTime))/6e4);
@@ -187,37 +195,56 @@ def write(site, cfg, arts, evs, pubs, weights, now):
     shown = {a["url"] for g in front for a in g}
     main = ""
     for g in front:
-        lead, rest, used = g[0], [], {g[0]["source"]}
-        for a in g[1:]:                    # one line per other outlet
+        lead, others, used = g[0], [], {g[0]["source"]}
+        for a in g[1:]:                    # one link per other outlet
             if a["source"] not in used:
                 used.add(a["source"])
-                rest.append(a)
-        also = "".join(f'<li>{link(a)} <span class="src">{h(a["source"])}</span></li>' for a in rest[:6])
-        main += (f'<article class="st"><div class="src"><b>{h(lead["source"])}</b>, {when(lead["date"])}</div><h2>{link(lead)}</h2>'
-                 + (f'<ul class="also">{also}</ul>' if also else "") + "</article>")
+                others.append(f'<a href="{h(a["url"])}" title="{h(a["title"])}">{h(a["source"])}</a>')
+        also = f'<p class="also">More: {", ".join(others)}</p>' if others else ""
+        main += (f'<article class="st"><div class="src">{h(lead["source"])}, {when(lead["date"])}</div>'
+                 f"<h2>{link(lead)}</h2>{also}</article>")
     main = main or '<p class="empty">No stories yet. The feeds are read every two hours.</p>'
 
     names = {p["domain"]: p["name"] for p in pubs}
     week = (now.date() - dt.timedelta(days=6)).isoformat()
-    top = sorted((e for e in evs if e["date"] >= week), key=importance, reverse=True)[:6]
+    top = sorted((e for e in evs if e["date"] >= week), key=importance, reverse=True)[:5]
     sign = {"new": ("+", "a"), "gone": ("&minus;", "r")}
     moves = "".join('<div class="mini"><span class="g {1}">{0}</span><span>{2}</span></div>'.format(
         *sign.get(e["kind"], ("&plusmn;", "c")), h(say(e, names))) for e in top)
-    moves = moves or f'<p class="note">We check {len(pubs)} publishers every day. No confirmed change in the last 7 days.</p>'
-    newest = "".join(f'<li>{link(a)}<div class="src">{h(a["source"])}, {when(a["date"])}</div></li>'
-                     for a in [a for a in arts if a["url"] not in shown][:12])
+    url = root_url(cfg)
+    if moves:
+        moves = f'<section><h2>Ads.txt changes</h2>{moves}<p class="note"><a href="{h(url)}/ads-txt-tracker/">All changes</a></p></section>'
+
+    def row(a):
+        return f'<li>{link(a)} <span class="src">{h(a["source"])}, {when(a["date"])}</span></li>'
+
+    side, per = [], Counter()
+    for a in arts:
+        if a["url"] not in shown and per[a["source"]] < 3:
+            per[a["source"]] += 1
+            side.append(a)
+    newest = "".join(row(a) for a in side[:10])
     sp = cfg.get("sponsor")
-    sponsor = (f'<section><p class="note" style="margin:0 0 6px">Sponsor</p><a class="sp" rel="sponsored noopener" href="{h(sp["url"])}">'
+    sponsor = (f'<section><h2>Sponsor</h2><a class="sp" rel="sponsored noopener" href="{h(sp["url"])}">'
                f'<b>{h(sp["name"])}</b><br>{h(sp["text"])}</a></section>') if sp else ""
-    body = f"""<main><h1 class="front">Ad tech headlines</h1><p class="note" style="margin:0">From {len({a['source'] for a in arts})} publications, grouped by story. Updated {when(now.isoformat(timespec="seconds"))}.</p>
+    updated = f'<p class="note" style="margin-top:18px">Updated {when(now.isoformat(timespec="seconds"))}</p>'
+    body = f"""<main><h1 class="sr">Top ad tech news</h1>{updated}
 <div class="cols news"><div>{main}</div><aside class="side">{sponsor}
-<section><h2>Ads.txt changes this week</h2>{moves}<p class="note"><a href="{h(root_url(cfg))}/ads-txt-tracker/">See every change</a></p></section>
-<section><h2>Weekly email</h2><p class="note" style="margin:2px 0 12px">Which publishers added or dropped which ad partners.</p>{signup(cfg)}</section>
-{f'<section><h2>More headlines</h2><ul class="new">{newest}</ul></section>' if newest else ''}</aside></div></main>"""
+{f'<section><h2>Latest</h2><ul class="new">{newest}</ul><p class="note"><a href="{h(url)}/latest/">All headlines</a></p></section>' if newest else ''}
+{moves}<section><h2>Weekly email</h2><p class="note" style="margin:8px 0 10px">Which publishers added or dropped which ad partners.</p>{signup(cfg)}</section></aside></div></main>"""
+    by_day = {}
+    for a in arts:
+        by_day.setdefault(a["date"][:10], []).append(a)
+    river = "".join(f'<section class="day"><h3>{nice(d)}</h3><ul class="new">{"".join(row(a) for a in xs)}</ul></section>' for d, xs in by_day.items())
+    (site / "latest").mkdir(parents=True, exist_ok=True)
+    (site / "latest" / "index.html").write_text(page(
+        cfg, f"Latest ad tech headlines | {cfg['hub_name']}", "Every ad tech headline from the last seven days, newest first.", "/latest/",
+        f'<main class="river"><h1>Latest headlines</h1><p class="sub">Every story from the last {KEEP_DAYS} days, newest first.</p>{river}</main><p style="margin:50px 0"></p>',
+        active="latest/", css=CSS, js=JS))
     site.mkdir(parents=True, exist_ok=True)
     (site / "index.html").write_text(page(
-        cfg, f"Ad tech headlines and ads.txt changes | {cfg['hub_name']}",
-        "The day's programmatic and ad tech stories, grouped across publications, with daily ads.txt changes at large publishers.",
+        cfg, f"{cfg['hub_name']}: top ad tech news",
+        "The day's most important programmatic and ad tech stories, gathered from across the trade press.",
         "/", body, active="", css=CSS, js=JS))
     items = "".join(
         f"<item><title>{h(g[0]['title'])}</title><link>{h(g[0]['url'])}</link><guid>{h(g[0]['url'])}</guid>"

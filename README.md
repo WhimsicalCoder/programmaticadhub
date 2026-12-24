@@ -4,9 +4,12 @@ The whole of programmaticadhub.com in one repo. GitHub Actions rebuilds it every
 
 | Address | What it is | Where it comes from |
 | --- | --- | --- |
-| `/` | Ad tech headlines, grouped by story | `feeds.csv`, `hub/news.py` |
+| `/` | Top news, grouped by story | `feeds.csv`, `hub/news.py` |
+| `/latest/` | Every headline from the last 7 days | same |
 | `/ads-txt-tracker/` | Daily ads.txt changes at large publishers | `publishers.csv`, `hub/tracker.py`, `hub/render.py` |
-| `/directory/`, `/tools/...`, `/contact/` | The original site's pages | `app/` (React) |
+| `/contact/` | Contact form | `hub/site.py` |
+
+The directory and the tools (calculators, creative resizer, OpenRTB simulator, supply path inspector) are switched off for now. Their code is kept in `app/` and is not published.
 
 - **Add or remove a news source:** edit `feeds.csv`. `weight` moves an outlet up or down. `filter` set to `ads` keeps only advertising stories.
 - **Add or remove a publisher:** edit `publishers.csv`.
@@ -44,6 +47,5 @@ Signups go to the Buttondown list named in `newsletter_action`. Two ways to send
 
 ```
 pip install -r requirements.txt
-cd app && npm ci && npm run build && cd ..
 python -m hub.site            # or --offline to reuse saved data
 ```

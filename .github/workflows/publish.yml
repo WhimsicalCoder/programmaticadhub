@@ -26,15 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: npm
-          cache-dependency-path: app/package-lock.json
       - run: pip install -r requirements.txt
       - run: python tests/test_tracker.py && python tests/test_news.py
-      - run: npm ci && npm run build
-        working-directory: app
       - run: python -m hub.site
       - name: Save data
         run: |
