@@ -28,7 +28,7 @@ ADS = re.compile(r"\b(ads?|adtech|advertis\w*|programmatic|ssps?|dsps?|ctv|conne
 CORE = re.compile(r"\b(programmatic|ad[- ]?tech|ssps?|dsps?|dv360|openrtb|prebid|header bidding|ads\.txt|sellers\.json|openads|openpath|"
                   r"supply[- ]path|curation|ad servers?|ad exchanges?|trade desk|magnite|pubmatic|index exchange|openx|criteo|taboola|"
                   r"applovin|doubleverify|integral ad science|ctv|connected tv|retail media|identity|third[- ]party cookies?|"
-                  r"global privacy control|ad fraud|invalid traffic|viewability|iab tech lab|amazon ads|ad manager|agentic|ai agents|p?dooh)\b", re.I)
+                  r"global privacy control|ad fraud|invalid traffic|viewability|iab tech lab|amazon ads|ad manager|p?dooh)\b", re.I)
 STOP = set("a an and are as at be been but by can could for from has have how in into is it its more new not of on or our out over "
            "says say said than that the their this to up us was we what when where which who why will with you your after amid about "
            "ad ads advertising advertisers marketing marketers media digital brand brands today week year 2026 2027".split())
