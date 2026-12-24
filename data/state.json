@@ -1,0 +1,603 @@
+{
+ "_checked": "2026-12-24",
+ "abcnews.go.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "accuweather.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "allrecipes.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "apnews.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "arstechnica.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "axios.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "billboard.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "bleacherreport.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "bloomberg.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "bonappetit.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "bostonglobe.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "businessinsider.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "buzzfeed.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "caranddriver.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "cbsnews.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "cbssports.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "chicagotribune.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "cleveland.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "cnbc.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "cnet.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "cnn.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "cosmopolitan.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "dailymail.co.uk": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "dallasnews.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "detroitnews.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "elle.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "engadget.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "eonline.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "espn.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "express.co.uk": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "fandom.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "foodnetwork.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "fool.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "forbes.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "fortune.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "foxnews.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "freep.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "gamespot.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "gizmodo.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "goal.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "healthline.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "hollywoodreporter.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "howtogeek.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "huffpost.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "ign.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "independent.co.uk": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "investopedia.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "kotaku.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "latimes.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "marketwatch.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "miamiherald.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "mirror.co.uk": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "mlive.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "nbcnews.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "newsweek.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "newyorker.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "nj.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "nypost.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "nytimes.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "pcmag.com": {
+  "baseline": null,
+  "error": "HTTP 403",
+  "last_ok": null,
+  "pending": []
+ },
+ "people.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "politico.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "polygon.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "reddit.com": {
+  "baseline": null,
+  "error": "HTTP 403",
+  "last_ok": null,
+  "pending": []
+ },
+ "reuters.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "rollingstone.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "salon.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "sbnation.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "seattletimes.com": {
+  "baseline": null,
+  "error": "HTTP 202",
+  "last_ok": null,
+  "pending": []
+ },
+ "seekingalpha.com": {
+  "baseline": null,
+  "error": "HTTP 404",
+  "last_ok": null,
+  "pending": []
+ },
+ "seriouseats.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "sfgate.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "si.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "slate.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "startribune.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "techcrunch.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "techradar.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "telegraph.co.uk": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "theathletic.com": {
+  "baseline": null,
+  "error": "HTTP 404",
+  "last_ok": null,
+  "pending": []
+ },
+ "theatlantic.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "thedailybeast.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "theguardian.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "thehill.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "thesun.co.uk": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "theverge.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "time.com": {
+  "baseline": null,
+  "error": "HTTP 406",
+  "last_ok": null,
+  "pending": []
+ },
+ "tmz.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "tomsguide.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "usatoday.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "variety.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "verywellhealth.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "vogue.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "vox.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "vulture.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "washingtonpost.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "weather.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "webmd.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "wired.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "wsj.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ },
+ "zdnet.com": {
+  "baseline": "2026-12-24",
+  "error": null,
+  "last_ok": "2026-12-24",
+  "pending": []
+ }
+}
