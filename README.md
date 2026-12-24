@@ -33,11 +33,12 @@ The whole of programmaticadhub.com in one repo. GitHub Actions rebuilds it every
 
 To go back, restore the DNS records you noted.
 
-## Signups
+## Weekly email
 
-`web3forms_key` sends each signup to the inbox behind that key. It does not keep a list or send the weekly email.
-To automate that, use a newsletter service that can send from RSS, give it `/ads-txt-tracker/feed.xml`,
-and put its form address in `newsletter_action`.
+Signups go to the Buttondown list named in `newsletter_action`. Two ways to send:
+
+- **By hand, free up to 100 subscribers:** each Monday, paste the newest file from `data/posts/` into Buttondown and send.
+- **Automatically:** turn on Buttondown's paid RSS-to-email add-on and give it `/ads-txt-tracker/feed.xml`, which gets one item per finished week.
 
 ## Run it locally
 

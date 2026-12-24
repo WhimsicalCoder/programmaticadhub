@@ -56,10 +56,6 @@ td:first-child{overflow-wrap:anywhere;padding-right:10px}
 JS = """const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();let n=0;
 document.querySelectorAll('.day').forEach(d=>{let s=0;d.querySelectorAll('.ev').forEach(e=>{const m=e.dataset.k.includes(t);e.hidden=!m;s+=m});d.hidden=!s;n+=s});
 document.getElementById('none').hidden=n>0})}
-const f=document.querySelector('form[data-ajax]');if(f){f.addEventListener('submit',async e=>{e.preventDefault();const o=document.getElementById('msg'),b=f.querySelector('button');b.disabled=true;
-try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
-if(!r.ok)throw 0;f.reset();o.textContent='You are on the list. The next weekly email will reach you.'}
-catch{o.textContent='That did not go through. Check the address and try again.'}b.disabled=false})}
 """
 
 CONSENT_JS = """(function(){var k='cookie-consent',b=document.getElementById('ck'),v=null;try{v=localStorage.getItem(k)}catch(e){}
@@ -116,14 +112,8 @@ def page(cfg, title, desc, path, body, active="ads-txt-tracker/", feed="/feed.xm
 
 
 def signup(cfg):
-    note = '<p class="note" id="msg" role="status">One email a week, on Monday. Unsubscribe any time.</p>'
+    note = '<p class="note" id="msg" role="status">One email a week, on Monday. Unsubscribe any time. Sent with Buttondown.</p>'
     field = '<input type="email" name="email" required autocomplete="email" placeholder="you@company.com" aria-label="Email address">'
     if cfg.get("newsletter_action"):
-        return f'<form class="sign" method="post" action="{h(cfg["newsletter_action"])}">{field}<button>Get the weekly email</button></form>{note}'
-    if cfg.get("web3forms_key"):
-        return ('<form class="sign" data-ajax method="post" action="https://api.web3forms.com/submit">'
-                f'<input type="hidden" name="access_key" value="{h(cfg["web3forms_key"])}">'
-                f'<input type="hidden" name="subject" value="Weekly email: new signup">'
-                '<input type="checkbox" name="botcheck" hidden tabindex="-1">'
-                f'{field}<button>Get the weekly email</button></form>{note}')
+        return f'<form class="sign" method="post" action="{h(cfg["newsletter_action"])}">{field}<input type="hidden" name="embed" value="1"><button>Get the weekly email</button></form>{note}'
     return f'<p class="note">Follow along by <a href="{h(root(cfg))}/ads-txt-tracker/feed.xml">weekly RSS</a>.</p>'
