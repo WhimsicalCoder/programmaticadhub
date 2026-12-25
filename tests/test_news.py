@@ -46,12 +46,15 @@ def test_feed():
     xml = b"""<rss><channel>
 <item><title>Ads &amp;amp; &lt;b&gt;data&lt;/b&gt;</title><link>http://Example.com/x?utm_source=rss&amp;id=2</link><pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate></item>
 <item><title>Bad link</title><link>javascript:alert(1)</link></item>
-<item><title>A phone review</title><link>https://example.com/phone</link></item>
-<item><title>From the future: programmatic</title><link>https://example.com/f</link><pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate></item></channel></rss>"""
+<item><title>A phone review</title><link>https://example.com/phone</link><pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate></item>
+<item><title>From the future: programmatic</title><link>https://example.com/f</link><pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate></item>
+<item><title>Programmatic, own date style</title><link>https://example.com/o</link><pubDate>Dec 21, 2026 3:55pm</pubDate></item>
+<item><title>Programmatic, no date</title><link>https://example.com/n</link></item></channel></rss>"""
     got = news.parse_feed(xml, {"name": "T", "filter": "ads"}, NOW)
-    assert [(a["title"], a["url"]) for a in got] == [("Ads & data", "https://example.com/x?id=2"), ("From the future: programmatic", "https://example.com/f")], got
+    assert [(a["title"], a["url"]) for a in got] == [("Ads & data", "https://example.com/x?id=2"), ("From the future: programmatic", "https://example.com/f"), ("Programmatic, own date style", "https://example.com/o")], got
+    assert got[2]["date"].startswith("2026-12-21T20:55")
     assert got[1]["date"].startswith("2026-12-24T12:00"), "future dates are pulled back to now"
-    assert len(news.parse_feed(xml, {"name": "T", "filter": ""}, NOW)) == 3
+    assert len(news.parse_feed(xml, {"name": "T", "filter": ""}, NOW)) == 4
 
 
 if __name__ == "__main__":

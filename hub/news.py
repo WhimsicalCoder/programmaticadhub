@@ -11,6 +11,7 @@ from html import escape as h, unescape
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import feedparser
+from dateutil import parser as dateparser
 
 from . import adstxt
 from .diff import digest
@@ -54,8 +55,19 @@ def about_ads(title, text):
     return bool(ADS.search(title) or CORE.search(title)) or len({m.group(0).lower() for m in ADS.finditer(text)}) >= 2
 
 
+def story_date(e):
+    t = e.get("published_parsed") or e.get("updated_parsed")
+    if t:
+        return dt.datetime.fromtimestamp(calendar.timegm(t), UTC)
+    try:                                   # US trade sites that write dates their own way
+        d = dateparser.parse(clean(e.get("published") or e.get("updated")), tzinfos={"ET": -18000, "EST": -18000, "EDT": -14400})
+    except (ValueError, OverflowError, TypeError):
+        return None
+    return (d if d.tzinfo else d.replace(tzinfo=dt.timezone(dt.timedelta(hours=-5)))).astimezone(UTC)
+
+
 def parse_feed(body, feed, now):
-    out = []
+    out, undated = [], []
     for e in feedparser.parse(body).entries[:60]:
         url, title = canonical_url(e.get("link")), clean(e.get("title"))
         if not url or not title:
@@ -63,10 +75,15 @@ def parse_feed(body, feed, now):
         text = clean(e.get("summary"))[:400]
         if feed["filter"] == "ads" and not about_ads(title, text):
             continue
-        t = e.get("published_parsed") or e.get("updated_parsed")
-        when = min(dt.datetime.fromtimestamp(calendar.timegm(t), UTC), now) if t else now
+        t = story_date(e)
+        if not t:                          # without a date an old story would look new
+            undated.append(e.get("published") or e.get("updated") or "none")
+            continue
+        when = min(t, now)
         out.append({"url": url, "title": title[:220], "text": text, "source": feed["name"],
                     "date": when.isoformat(timespec="seconds")})
+    if undated:
+        print(f"  {feed['name']}: {len(undated)} stories skipped, date not understood, for example {undated[0]!r}")
     return out
 
 

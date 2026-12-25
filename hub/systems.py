@@ -19,7 +19,8 @@ NAMES = {
     "loopme.com": "LoopMe", "inmobi.com": "InMobi", "colossusssp.com": "Colossus SSP",
     "richaudience.com": "Rich Audience", "sonobi.com": "Sonobi", "nativo.com": "Nativo",
     "connatix.com": "Connatix", "primis.tech": "Primis", "medianet.com": "Media.net",
-    "facebook.com": "Meta", "liveramp.com": "LiveRamp", "adyoulike.com": "Adyoulike",
+    "xandr.com": "Xandr (Microsoft)", "themediagrid.com": "The MediaGrid", "yieldmo.com": "Yieldmo",
+    "amxrtb.com": "AMX RTB", "facebook.com": "Meta", "liveramp.com": "LiveRamp", "adyoulike.com": "Adyoulike",
 }
 
 
