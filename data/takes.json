@@ -1,0 +1,23 @@
+[
+ {
+  "date": "2026-12-25T06:36:16+00:00",
+  "source": "PPC Land",
+  "title": "Google bars AI agents from DV360 as it tests ads inside its AI answers",
+  "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/",
+  "take": "This is not a ban on AI. It is a ban on software working the DV360 website without Google’s permission. A bot that only logs in to download yesterday’s spend is covered too, and it is your account that can be suspended, not the tool. Before January, list everything that touches your seat through a browser and move it to the API."
+ },
+ {
+  "date": "2026-12-25T06:36:15+00:00",
+  "source": "Digiday",
+  "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+  "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
+  "take": "Walmart now owns the TV (Vizio), a self-serve buying tool (Vibe.co) and the checkout. That is convenient, but it also means the seller is grading its own ads. Before moving budget, ask for a holdout test: how many of those sales would have happened without the ad?"
+ },
+ {
+  "date": "2026-12-25T06:36:14+00:00",
+  "source": "Digiday",
+  "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
+  "url": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/",
+  "take": "The switch is off by default, so don’t expect a cliff. The bigger risk is quieter: Safari already blocks some identity domains, and Apple can change the rules between releases. It even blocked The Trade Desk’s main ad delivery domain by accident. Report Safari on its own line, and if it drops, check the browser before you blame the campaign."
+ }
+]
