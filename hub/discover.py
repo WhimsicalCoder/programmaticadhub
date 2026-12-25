@@ -127,8 +127,8 @@ def merge(folder, want):
     found = found[:want]
     with (Path(__file__).resolve().parent.parent / "data" / "top_sites_us.csv").open("w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["domain", "chrome_top", "tranco_rank", "partners", "lines", "direct_lines"])
-        w.writerows(found)
+        w.writerow(["domain", "us_top", "partners", "lines", "direct_lines"])
+        w.writerows([x[0], x[1], *x[3:]] for x in found)
     print("kept", len(found), "total lines", sum(x[4] for x in found), "groups", sorted(Counter(x[1] for x in found).items()))
     print("endings", Counter(x[0].rsplit(".", 1)[1] for x in found).most_common(15))
 

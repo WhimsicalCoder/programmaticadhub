@@ -15,7 +15,7 @@ a{color:var(--link);text-underline-offset:3px}
 .top a{color:var(--dim);text-decoration:none;font-size:15px;padding:4px 0}.top a:hover{color:var(--ink);text-decoration:underline}
 .top a[aria-current]{color:var(--ink);font-weight:600}
 .top .home{font-weight:600;font-size:21px;letter-spacing:-.01em;color:var(--ink);margin-right:auto}
-.top nav{display:flex;gap:4px 20px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 h1{font-size:clamp(26px,4.4vw,38px);line-height:1.15;letter-spacing:-.018em;font-weight:600;max-width:24ch;margin:38px 0 12px;text-wrap:balance}
 h2{font-size:17px;font-weight:600;margin:0 0 4px}
 .sub{color:var(--dim);max-width:62ch;margin:0 0 22px}
@@ -34,6 +34,7 @@ button{font:600 15px var(--sans);padding:10px 16px;border:1px solid var(--ink);b
 .g{font:600 16px var(--mono);text-align:center}.g.a{color:var(--add)}.g.r{color:var(--rem)}.g.c{color:var(--dim)}
 .tag{font:12px var(--mono);color:var(--dim);white-space:nowrap}
 .ev pre{margin:0 0 12px 28px;padding:10px 12px;background:var(--card);overflow-x:auto;font:13px/1.7 var(--mono)}
+.who{margin:0 0 14px 28px;font-size:14px;color:var(--dim)}
 pre .a{color:var(--add)}pre .r{color:var(--rem)}pre .n{color:var(--dim)}
 table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
 th{font-weight:500;font-size:13px;color:var(--dim);text-align:right;padding:6px 0;border-bottom:1px solid var(--line)}
@@ -62,7 +63,7 @@ CONSENT_JS = """(function(){var k='cookie-consent',b=document.getElementById('ck
 if(!v)b.hidden=false;b.querySelectorAll('button').forEach(function(x){x.onclick=function(){try{localStorage.setItem(k,x.value)}catch(e){}
 if(x.value==='accepted')gtag('consent','update',{analytics_storage:'granted'});b.hidden=true}})})()"""
 
-NAV = [("", "Top news"), ("latest/", "Latest"), ("ads-txt-tracker/", "Ads.txt"), ("contact/", "Contact")]
+NAV = [("", "Top news"), ("latest/", "Latest"), ("ctv/", "CTV"), ("ads-txt-tracker/", "Ads.txt"), ("contact/", "Contact")]
 
 
 def root(cfg):

@@ -2,7 +2,6 @@
 
 Reads the news feeds every time and the ads.txt files once a day, then writes site/."""
 import argparse
-import csv
 import datetime as dt
 import shutil
 from html import escape as h
@@ -43,7 +42,13 @@ def main(argv=None):
     site.mkdir()
     small_pages(site, cfg)
 
-    evs, pubs = tracker.run(root, {**cfg, "site_url": cfg["root_url"] + "/ads-txt-tracker"}, now.date().isoformat(), not a.offline)
+    today = now.date().isoformat()
+    web, ctv = tracker.web_list(root), tracker.ctv_list(root)
+    biggest = "".join(f'<tr><td>{h(p["name"])}</td><td>{p["apps"]}</td><td>{p["grade"]}</td></tr>' for p in ctv[:15])
+    grades = ('<h2 style="margin-top:44px">Companies with the most CTV apps</h2><p class="note" style="margin:0">Grade: how complete and '
+              f'correct the app-ads.txt file is, A+ to F. December 2026.</p><table><thead><tr><th>Company</th><th>Apps</th><th>Grade</th></tr></thead><tbody>{biggest}</tbody></table>')
+    web_evs = tracker.run(root, cfg, tracker.WEB, web, today, not a.offline)
+    ctv_evs = tracker.run(root, cfg, tracker.CTV, ctv, today, not a.offline, grades)
 
     saved = root / "data" / "news.json"
     arts = tracker.load(saved, [])
@@ -51,11 +56,11 @@ def main(argv=None):
         arts, ok = news.collect(root, cfg, arts, now)
         print(f"{ok} feeds read, {len(arts)} stories from the last {news.KEEP_DAYS} days")
         tracker.save(saved, arts)
-    weights = {f["name"]: float(f["weight"]) for f in csv.DictReader((root / "feeds.csv").open(encoding="utf-8"))}
-    news.write(site, cfg, arts, evs, pubs, weights, now)
+    feeds = tracker.rows(root / "feeds.csv")
+    news.write(site, cfg, arts, (web_evs, web), (ctv_evs, ctv), feeds, now)
 
-    paths = ["", "latest/", "ads-txt-tracker/", "contact/",
-             *(f"ads-txt-tracker/week/{p.name}/" for p in sorted((site / "ads-txt-tracker" / "week").glob("*")))]
+    paths = ["", "latest/", "ctv/", "ctv/app-ads-txt/", "ads-txt-tracker/", "contact/",
+             *(f"{t}/week/{p.name}/" for t in ("ads-txt-tracker", "ctv/app-ads-txt") for p in sorted((site / t / "week").glob("*")))]
     (site / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{cfg['root_url']}/{p}</loc></url>\n" for p in paths) + "</urlset>\n")

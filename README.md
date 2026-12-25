@@ -6,13 +6,17 @@ The whole of programmaticadhub.com in one repo. GitHub Actions rebuilds it every
 | --- | --- | --- |
 | `/` | Top news, grouped by story | `feeds.csv`, `hub/news.py` |
 | `/latest/` | Every headline from the last 7 days | same |
-| `/ads-txt-tracker/` | Daily ads.txt changes at large publishers | `publishers.csv`, `hub/tracker.py`, `hub/render.py` |
+| `/ctv/` | CTV advertising news | feeds marked `ctv` in `feeds.csv`, plus CTV headlines from the rest |
+| `/ads-txt-tracker/` | Daily ads.txt changes at the sites Americans visit most | `publishers.csv`, `data/top_sites_us.csv`, `hub/tracker.py` |
+| `/ctv/app-ads-txt/` | Daily app-ads.txt changes at companies with CTV apps | `ctv_publishers.csv`, `hub/tracker.py` |
 | `/contact/` | Contact form | `hub/site.py` |
 
 The directory and the tools (calculators, creative resizer, OpenRTB simulator, supply path inspector) are switched off for now. Their code is kept in `app/` and is not published.
 
 - **Add or remove a news source:** edit `feeds.csv`. `weight` moves an outlet up or down. `filter` set to `ads` keeps only advertising stories.
-- **Add or remove a publisher:** edit `publishers.csv`.
+- **Add or remove a publisher:** edit `publishers.csv` (websites) or `ctv_publishers.csv` (CTV).
+- **Refresh the US site list:** Actions > Find top sites > Run workflow. It takes about 15 minutes.
+- **Hourly timer:** the Cloudflare Worker `hub-timer` starts the update, because GitHub's own schedule is unreliable. Its secret `GITHUB_TOKEN` expires; renew it before then.
 - **Sell the sponsor slot:** in `config.json`, set `"sponsor": {"name": "...", "text": "...", "url": "https://..."}`.
 - **Weekly LinkedIn drafts:** `data/posts/`, one file per finished week.
 

@@ -13,8 +13,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 import feedparser
 
 from . import adstxt
-from .diff import importance
-from .render import nice, plural, say
+from .diff import digest
+from .render import nice, plural, tell
 from .shell import page, root as root_url, signup
 
 KEEP_DAYS, FRONT_HOURS, SAME = 7, 96, 0.34
@@ -29,6 +29,9 @@ CORE = re.compile(r"\b(programmatic|ad[- ]?tech|ssps?|dsps?|dv360|openrtb|prebid
                   r"supply[- ]path|curation|ad servers?|ad exchanges?|trade desk|magnite|pubmatic|index exchange|openx|criteo|taboola|"
                   r"applovin|viant|doubleverify|integral ad science|ctv|connected tv|retail media|identity|third[- ]party cookies?|"
                   r"global privacy control|ad fraud|invalid traffic|viewability|iab tech lab|amazon ads|ad manager|p?dooh)\b", re.I)
+# What belongs on the CTV page. Stories from outlets marked "ctv" in feeds.csv count too.
+CTV = re.compile(r"\b(ctv|connected tvs?|streaming|streamers?|ott|fast channels?|smart tvs?|roku|netflix|hulu|tubi|peacock|paramount\+?|pluto tv|"
+                 r"disney\+?|prime video|hbo max|youtube tv|vizio|samsung ads|lg ads|fubo|sling|xumo|freewheel|innovid|ispot|nielsen|tv ads?|app-ads\.txt)\b", re.I)
 STOP = set("a an and are as at be been but by can could for from has have how in into is it its more new not of on or our out over "
            "says say said than that the their this to up us was we what when where which who why will with you your after amid about "
            "ad ads advertising advertisers marketing marketers media digital brand brands today week year 2026 2027".split())
@@ -189,11 +192,12 @@ def when(iso):
     return f'<time datetime="{iso}">{d.strftime("%b")} {d.day}</time>'
 
 
-def write(site, cfg, arts, evs, pubs, weights, now):
-    cut = (now - dt.timedelta(hours=FRONT_HOURS)).isoformat()
-    front = rank(group([a for a in arts if a["date"] >= cut]), weights, now)[:25]
-    shown = {a["url"] for g in front for a in g}
-    main = ""
+def row(a):
+    return f'<li>{link(a)} <span class="src">{h(a["source"])}, {when(a["date"])}</span></li>'
+
+
+def stories(front):
+    out = ""
     for g in front:
         lead, others, used = g[0], [], {g[0]["source"]}
         for a in g[1:]:                    # one link per other outlet
@@ -201,22 +205,32 @@ def write(site, cfg, arts, evs, pubs, weights, now):
                 used.add(a["source"])
                 others.append(f'<a href="{h(a["url"])}" title="{h(a["title"])}">{h(a["source"])}</a>')
         also = f'<p class="also">More: {", ".join(others)}</p>' if others else ""
-        main += (f'<article class="st"><div class="src">{h(lead["source"])}, {when(lead["date"])}</div>'
-                 f"<h2>{link(lead)}</h2>{also}</article>")
-    main = main or '<p class="empty">No stories yet. The feeds are read every hour.</p>'
+        out += (f'<article class="st"><div class="src">{h(lead["source"])}, {when(lead["date"])}</div>'
+                f"<h2>{link(lead)}</h2>{also}</article>")
+    return out or '<p class="empty">No stories yet. The feeds are read every hour.</p>'
 
+
+def changes_box(cfg, title, evs, pubs, noun, path, now, empty=""):
     names = {p["domain"]: p["name"] for p in pubs}
     week = (now.date() - dt.timedelta(days=6)).isoformat()
-    top = sorted((e for e in evs if e["date"] >= week), key=importance, reverse=True)[:5]
     sign = {"new": ("+", "a"), "gone": ("&minus;", "r")}
-    moves = "".join('<div class="mini"><span class="g {1}">{0}</span><span>{2}</span></div>'.format(
-        *sign.get(e["kind"], ("&plusmn;", "c")), h(say(e, names))) for e in top)
-    url = root_url(cfg)
-    if moves:
-        moves = f'<section><h2>Ads.txt changes</h2>{moves}<p class="note"><a href="{h(url)}/ads-txt-tracker/">All changes</a></p></section>'
+    items = "".join('<div class="mini"><span class="g {1}">{0}</span><span>{2}</span></div>'.format(
+        *sign.get(x["kind"], ("&plusmn;", "c")), h(tell(x, names, noun)))
+        for x in digest([e for e in evs if e["date"] >= week])[:5]) or empty
+    if not items:
+        return ""
+    return f'<section><h2>{title}</h2>{items}<p class="note"><a href="{h(root_url(cfg))}/{path}/">See the tracker</a></p></section>'
 
-    def row(a):
-        return f'<li>{link(a)} <span class="src">{h(a["source"])}, {when(a["date"])}</span></li>'
+
+def write(site, cfg, arts, web, ctv, feeds, now):
+    """web and ctv are (events, publishers) from the two trackers."""
+    weights = {f["name"]: float(f["weight"]) for f in feeds}
+    tv = {f["name"] for f in feeds if f.get("topic") == "ctv"}
+    url = root_url(cfg)
+    cut = (now - dt.timedelta(hours=FRONT_HOURS)).isoformat()
+    front = rank(group([a for a in arts if a["date"] >= cut]), weights, now)[:25]
+    shown = {a["url"] for g in front for a in g}
+    ctv_arts = [a for a in arts if a["source"] in tv or CTV.search(a["title"])]
 
     side, per = [], Counter()
     for a in arts:
@@ -224,14 +238,32 @@ def write(site, cfg, arts, evs, pubs, weights, now):
             per[a["source"]] += 1
             side.append(a)
     newest = "".join(row(a) for a in side[:10])
+    tv_side, per = [], Counter()
+    for a in ctv_arts:
+        if a["url"] not in shown and per[a["source"]] < 2:
+            per[a["source"]] += 1
+            tv_side.append(a)
+    tv_box = (f'<section><h2>CTV</h2><ul class="new">{"".join(row(a) for a in tv_side[:5])}</ul>'
+              f'<p class="note"><a href="{h(url)}/ctv/">All CTV news</a></p></section>') if tv_side else ""
     sp = cfg.get("sponsor")
     sponsor = (f'<section><h2>Sponsor</h2><a class="sp" rel="sponsored noopener" href="{h(sp["url"])}">'
                f'<b>{h(sp["name"])}</b><br>{h(sp["text"])}</a></section>') if sp else ""
     updated = f'<p class="note" style="margin-top:18px">Updated {when(now.isoformat(timespec="seconds"))}</p>'
     body = f"""<main><h1 class="sr">Top ad tech news</h1>{updated}
-<div class="cols news"><div>{main}</div><aside class="side">{sponsor}
+<div class="cols news"><div>{stories(front)}</div><aside class="side">{sponsor}
+{changes_box(cfg, "Ads.txt changes", *web, "site", "ads-txt-tracker", now)}{tv_box}
 {f'<section><h2>Latest</h2><ul class="new">{newest}</ul><p class="note"><a href="{h(url)}/latest/">All headlines</a></p></section>' if newest else ''}
-{moves}<section><h2>Weekly email</h2><p class="note" style="margin:8px 0 10px">Which publishers added or dropped which ad partners.</p>{signup(cfg)}</section></aside></div></main>"""
+<section><h2>Weekly email</h2><p class="note" style="margin:8px 0 10px">Which publishers added or dropped which ad partners.</p>{signup(cfg)}</section></aside></div></main>"""
+
+    tv_front = rank(group(ctv_arts), weights, now)[:30]
+    waiting = '<p class="note" style="margin-top:10px">No confirmed change in the last 7 days.</p>'
+    tv_body = f"""<main><h1>CTV advertising news</h1><p class="sub">Connected TV and streaming ad stories from the last {KEEP_DAYS} days.</p>
+<div class="cols news"><div>{stories(tv_front)}</div><aside class="side">
+{changes_box(cfg, "App-ads.txt changes", *ctv, "app publisher", "ctv/app-ads-txt", now, waiting)}</aside></div></main>"""
+    (site / "ctv").mkdir(parents=True, exist_ok=True)
+    (site / "ctv" / "index.html").write_text(page(
+        cfg, f"CTV advertising news | {cfg['hub_name']}", "Connected TV and streaming ad stories, with daily app-ads.txt changes at CTV app publishers.",
+        "/ctv/", tv_body, active="ctv/", css=CSS, js=JS))
     by_day = {}
     for a in arts:
         by_day.setdefault(a["date"][:10], []).append(a)

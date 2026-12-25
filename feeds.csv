@@ -1,15 +1,27 @@
-name,url,weight,filter
-AdExchanger,https://www.adexchanger.com/feed/,1.2,
-Digiday,https://digiday.com/feed/,1.2,
-ExchangeWire,https://www.exchangewire.com/feed/,1,
-AdMonsters,https://www.admonsters.com/feed/,1,
-IAB,https://www.iab.com/feed/,0.8,
-IAB Tech Lab,https://iabtechlab.com/feed/,1,
-PPC Land,https://ppc.land/rss/,0.9,ads
-Adweek,https://www.adweek.com/feed/,1,ads
-Ad Age,https://adage.com/arc/outboundfeeds/rss/,1,ads
-Marketing Dive,https://www.marketingdive.com/feeds/news/,0.9,ads
-TechCrunch,https://techcrunch.com/feed/,1,ads
-MarTech Series,https://martechseries.com/feed/,0.4,ads
-OOH Today,https://oohtoday.com/feed/,0.7,
-Digital Signage Pulse,https://digitalsignagepulse.com/feed/,0.4,
+name,url,weight,filter,topic
+AdExchanger,https://www.adexchanger.com/feed/,1.2,,
+Digiday,https://digiday.com/feed/,1.2,,
+ExchangeWire,https://www.exchangewire.com/feed/,1,,
+AdMonsters,https://www.admonsters.com/feed/,1,,
+IAB,https://www.iab.com/feed/,0.8,,
+IAB Tech Lab,https://iabtechlab.com/feed/,1,,
+PPC Land,https://ppc.land/rss/,0.9,ads,
+Adweek,https://www.adweek.com/feed/,1,ads,
+Ad Age,https://adage.com/arc/outboundfeeds/rss/,1,ads,
+Marketing Dive,https://www.marketingdive.com/feeds/news/,0.9,ads,
+TechCrunch,https://techcrunch.com/feed/,1,ads,
+MarTech Series,https://martechseries.com/feed/,0.4,ads,
+OOH Today,https://oohtoday.com/feed/,0.7,,
+Digital Signage Pulse,https://digitalsignagepulse.com/feed/,0.4,,
+TV Tech,https://www.tvtechnology.com/feeds.xml,0.8,ads,ctv
+StreamTV Insider,https://www.streamtvinsider.com/rss/xml,1,ads,ctv
+TVREV,https://www.tvrev.com/feed,1,ads,ctv
+VideoWeek,https://videoweek.com/feed/,1,ads,ctv
+Beet.TV,https://www.beet.tv/feed,0.8,ads,ctv
+TVNewsCheck,https://tvnewscheck.com/feed/,0.8,ads,ctv
+The Desk,https://thedesk.net/feed/,0.8,ads,ctv
+Broadband TV News,https://www.broadbandtvnews.com/feed/,0.6,ads,ctv
+Digital TV Europe,https://www.digitaltveurope.com/feed/,0.6,ads,ctv
+Advanced Television,https://www.advanced-television.com/feed/,0.6,ads,ctv
+Cord Cutters News,https://cordcuttersnews.com/feed/,0.5,ads,ctv
+Streaming Media Blog,https://www.streamingmediablog.com/feed,0.8,ads,ctv

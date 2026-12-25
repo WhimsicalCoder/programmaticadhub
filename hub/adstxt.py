@@ -1,6 +1,7 @@
 """Fetch and parse ads.txt, and look up seller names in sellers.json."""
 import json
 import re
+import time
 
 import requests
 
@@ -46,21 +47,35 @@ def parse(text):
     return out
 
 
-def fetch_ads_txt(sess, domain, scheme="https"):
+def fetch_ads_txt(sess, domain, file="ads.txt", scheme="https"):
     """Return (records, error). An empty or HTML file is an error, never 'everything removed'."""
-    err = None
+    end, err = time.time() + 25, None
     for host in (domain, "www." + domain):
-        body, e = get(sess, f"{scheme}://{host}/ads.txt", MAX_TXT)
-        if body is not None:
-            text = body.decode("utf-8", "replace")
-            if text.lstrip("\ufeff \r\n\t")[:1] == "<":
-                e = "web page instead of a text file"
-            else:
-                recs = parse(text)
-                if recs:
-                    return recs, None
-                e = "no seller lines in file"
-        err = err or e
+        if time.time() > end:
+            break
+        try:
+            with sess.get(f"{scheme}://{host}/{file}", timeout=(8, 10), stream=True) as r:
+                if r.status_code != 200:
+                    err = err or f"HTTP {r.status_code}"
+                    continue
+                buf = bytearray()
+                for chunk in r.iter_content(8192):
+                    buf += chunk
+                    if len(buf) > MAX_TXT or time.time() > end:
+                        break
+                else:
+                    text = bytes(buf).decode("utf-8", "replace")
+                    if text.lstrip("\ufeff \r\n\t")[:1] == "<":
+                        err = err or "web page instead of a text file"
+                        continue
+                    recs = parse(text)
+                    if recs:
+                        return recs, None
+                    err = err or "no seller lines in file"
+                    continue
+                err = err or "too slow or too large"   # a cut-off file must never count as removals
+        except Exception as e:             # one odd server must not stop the check
+            err = err or type(e).__name__
     return None, err
 
 

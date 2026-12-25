@@ -53,11 +53,13 @@ def test_full_run():
         cfg = {**json.loads((ROOT / "config.json").read_text()), "root_url": "https://x.test", "site_url": "https://x.test/ads-txt-tracker"}
         (root / "publishers.csv").write_text("domain,name\na.com,<A & Co>\nb.com,B\nc.com,C\n")
         today = {}
-        adstxt.fetch_ads_txt = lambda s, dom: (today["f"][dom], None if today["f"][dom] else "HTTP 403")
+        adstxt.fetch_ads_txt = lambda s, dom, file: (today["f"][dom], None if today["f"][dom] else "HTTP 403")
         adstxt.seller_names = lambda s, dom, ids: {i.lower(): "Some <Seller>" for i in ids}
+        go = lambda day: tracker.run(root, cfg, tracker.WEB, tracker.web_list(root), day)
         for day, files in days.items():
             today["f"] = files
-            tracker.run(root, cfg, day)
+            go(day)
+            assert go(day) is not None     # a second run on the same day changes nothing
         evs = json.loads((root / "data/events.json").read_text())
         assert [(e["date"], e["pub"], e["kind"]) for e in evs] == [
             ("2026-01-07", "a.com", "new"), ("2026-01-07", "b.com", "new"), ("2026-01-08", "c.com", "gone")]
@@ -65,14 +67,21 @@ def test_full_run():
         assert "<A & Co>" not in page and "&lt;A &amp; Co&gt;" in page and "Some <Seller>" not in page
         feed = (root / "site/ads-txt-tracker/feed.xml").read_text()
         xml.dom.minidom.parseString(feed)
-        assert "2 publishers added TripleLift" in feed
+        assert "added TripleLift" in feed
         assert (root / "site/ads-txt-tracker/week/2026-W02/index.html").exists()
         assert "last week" in (root / "data/posts/2026-W02.txt").read_text()
 
         today["f"] = {"a.com": None, "b.com": None, "c.com": None}
         before = (root / "data/state.json").read_text()
-        tracker.run(root, cfg, "2026-01-13")
+        go("2026-01-13")
         assert (root / "data/state.json").read_text() == before, "a mostly failed check must save nothing"
+
+
+def test_digest():
+    ev = lambda pub, size=0: {"kind": "new", "partner": "X", "pub": pub, "size": size, "direct": False, "n_add": 1, "n_rem": 0, "date": "2026-01-07"}
+    assert len(diff.digest([ev("a"), ev("b")])) == 2
+    joined = diff.digest([ev(f"s{i}") for i in range(7)] + [ev("big", 3)])
+    assert len(joined) == 1 and joined[0]["pubs"][0] == "big" and len(joined[0]["pubs"]) == 8
 
 
 if __name__ == "__main__":

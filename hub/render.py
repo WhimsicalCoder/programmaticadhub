@@ -1,13 +1,12 @@
 """Write the ads.txt tracker pages, the weekly feed and a draft post for each finished week."""
 import csv
 import datetime as dt
-from collections import Counter, defaultdict
+from collections import defaultdict
 from email.utils import format_datetime
 from html import escape as h
 
-from .diff import importance, partner_moves
+from .diff import digest, partner_moves
 from .shell import page, signup
-from .systems import canonical
 
 def plural(n, one, many=None):
     return f"{n:,} {one if n == 1 else many or one + 's'}"
@@ -47,16 +46,27 @@ def say(e, names):
     return f"{pub} {' and '.join(bits)} {who} {'line' if n == 1 else 'lines'}"
 
 
-def lead(evs, names):
-    """The most newsworthy fact in a set of events, as a sentence without a full stop."""
-    best = None
-    for who, (gain, loss) in sorted(partner_moves(evs).items()):
-        for n, verb in ((len(gain), "added"), (len(loss), "removed")):
-            if n >= 2 and (best is None or n > best[0]):
-                best = (n, f"{n} publishers {verb} {who} this week")
-    if best:
-        return best[1]
-    return say(max(evs, key=importance), names) if evs else None
+def tell(x, names, noun="site"):
+    """One digest item as a sentence."""
+    if "pubs" in x:
+        return f"{plural(len(x['pubs']), noun)} {'added' if x['kind'] == 'new' else 'removed'} {x['partner']}"
+    return say(x, names)
+
+
+def lead(items, names, noun):
+    return tell(items[0], names, noun) if items else None
+
+
+def item_html(x, names, noun):
+    if "pubs" not in x:
+        return event_html(x, names)
+    glyph, cls = ("+", "a") if x["kind"] == "new" else ("&minus;", "r")
+    shown = [names.get(p, p) for p in x["pubs"][:80]]
+    rest = len(x["pubs"]) - len(shown)
+    tag = f"{x['n_direct']} DIRECT" if x["n_direct"] else "RESELLER"
+    key = h(" ".join([x["partner"], *shown, *x["pubs"]]).lower())
+    return (f'<details class="ev" data-k="{key}"><summary><span class="g {cls}">{glyph}</span><span class="say">{h(tell(x, names, noun))}</span>'
+            f'<span class="tag">{tag}</span></summary><p class="who">{h(", ".join(shown))}{f" and {rest:,} more" if rest else ""}</p></details>')
 
 
 def event_html(e, names):
@@ -86,105 +96,107 @@ def event_html(e, names):
     return f'<details class="ev" data-k="{key}"><summary>{head}</summary><pre>{chr(10).join(rows)}</pre></details>'
 
 
-def feed_html(evs, names):
+def feed_html(evs, names, noun, cap=60):
     days = defaultdict(list)
     for e in evs:
         days[e["date"]].append(e)
-    return "".join(
-        f'<section class="day"><h3>{nice(d)}</h3>'
-        + "".join(event_html(e, names) for e in sorted(days[d], key=importance, reverse=True))
-        + "</section>" for d in sorted(days, reverse=True))
+    out = ""
+    for d in sorted(days, reverse=True):
+        items = digest(days[d])
+        more = f'<p class="note">And {plural(len(items) - cap, "smaller change")} in the CSV file.</p>' if len(items) > cap else ""
+        out += f'<section class="day"><h3>{nice(d)}</h3>{"".join(item_html(x, names, noun) for x in items[:cap])}{more}</section>'
+    return out
 
 
-def post_text(cfg, week, evs, names):
+def post_text(cfg, track, week, w, names):
     """A draft to edit and post by hand."""
-    n_pubs = len({e["pub"] for e in evs})
-    top = sorted((e for e in evs if e["kind"] != "lines"), key=importance, reverse=True)
-    first = lead(evs, names).replace(" this week", " last week")
-    top = [e for e in top if say(e, names) != first][:5]
-    lines = [first + ".", "", f"What else changed in the ads.txt files we track ({plural(n_pubs, 'publisher')} made changes):", ""]
-    lines += [f"- {say(e, names)}{' (DIRECT)' if e['direct'] and e['kind'] in ('new', 'gone') else ''}" for e in top]
-    lines += ["", f"Every line: {cfg['site_url'].rstrip('/')}/week/{week}/"]
+    items = [x for x in w["items"] if x["kind"] != "lines"]
+    lines = [tell((items or w["items"])[0], names, track["noun"]) + " last week.", "",
+             f"What else changed in the {track['file']} files we track ({plural(w['pubs'], track['noun'])} made changes):", ""]
+    lines += [f"- {tell(x, names, track['noun'])}{' (DIRECT)' if x.get('direct') and x['kind'] in ('new', 'gone') else ''}" for x in items[1:6]]
+    lines += ["", f"Every line: {cfg['site_url']}/week/{week}/"]
     return "\n".join(lines) + "\n"
 
 
-def build(docs, posts, cfg, pubs, snapshots, state, evs, today):
-    url = cfg["site_url"].rstrip("/")
+def build(docs, posts, cfg, track, pubs, cover, state, evs, weeks, today, extra=""):
+    url, noun, file = cfg["site_url"], track["noun"], track["file"]
     names = {p["domain"]: p["name"] for p in pubs}
+    web = file == "ads.txt"
     docs.mkdir(parents=True, exist_ok=True)
-    this_week = week_of(today)
-    by_week = defaultdict(list)
-    for e in evs:
-        by_week[week_of(e["date"])].append(e)
+    posts.mkdir(parents=True, exist_ok=True)
 
-    cover, direct = Counter(), Counter()
-    for recs in snapshots.values():
-        cover.update({canonical(r[0]) for r in recs})
-        direct.update({canonical(r[0]) for r in recs if r[2] == "DIRECT"})
     since = (dt.date.fromisoformat(today) - dt.timedelta(days=29)).isoformat()
-    moves = partner_moves([e for e in evs if e["date"] >= since])
-    n = len(snapshots)
-    rows = ""
-    for who, c in sorted(cover.items(), key=lambda x: (-x[1], x[0].lower()))[:25]:
+    moves, n, rows = partner_moves([e for e in evs if e["date"] >= since]), cover["n"], ""
+    for who, c, direct in cover["top"]:
         net = len(moves[who][0]) - len(moves[who][1]) if who in moves else 0
-        chg = f'<span class="up">+{net}</span>' if net > 0 else f'<span class="dn">&minus;{-net}</span>' if net else "0"
+        chg = f'<span class="up">+{net:,}</span>' if net > 0 else f'<span class="dn">&minus;{-net:,}</span>' if net else "0"
         rows += (f'<tr><td>{h(who)}<span class="bar" style="width:{c / n * 100:.0f}%"></span></td>'
-                 f"<td>{c}</td><td>{direct[who]}</td><td>{chg}</td></tr>")
+                 f"<td>{c:,}</td><td>{direct:,}</td><td>{chg}</td></tr>")
 
-    recent = [e for e in evs if e["date"] >= (dt.date.fromisoformat(today) - dt.timedelta(days=13)).isoformat()]
-    headline = lead(by_week.get(this_week, []), names)
-    if not headline and cover:
-        who, c = min(cover.items(), key=lambda x: (-x[1], x[0]))
-        headline = f"{who} is in {c} of the {n} ads.txt files we read"
+    recent = [e for e in evs if e["date"] >= (dt.date.fromisoformat(today) - dt.timedelta(days=6)).isoformat()]
+    headline = lead(digest(recent), names, noun)
+    if headline:
+        headline += " this week"
+    elif cover["top"]:
+        headline = f"{cover['top'][0][0]} is in {cover['top'][0][1]:,} of the {n:,} {file} files we read"
     headline = headline or "Who publishers let sell their ads"
     if recent:
         feed = ('<input id="q" type="search" placeholder="Filter by publisher or ad partner" aria-label="Filter changes">'
-                + feed_html(recent, names) + '<p class="empty" id="none" hidden>No change in the last 14 days matches that.</p>')
+                + feed_html(recent, names, noun) + '<p class="empty" id="none" hidden>No change in the last 7 days matches that.</p>')
     else:
-        feed = ('<p class="empty">No confirmed changes in the last 14 days. A change shows up here once two checks '
+        feed = ('<p class="empty">No confirmed changes in the last 7 days. A change shows up here once two checks '
                 "on different days agree, so the first ones can appear on the third day of tracking.</p>")
-    past = [w for w in sorted(by_week, reverse=True) if w < this_week]
-    weeks = "".join(f'<li><a href="{h(url)}/week/{w}/">Week of {nice(week_range(w)[0])}</a>, {plural(len(by_week[w]), "change")}</li>' for w in past[:12])
+    past = sorted(weeks, reverse=True)
+    links = "".join(f'<li><a href="{h(url)}/week/{w}/">Week of {nice(week_range(w)[0])}</a>, {plural(weeks[w]["changes"], "change")}</li>' for w in past[:12])
     failing = [p for p in pubs if state.get(p["domain"], {}).get("error")]
-    fail = "".join(f"<li>{h(p['name'])}: {h(state[p['domain']]['error'])}</li>" for p in failing)
+    big = sorted(failing, key=lambda p: -p["size"])[:40]
+    fail = "".join(f"<li>{h(p['name'])}: {h(state[p['domain']]['error'])}</li>" for p in big)
+    if len(failing) > len(big):
+        fail += f"<li>and {len(failing) - len(big):,} more</li>"
+    root = h(cfg["root_url"])
+    what = (f"We read the ads.txt files of {len(pubs):,} sites that people in the US visit most"
+            if web else f"We read the app-ads.txt files of {len(pubs):,} companies with CTV apps")
+    other = (f'<a href="{root}/ctv/app-ads-txt/">See CTV apps instead</a>' if web else f'<a href="{root}/ads-txt-tracker/">See websites instead</a>')
+    mixed = "" if web else "<p>One app-ads.txt file can cover many apps, on phones as well as TVs, so a change is not always about CTV.</p>"
     body = f"""<main><h1>{h(headline)}</h1>
-<p class="sub">We read the ads.txt files of {len(pubs)} large publishers every day and report which ad partners were added, removed or relabelled. Last check: {nice(today)}.</p>
-{signup(cfg)}
-<div class="cols"><section><h2>Latest changes</h2>{feed}{f'<h2 style="margin-top:44px">Past weeks</h2><ul>{weeks}</ul>' if weeks else ''}</section>
-<section><h2>Most listed partners</h2><p class="note" style="margin:0">Publishers listing each partner, out of {n} files read.</p>
-<table><thead><tr><th>Partner</th><th>All</th><th>Direct</th><th>30 days</th></tr></thead><tbody>{rows}</tbody></table></section></div>
+<p class="sub">{what}, every day, and report which ad partners were added, removed or relabelled. Last check: {nice(today)}. {other}.</p>
+{signup(cfg) if web else ''}
+<div class="cols"><section><h2>Latest changes</h2>{feed}{f'<h2 style="margin-top:44px">Past weeks</h2><ul>{links}</ul>' if links else ''}</section>
+<section><h2>Most listed partners</h2><p class="note" style="margin:0">Out of {n:,} files read.</p>
+<table><thead><tr><th>Partner</th><th>All</th><th>Direct</th><th>30 days</th></tr></thead><tbody>{rows}</tbody></table>{extra}</section></div>
 <section class="how"><h2>How to read this</h2>
-<p>An ads.txt line says a publisher authorizes that account to sell its ads. It does not prove that ads are running through it, or that a deal started or ended.</p>
+<p>A line in {file} says a publisher authorizes that account to sell its ads. It does not prove that ads are running through it, or that a deal started or ended.</p>{mixed}
 <p>A change counts only after two successful checks on different days show it. If a file cannot be read, we keep the last good copy and report nothing. Domains owned by one company, such as Magnite's, count as one partner.</p>
-<p>Seller names come from each partner's sellers.json where it can be read. <a href="{h(url)}/changes.csv">Download every change as CSV</a> or <a href="{h(url)}/feed.xml">follow the weekly RSS feed</a>.</p>
+<p>Seller names come from each partner's sellers.json where it can be read. <a href="{h(url)}/changes.csv">Download the last 45 days as CSV</a> or <a href="{h(url)}/feed.xml">follow the weekly RSS feed</a>.</p>
 {f'<details><summary>{plural(len(failing), "file")} could not be read in the last check</summary><ul>{fail}</ul></details>' if failing else ''}
 </section></main>"""
+    title = f"Daily ads.txt changes at {len(pubs):,} US sites" if web else f"Daily app-ads.txt changes at {len(pubs):,} CTV app publishers"
     (docs / "index.html").write_text(page(
-        cfg, f"{cfg['site_name']}: daily ads.txt changes at {len(pubs)} publishers",
-        f"Which SSPs and resellers {len(pubs)} large publishers added to or removed from ads.txt, checked every day.", "/", body))
+        cfg, f"{title} | {cfg['hub_name']}", f"Which SSPs and resellers were added to or removed from {file}, checked every day.",
+        "/", body, active=track["active"]))
 
-    items = ""
+    entries = ""
     for w in past:
-        es, (mon, sun) = by_week[w], week_range(w)
-        title = lead(es, names).replace(" this week", "")
+        d, (mon, sun) = weeks[w], week_range(w)
+        head = lead(d["items"], names, noun)
+        text = f"{plural(d['changes'], 'change')} at {plural(d['pubs'], noun)}, {nice(mon)} to {nice(sun)}."
         out = docs / "week" / w
         out.mkdir(parents=True, exist_ok=True)
-        text = f"{plural(len(es), 'change')} at {plural(len({e['pub'] for e in es}), 'publisher')}, {nice(mon)} to {nice(sun)}."
+        more = f'<p class="note">And {plural(d["more"], "smaller change")}.</p>' if d["more"] else ""
         (out / "index.html").write_text(page(
-            cfg, f"{title} | {cfg['site_name']}", text, f"/week/{w}/",
-            f'<main><h1>{h(title)}</h1><p class="sub">{text}</p>{signup(cfg)}'
-            f'<section style="margin:52px 0;max-width:680px"><h2>All changes</h2>{feed_html(es, names)}</section></main>'))
+            cfg, f"{head} | {cfg['hub_name']}", text, f"/week/{w}/",
+            f'<main><h1>{h(head)}</h1><p class="sub">{text}</p>{signup(cfg)}<section style="margin:44px 0;max-width:680px"><h2>All changes</h2>'
+            f'{"".join(item_html(x, names, noun) for x in d["items"])}{more}</section></main>', active=track["active"]))
         draft = posts / f"{w}.txt"
         if not draft.exists():
-            draft.write_text(post_text(cfg, w, es, names))
+            draft.write_text(post_text(cfg, track, w, d, names))
         if w in past[:20]:
-            top = sorted(es, key=importance, reverse=True)[:15]
-            inner = f"<p>{text}</p><ul>" + "".join(f"<li>{h(say(e, names))}</li>" for e in top) + f'</ul><p><a href="{h(url)}/week/{w}/">See every line</a></p>'
+            inner = f"<p>{text}</p><ul>" + "".join(f"<li>{h(tell(x, names, noun))}</li>" for x in d["items"][:15]) + f'</ul><p><a href="{h(url)}/week/{w}/">See every line</a></p>'
             when = format_datetime(dt.datetime.combine(sun + dt.timedelta(days=1), dt.time(12), dt.timezone.utc))
-            items += f"<item><title>{h(title)}</title><link>{h(url)}/week/{w}/</link><guid>{h(url)}/week/{w}/</guid><pubDate>{when}</pubDate><description>{h(inner)}</description></item>\n"
+            entries += f"<item><title>{h(head)}</title><link>{h(url)}/week/{w}/</link><guid>{h(url)}/week/{w}/</guid><pubDate>{when}</pubDate><description>{h(inner)}</description></item>\n"
     (docs / "feed.xml").write_text(
-        f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{h(cfg["site_name"])}</title><link>{h(url)}/</link>'
-        f"<description>Weekly ads.txt changes at large publishers</description>\n{items}</channel></rss>\n")
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{h(cfg["hub_name"])}: weekly {file} changes</title><link>{h(url)}/</link>'
+        f"<description>Weekly {file} changes</description>\n{entries}</channel></rss>\n")
     with (docs / "changes.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["date", "first_seen", "publisher", "kind", "partner", "lines_added", "lines_removed", "summary"])
