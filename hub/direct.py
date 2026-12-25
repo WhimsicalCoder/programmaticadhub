@@ -113,6 +113,30 @@ def main():
                     "manager": meta.get("MANAGERDOMAIN", []), "counts": c, "lines": lines})
     Path(a.out).write_text(json.dumps({"pubs": out, "total": total, "unreadable": bad}, ensure_ascii=False))
     print(total)
+    report(out, books)
+
+
+def report(out, books):
+    """Figures for judging whether the check itself is sound."""
+    by = defaultdict(Counter)
+    for p in out:
+        for v, system, *_ in p["lines"]:
+            by[system][v] += 1
+    print("SYSTEMS system | found in sellers.json | unknown other intermediary")
+    for system, c in sorted(by.items(), key=lambda x: -sum(x[1].values()))[:45]:
+        print("SYS", system, len(books.get(system) or []), c["unknown"], c["other"], c["intermediary"])
+    size = sorted(out, key=lambda p: -sum(p["counts"].values()))
+    print("SIZES", [sum(p["counts"].values()) for p in size][:12], "median", sum(size[len(size) // 2]["counts"].values()))
+    share = sorted(p["counts"]["unknown"] / max(1, sum(p["counts"].values())) for p in out)
+    print("UNKNOWN share per file: quartiles", [round(share[int(len(share) * q)], 2) for q in (.25, .5, .75)])
+    for d in ("tubitv.com", "samsungtvplus.com", "vizio.com", "hulu.com", "pluto.tv", "foxsports.com", "cbsnews.com", "newson.us", "philo.com", "fubo.tv", "plex.tv", "haystack.tv"):
+        for p in out:
+            if p["domain"] == d:
+                print("PUB", d, dict(p["counts"]), "owner", p["owner"], "manager", p["manager"][:3])
+                for v in ("intermediary", "other", "unknown"):
+                    print("   ", v, [x[1:] for x in p["lines"] if x[0] == v][:5])
+    who = Counter((x[1], x[2], x[5] or x[4], x[0]) for p in out for x in p["lines"] if x[0] != "unknown")
+    print("ACCOUNTS", who.most_common(25))
 
 
 if __name__ == "__main__":
