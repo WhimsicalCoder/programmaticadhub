@@ -5,5 +5,6 @@
   "newsletter_action": "https://buttondown.com/api/emails/embed-subscribe/programmaticAd",
   "ga_id": "G-J9WM6GEJ8K",
   "sponsor": null,
-  "contact_key": "fd230017-8363-411b-855c-6be2081a6adc"
+  "contact_key": "fd230017-8363-411b-855c-6be2081a6adc",
+  "show_tracker": false
 }

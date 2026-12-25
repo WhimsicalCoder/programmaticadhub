@@ -94,6 +94,18 @@ def test_direct():
     assert adstxt.variables("OWNERDOMAIN=a.com\nownerdomain = B.com # x\n#MANAGERDOMAIN=c.com") == {"OWNERDOMAIN": ["a.com", "b.com"]}
 
 
+def test_clear_cases():
+    from hub import claims, direct
+    line = lambda i, dom, name: ["intermediary", "openx.com", i, "INTERMEDIARY", dom, name]
+    lines = [line("1", "net.com", "Net <b>"), line("2", "google.com", "X"), line("3", "lgads.tv", "LG"), line("4", "openx.com", "OpenX"),
+             line("5", "pub.com", "Pub (via Google EB)"), ["other", "openx.com", "6", "PUBLISHER", "z.com", "Z"]]
+    pub = lambda d: {"domain": d, "name": d, "apps": 1, "owner": [d], "manager": [], "counts": {"match": 30, "intermediary": 5, "other": 1}, "lines": lines, "accounts": 36}
+    usable, pubs = direct.clear_cases([pub("lgchannels.com"), pub("lg.com")], {"openx.com": dict.fromkeys("123456"), "bad.com": None}, {"openx.com": set("123456"), "bad.com": {"1"}})
+    assert usable == {"openx.com"} and len(pubs) == 1 and pubs[0]["same"] == ["lg.com"], pubs
+    assert [r[1] for r in pubs[0]["rows"]] == ["1"], "only the outside intermediary counts"
+    assert "&lt;b&gt;" in claims.company(pubs[0]) and "1 of 36" in claims.company(pubs[0])
+
+
 def test_lists():
     assert len(tracker.web_list(ROOT)) > 1000 and len(tracker.ctv_list(ROOT)) > 100, "a site list was emptied"
 

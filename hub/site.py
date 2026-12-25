@@ -8,7 +8,7 @@ from html import escape as h
 from pathlib import Path
 from urllib.parse import urlparse
 
-from . import news, shell, tracker
+from . import claims, news, shell, tracker
 from .shell import page
 
 def small_pages(site, cfg):
@@ -42,10 +42,16 @@ def main(argv=None):
     site.mkdir()
     # Approved takes only: a take goes live when it is added to data/takes.json.
     takes = sorted(tracker.load(root / "data" / "takes.json", []), key=lambda t: t["date"], reverse=True)
-    shell.NAV = [x for x in shell.NAV if x[0] != "buyers-take/"]
+    shell.NAV = [x for x in shell.NAV if x[0] not in ("buyers-take/", "direct-or-not/")]
     if takes:
         shell.NAV.insert(1, ("buyers-take/", "Buyer\u2019s take"))
+    direct = tracker.load(root / "data" / "ctv" / "direct.json", None)
+    if direct:
+        shell.NAV.insert(-1, ("direct-or-not/", "DIRECT or not"))
+    if not cfg.get("show_tracker", True):          # the check goes on every day, only the links are hidden
+        shell.NAV = [x for x in shell.NAV if x[0] != "ads-txt-tracker/"]
     small_pages(site, cfg)
+    claims.write(site, cfg, direct)
 
     today = now.date().isoformat()
     web, ctv = tracker.web_list(root), tracker.ctv_list(root)
@@ -62,9 +68,9 @@ def main(argv=None):
         print(f"{ok} feeds read, {len(arts)} stories from the last {news.KEEP_DAYS} days")
         tracker.save(saved, arts)
     feeds = tracker.rows(root / "feeds.csv")
-    news.write(site, cfg, arts, (web_evs, web), (ctv_evs, ctv), feeds, now, takes)
+    news.write(site, cfg, arts, (web_evs, web), (ctv_evs, ctv), feeds, now, takes, direct)
 
-    paths = ["", *(["buyers-take/"] if takes else []), "latest/", "ctv/", "ctv/app-ads-txt/", "ads-txt-tracker/", "contact/",
+    paths = ["", *(["buyers-take/"] if takes else []), *(["direct-or-not/"] if direct else []), "latest/", "ctv/", "ctv/app-ads-txt/", "ads-txt-tracker/", "contact/",
              *(f"{t}/week/{p.name}/" for t in ("ads-txt-tracker", "ctv/app-ads-txt") for p in sorted((site / t / "week").glob("*")))]
     (site / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

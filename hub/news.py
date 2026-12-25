@@ -15,6 +15,7 @@ from dateutil import parser as dateparser
 
 from . import adstxt
 from .diff import digest
+from . import claims
 from .render import nice, plural, tell
 from .shell import page, root as root_url, signup
 
@@ -260,6 +261,8 @@ def takes_page(site, cfg, takes):
 
 
 def changes_box(cfg, title, evs, pubs, noun, path, now, empty=""):
+    if not cfg.get("show_tracker", True):
+        return ""
     names = {p["domain"]: p["name"] for p in pubs}
     week = (now.date() - dt.timedelta(days=6)).isoformat()
     sign = {"new": ("+", "a"), "gone": ("&minus;", "r")}
@@ -271,7 +274,7 @@ def changes_box(cfg, title, evs, pubs, noun, path, now, empty=""):
     return f'<section><h2>{title}</h2>{items}<p class="note"><a href="{h(root_url(cfg))}/{path}/">See the tracker</a></p></section>'
 
 
-def write(site, cfg, arts, web, ctv, feeds, now, takes=()):
+def write(site, cfg, arts, web, ctv, feeds, now, takes=(), direct=None):
     """web and ctv are (events, publishers) from the two trackers."""
     weights = {f["name"]: float(f["weight"]) for f in feeds}
     tv = {f["name"] for f in feeds if f.get("topic") == "ctv"}
@@ -299,7 +302,7 @@ def write(site, cfg, arts, web, ctv, feeds, now, takes=()):
                f'<b>{h(sp["name"])}</b><br>{h(sp["text"])}</a></section>') if sp else ""
     updated = f'<p class="note" style="margin-top:18px">Updated {when(now.isoformat(timespec="seconds"))}</p>'
     body = f"""<main><h1 class="sr">Top ad tech news</h1>{updated}
-<div class="cols news"><div>{stories(front)}</div><aside class="side">{takes_box(cfg, takes, now)}{sponsor}
+<div class="cols news"><div>{stories(front)}</div><aside class="side">{takes_box(cfg, takes, now)}{claims.box(cfg, direct)}{sponsor}
 {changes_box(cfg, "Ads.txt changes", *web, "site", "ads-txt-tracker", now)}{tv_box}
 {f'<section><h2>Latest</h2><ul class="new">{newest}</ul><p class="note"><a href="{h(url)}/latest/">All headlines</a></p></section>' if newest else ''}
 <section><h2>Weekly email</h2><p class="note" style="margin:8px 0 10px">Which publishers added or dropped which ad partners.</p>{signup(cfg)}</section></aside></div></main>"""
@@ -307,7 +310,7 @@ def write(site, cfg, arts, web, ctv, feeds, now, takes=()):
     tv_front = rank(group(ctv_arts), weights, now)[:30]
     waiting = '<p class="note" style="margin-top:10px">No confirmed change in the last 7 days.</p>'
     tv_body = f"""<main><h1>CTV advertising news</h1><p class="sub">Connected TV and streaming ad stories from the last {KEEP_DAYS} days.</p>
-<div class="cols news"><div>{stories(tv_front)}</div><aside class="side">
+<div class="cols news"><div>{stories(tv_front)}</div><aside class="side">{claims.box(cfg, direct, 8)}
 {changes_box(cfg, "App-ads.txt changes", *ctv, "app publisher", "ctv/app-ads-txt", now, waiting)}</aside></div></main>"""
     takes_page(site, cfg, takes)
     (site / "ctv").mkdir(parents=True, exist_ok=True)

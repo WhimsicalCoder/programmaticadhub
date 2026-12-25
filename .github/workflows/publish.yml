@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
   pages: write
   id-token: write
 
@@ -37,6 +38,14 @@ jobs:
           git diff --cached --quiet || git commit -m "Update data $(date -u +'%F %H:%M')"
           git pull --rebase
           git push
+      - name: Start the weekly DIRECT check when it is due
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Early Monday, or any day at the same hour if Monday's check failed.
+          if [ "$(date -u +%H)" = "09" ] && python -m hub.direct due; then gh workflow run direct.yml; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

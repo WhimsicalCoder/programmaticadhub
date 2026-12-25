@@ -57,3 +57,9 @@ python -m hub.site            # or --offline to reuse saved data
 ## Buyer's take
 
 Short comments on a few headlines. They live in `data/takes.json`, newest day shown on the front page for up to four days, all of them at `/buyers-take/`. Each entry has `date`, `source`, `title`, `url` and `take`. Only add a take after a person has read and approved it: whatever is in the file goes live. With no takes, the column and its menu link are hidden.
+
+## DIRECT or not?
+
+`python -m hub.direct ctv` compares the DIRECT lines of the CTV companies' app-ads.txt files with every SSP's sellers.json and saves `data/ctv/direct.json`. `hub/claims.py` turns that into `/direct-or-not/`. The hourly job starts the check once a week, on Monday. A check that reads far fewer files than the last one is not saved. `FAMILIES` in `hub/direct.py` lists companies with one owner: add to it when a sister company is reported as an intermediary. Never word a mismatch as fraud.
+
+`"show_tracker": false` in `config.json` hides the links to the ads.txt tracker. The daily check goes on. Set it to `true` to bring the links back.

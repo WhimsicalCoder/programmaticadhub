@@ -1,4 +1,4 @@
-"""Check DIRECT claims: does the SSP's own sellers.json agree? python -m hub.direct ctv --out direct.json
+"""Check DIRECT claims: does the SSP's own sellers.json agree? python -m hub.direct ctv
 
 For every DIRECT line the SSP's file gives one of these answers:
   match          the account belongs to this publisher (same owner domain, or the same company name)
@@ -8,10 +8,9 @@ For every DIRECT line the SSP's file gives one of these answers:
   unknown        the SSP does not list the account
   unchecked      the SSP has no readable sellers.json"""
 import argparse
-import base64
+import datetime as dt
 import json
 import re
-import zlib
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -69,10 +68,14 @@ def judge(rec, book, owners, names):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["ctv", "web"])
-    ap.add_argument("--out", default="direct.json")
+    ap.add_argument("what", choices=["ctv", "web", "due"])
+    ap.add_argument("--out", default="data/ctv/direct.json")
     a = ap.parse_args()
     base = Path(__file__).resolve().parent.parent
+    if a.what == "due":                    # exit code 0 when this week has no check yet
+        day = dt.datetime.now(dt.timezone.utc).date()
+        monday = (day - dt.timedelta(days=day.weekday())).isoformat()
+        raise SystemExit(0 if tracker.load(Path(a.out), {}).get("date", "") < monday else 1)
     track, pubs = (tracker.CTV, tracker.ctv_list(base)) if a.what == "ctv" else (tracker.WEB, tracker.web_list(base))
     sess = adstxt.session("https://programmaticadhub.com")
 
@@ -103,49 +106,93 @@ def main():
     for p, recs, meta in got:
         owners = {root(p["domain"]), *(root(x) for x in meta.get("OWNERDOMAIN", []))} - {None}
         names = {brand(p["name"]), brand(root(p["domain"]).split(".")[0])} - {""}
-        c, lines = Counter(), []
+        c, lines, accounts = Counter(), [], set()
         for r in sorted(recs):
             if r[2] == "DIRECT":
+                accounts.add((canonical(r[0]), r[1].lower()))
                 v, s = judge(r, books[r[0]], owners, names)
                 c[v] += 1
                 if v in ("intermediary", "other", "unknown"):
                     lines.append([v, r[0], r[1], *(s[:3] if s else (None, None, None))])
         total.update(c)
         out.append({"domain": p["domain"], "name": p["name"], "apps": p.get("apps"), "owner": sorted(owners),
-                    "manager": meta.get("MANAGERDOMAIN", []), "counts": c, "lines": lines})
-    Path(a.out).write_text(json.dumps({"pubs": out, "total": total, "unreadable": bad}, ensure_ascii=False))
+                    "manager": meta.get("MANAGERDOMAIN", []), "counts": c, "lines": lines, "accounts": len(accounts)})
     print(total)
-    usable, pubs2, rows = clear_cases(out, books, want)
-    print("USABLE", len(usable), "of", len(want), "ad systems")
-    pack = base64.b64encode(zlib.compress(json.dumps([pubs2, rows], ensure_ascii=False).encode(), 9)).decode()
-    for i in range(0, len(pack), 3000):
-        print("PACK", pack[i:i + 3000])
+    usable, pubs = clear_cases(out, books, want)
+    old = tracker.load(Path(a.out), {})
+    if len(out) < 0.7 * old.get("files", 0) or len(usable) < 0.7 * old.get("systems", 0):
+        raise SystemExit(f"Not saved: only {len(out)} files and {len(usable)} ad systems could be read, last time {old['files']} and {old['systems']}")
+    flagged = sum(len(p["rows"]) for p in pubs)
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    now = {"date": today, "files": len(out), "different": len(pubs), "with": sum(bool(p["rows"]) for p in pubs),
+           "accounts": sum(p["accounts"] for p in pubs), "flagged": flagged}
+    print(now, len(usable), "of", len(want), "ad systems usable")
+    for p in sorted(pubs, key=lambda p: -len(p["rows"]))[:12]:
+        print("  ", p["domain"], len(p["rows"]), "of", p["accounts"])
+    history = [h for h in old.get("history", []) if h["date"] != today] + [now]
+    tracker.save(Path(a.out), {**now, "systems": len(usable), "systems_all": len(want), "pubs": pubs, "history": history[-60:]})
 
 
-def google_bidding(s):
-    """Accounts an SSP opens for Google's Open Bidding or Exchange Bidding. They are always intermediaries, by design."""
-    return s[1] == "google.com" or bool(re.search(r"\b(EB|OB|open bidding|exchange bidding|EBDA)\b", s[2] or ""))
+# Companies with one owner. An account of a sister company is not a middleman.
+FAMILIES = [x.split() for x in (
+    "lgchannels.com lgads.tv lg.com",
+    "samsungtvplus.com samsung.com samsungads.com",
+    "scripps.com courttv.com scrippsnews.com 10news.com wrtv.com tablotv.com ionplus.com",
+    "disney.com disneyplus.com espn.com hulu.com abc7.com 6abc.com abcnews.com go.com abc.com",
+    "nbcuni.com nbc.com nbcnews.com nbcsports.com bravotv.com peacocktv.com telemundo.com cnbc.com oxygen.com xfinity.com comcast.com freewheel.tv sky.com xumo.com msnbc.com",
+    "wbd.com warnermedia.com cnn.com tbs.com adultswim.com foodnetwork.com hgtv.com discovery.com hbomax.com max.com",
+    "fox.com foxnews.com foxbusiness.com foxsports.com foxlocal.com tubitv.com tubi.tv",
+    "paramount.com paramountplus.com pluto.tv cbsnews.com cbssports.com cbs.com",
+    "aetv.com mylifetime.com history.com aenetworks.com",
+    "vix.com univision.com univisionnow.com televisaunivision.com",
+    "vizio.com walmart.com vibe.co",
+    "sling.com dish.com dishnetwork.com",
+    "nexstar.tv abc27.com newsnationnow.com cwtv.com wvnstv.com lkqd.net lkqd.com",
+    "sinclair.com sbgi.net tennischannel.com newson.us compulse.com",
+    "streamtwc.com weather.com localnow.com entertainmentstudios.com allenmedia.tv",
+    "bell.ca tsn.ca crave.ca bellmedia.ca", "rogers.com sportsnet.ca rogerssportsandmedia.com",
+    "victoryplus.com aparentmedia.com", "tmbi.com failarmy.tv thepetcollective.tv familyhandyman.tv",
+    "iheart.com iheartmedia.com tritondigital.com", "rakuten.tv rakuten.com",
+    "atresplayer.com atresmedia.com smartclip.net smartclipspain.com", "plus.rtl.de rtl.de ad-alliance.de ip.at",
+    "yahoo.com aol.com", "magnite.com springserve.com telaria.com tremorhub.com rubiconproject.com spotx.tv",
+    "amazon.com aps.amazon.com", "sovrn.com lijit.com", "sharethrough.com districtm.io smartadserver.com equativ.com",
+    "verve.com pubnative.net smaato.com", "xandr.com appnexus.com microsoft.com")]
+FAMILY = {root(d): i for i, x in enumerate(FAMILIES) for d in x}
+
+
+def family(domain):
+    return FAMILY.get(root(domain), root(domain))
+
+
+def house_bidding(domain, name):
+    """Accounts an SSP opens for Google's or Amazon's own bidding services. They are always intermediaries, by design."""
+    return domain in ("google.com", "amazon.com") or bool(re.search(r"\b(EB|OB|open bidding|exchange bidding|EBDA|TAM|UAM)\b", name or ""))
 
 
 def clear_cases(out, books, want):
     """Only the plain contradiction: the publisher says DIRECT, the SSP says intermediary.
 
-    Left out: SSPs whose two files do not use the same account numbers, Google bidding accounts, and
-    accounts of other publishers, which CTV services list for good reasons (channels sell their own share)."""
+    Left out: SSPs whose two files do not use the same account numbers, Google and Amazon bidding accounts,
+    accounts of a sister company or of the SSP itself, and accounts of other publishers, which CTV services
+    list for good reasons (channels sell their own share). Companies with the same file are shown once."""
     usable = {x for x, b in books.items() if b and len(b) >= 0.4 * len(want[x])}
-    rows, pubs = [], []
-    seen_files = {}
+    pubs, seen = [], {}
     for p in out:
-        mine = {}
+        own, mine = {family(x) for x in (p["domain"], *p["owner"])}, {}
         for v, system, account, kind, domain, name in p["lines"]:
-            if v == "intermediary" and system in usable and not google_bidding((kind, domain, name)):
-                mine.setdefault((canonical(system), account.lower()), [system, account, name, domain])
-        total = sum(p["counts"].values())
-        key = tuple(sorted(map(tuple, (x[:2] for x in p["lines"])))), total
-        twin = seen_files.setdefault(key, p["domain"]) if p["lines"] else p["domain"]
-        pubs.append([p["domain"], p["name"], int(p["apps"] or 0), total, len(mine), "" if twin == p["domain"] else twin])
-        rows += [[p["domain"], *x] for x in mine.values()]
-    return usable, pubs, rows
+            if (v == "intermediary" and system in usable and not house_bidding(domain, name)
+                    and family(domain) not in own and family(domain) != family(system)):
+                mine.setdefault((canonical(system), account.lower()), [system, account, name or domain or "Name not given", domain or ""])
+        key = (tuple((x[1], x[2]) for x in p["lines"]), p["accounts"])
+        if p["lines"] and key in seen:
+            seen[key]["same"].append(p["domain"])
+            continue
+        checked = sum(n for v, n in p["counts"].items() if v in ("match", "other", "intermediary"))
+        entry = {"domain": p["domain"], "same": [], "accounts": p["accounts"], "checked": checked, "rows": list(mine.values())}
+        seen[key] = entry
+        if p["accounts"]:
+            pubs.append(entry)
+    return usable, pubs
 
 
 if __name__ == "__main__":
