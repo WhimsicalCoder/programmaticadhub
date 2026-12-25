@@ -50,7 +50,7 @@ def parse(text):
 def variables(text):
     """OWNERDOMAIN and MANAGERDOMAIN lines."""
     out = {}
-    for k, v in re.findall(r"^[ \t]*(OWNERDOMAIN|MANAGERDOMAIN)[ \t]*=[ \t]*([^\s,#]+)", text, re.I | re.M):
+    for k, v in re.findall(r"^[ \t]*(OWNERDOMAIN|MANAGERDOMAIN|INVENTORYPARTNERDOMAIN)[ \t]*=[ \t]*([^\s,#]+)", text, re.I | re.M):
         out.setdefault(k.upper(), []).append(v.lower())
     return out
 

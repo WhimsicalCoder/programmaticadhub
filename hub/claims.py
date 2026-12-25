@@ -87,7 +87,7 @@ def write(site, cfg, d):
 <h2>No mismatch found</h2><p>{h(", ".join(clean))}</p><p class="note">Files where at least 20 DIRECT lines could be checked. It does not mean that every line is right.</p>
 <h2>How we check</h2>
 <p>We count an account only when the publisher\u2019s file says DIRECT and the SSP\u2019s sellers.json gives its type as INTERMEDIARY. We leave out accounts the SSP doesn\u2019t list,
-accounts of the publisher\u2019s own group, of the SSP itself or of the ad manager the file names, and the accounts SSPs open for Google\u2019s and Amazon\u2019s bidding services.
+accounts of the publisher\u2019s own group, of the SSP itself, or of an ad manager or inventory partner the file names, accounts that the file also lists as RESELLER, and the accounts SSPs open for Google\u2019s and Amazon\u2019s bidding services.
 {d["systems_all"] - d["systems"]} of {d["systems_all"]} ad systems could not be checked, because their list was missing or did not use the same account numbers.</p>
 <p>The check runs once a week. Is something wrong? <a href="{h(root_url(cfg))}/contact/">Tell us</a> and we will correct it.</p></main><p style="margin:50px 0"></p>"""
     (site / "direct-or-not").mkdir(parents=True, exist_ok=True)

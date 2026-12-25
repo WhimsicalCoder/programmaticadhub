@@ -107,16 +107,19 @@ def main():
         owners = {root(p["domain"]), *(root(x) for x in meta.get("OWNERDOMAIN", []))} - {None}
         names = {brand(p["name"]), brand(root(p["domain"]).split(".")[0])} - {""}
         c, lines, accounts = Counter(), [], set()
+        both = {(canonical(r[0]), r[1].lower()) for r in recs if r[2] == "RESELLER"}   # allowed: one account used both ways
         for r in sorted(recs):
             if r[2] == "DIRECT":
                 accounts.add((canonical(r[0]), r[1].lower()))
                 v, s = judge(r, books[r[0]], owners, names)
                 c[v] += 1
+                if v == "intermediary" and (canonical(r[0]), r[1].lower()) in both:
+                    v = "both"
                 if v in ("intermediary", "other", "unknown"):
                     lines.append([v, r[0], r[1], *(s[:3] if s else (None, None, None))])
         total.update(c)
         out.append({"domain": p["domain"], "name": p["name"], "apps": p.get("apps"), "owner": sorted(owners),
-                    "manager": meta.get("MANAGERDOMAIN", []), "counts": c, "lines": lines, "accounts": len(accounts)})
+                    "manager": meta.get("MANAGERDOMAIN", []) + meta.get("INVENTORYPARTNERDOMAIN", []), "counts": c, "lines": lines, "accounts": len(accounts)})
     print(total)
     usable, pubs = clear_cases(out, books, want)
     old = tracker.load(Path(a.out), {})
@@ -173,7 +176,8 @@ def clear_cases(out, books, want):
     """Only the plain contradiction: the publisher says DIRECT, the SSP says intermediary.
 
     Left out: SSPs whose two files do not use the same account numbers, Google and Amazon bidding accounts,
-    accounts of a sister company, of the SSP itself or of the manager named in the file (MANAGERDOMAIN), and accounts of other publishers, which CTV services
+    accounts of a sister company, of the SSP itself or of a manager or inventory partner named in the file,
+    accounts the file also lists as RESELLER, and accounts of other publishers, which CTV services
     list for good reasons (channels sell their own share). Companies with the same file are shown once."""
     usable = {x for x, b in books.items() if b and len(b) >= 0.4 * len(want[x])}
     pubs, seen = [], {}
