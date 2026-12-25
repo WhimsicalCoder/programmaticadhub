@@ -84,6 +84,10 @@ def test_digest():
     assert len(joined) == 1 and joined[0]["pubs"][0] == "big" and len(joined[0]["pubs"]) == 8
 
 
+def test_lists():
+    assert len(tracker.web_list(ROOT)) > 1000 and len(tracker.ctv_list(ROOT)) > 100, "a site list was emptied"
+
+
 if __name__ == "__main__":
     for k, f in list(globals().items()):
         if k.startswith("test_"):

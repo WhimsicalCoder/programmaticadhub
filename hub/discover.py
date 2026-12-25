@@ -127,6 +127,8 @@ def merge(folder, want):
         of += d["of"]
     found.sort(key=lambda x: (x[1], x[2] or 10**7))
     print(f"checked {done} of {of}, found {len(found)}, not used: {why.most_common(12)}")
+    if len(found) < want * 0.8:
+        raise SystemExit("Too few sites found. The saved list is unchanged.")
     found = found[:want]
     with (Path(__file__).resolve().parent.parent / "data" / "top_sites_us.csv").open("w", newline="") as f:
         w = csv.writer(f)
