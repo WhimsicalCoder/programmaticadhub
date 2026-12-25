@@ -19,8 +19,8 @@ CSS = """
 .cl p{line-height:1.55}
 """
 JS = """
-const q=document.getElementById('find');q&&q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();
-document.querySelectorAll('.cl details').forEach(d=>{d.hidden=!d.dataset.k.includes(v)})})
+{const f=document.getElementById('find');f&&f.addEventListener('input',()=>{const v=f.value.trim().toLowerCase();
+document.querySelectorAll('.cl details').forEach(d=>{d.hidden=!d.dataset.k.includes(v)})})}
 """
 
 
@@ -30,7 +30,16 @@ def pct(a, b):
 
 
 def ranked(d):
-    return sorted((p for p in d["pubs"] if p["rows"]), key=lambda p: (-len(p["rows"]), p["domain"]))
+    """Worst first. Sister sites whose files name the same intermediaries are one entry."""
+    out = {}
+    for p in d["pubs"]:
+        if p["rows"]:
+            k = tuple(sorted((r[0], r[1]) for r in p["rows"]))
+            if k in out and len(k) > 1:
+                out[k]["same"] = [*out[k]["same"], p["domain"], *p["same"]]
+            else:
+                out[k if len(k) > 1 else (p["domain"],)] = {**p, "same": list(p["same"])}
+    return sorted(out.values(), key=lambda p: (-len(p["rows"]), p["domain"]))
 
 
 def box(cfg, d, n=3):
@@ -49,7 +58,7 @@ def company(p):
         f'<li><b>{h(x[0][2])}</b>{f" ({h(k)})" if k != x[0][2] else ""}: ' + ", ".join(f"{h(canonical(s))} {h(a)}" for s, a, _ in x) + "</li>"
         for k, x in sorted(by.items(), key=lambda t: (-len(t[1]), t[0])))
     same = p["same"]
-    also = f'<p>The same file is used by {plural(len(same), "other domain", "other domains")}: {h(", ".join(same[:8]))}{" and more" if len(same) > 8 else ""}.</p>' if same else ""
+    also = f'<p>The same accounts are listed by {plural(len(same), "other domain", "other domains")}: {h(", ".join(same[:8]))}{" and more" if len(same) > 8 else ""}.</p>' if same else ""
     keys = h(" ".join([p["domain"], *same]).lower())
     return (f'<details data-k="{keys}"><summary><b>{h(p["domain"])}</b><span>{len(p["rows"])} of {p["accounts"]}</span></summary>'
             f'<div class="in"><p><a href="https://{h(p["domain"])}/app-ads.txt" rel="nofollow">app-ads.txt</a></p>{also}<ul>{items}</ul></div></details>')
@@ -78,7 +87,7 @@ def write(site, cfg, d):
 <h2>No mismatch found</h2><p>{h(", ".join(clean))}</p><p class="note">Files where at least 20 DIRECT lines could be checked. It does not mean that every line is right.</p>
 <h2>How we check</h2>
 <p>We count an account only when the publisher\u2019s file says DIRECT and the SSP\u2019s sellers.json gives its type as INTERMEDIARY. We leave out accounts the SSP doesn\u2019t list,
-accounts of the publisher\u2019s own group or of the SSP itself, and the accounts SSPs open for Google\u2019s and Amazon\u2019s bidding services.
+accounts of the publisher\u2019s own group, of the SSP itself or of the ad manager the file names, and the accounts SSPs open for Google\u2019s and Amazon\u2019s bidding services.
 {d["systems_all"] - d["systems"]} of {d["systems_all"]} ad systems could not be checked, because their list was missing or did not use the same account numbers.</p>
 <p>The check runs once a week. Is something wrong? <a href="{h(root_url(cfg))}/contact/">Tell us</a> and we will correct it.</p></main><p style="margin:50px 0"></p>"""
     (site / "direct-or-not").mkdir(parents=True, exist_ok=True)

@@ -173,12 +173,12 @@ def clear_cases(out, books, want):
     """Only the plain contradiction: the publisher says DIRECT, the SSP says intermediary.
 
     Left out: SSPs whose two files do not use the same account numbers, Google and Amazon bidding accounts,
-    accounts of a sister company or of the SSP itself, and accounts of other publishers, which CTV services
+    accounts of a sister company, of the SSP itself or of the manager named in the file (MANAGERDOMAIN), and accounts of other publishers, which CTV services
     list for good reasons (channels sell their own share). Companies with the same file are shown once."""
     usable = {x for x, b in books.items() if b and len(b) >= 0.4 * len(want[x])}
     pubs, seen = [], {}
     for p in out:
-        own, mine = {family(x) for x in (p["domain"], *p["owner"])}, {}
+        own, mine = {family(x) for x in (p["domain"], *p["owner"], *p["manager"])}, {}
         for v, system, account, kind, domain, name in p["lines"]:
             if (v == "intermediary" and system in usable and not house_bidding(domain, name)
                     and family(domain) not in own and family(domain) != family(system)):
