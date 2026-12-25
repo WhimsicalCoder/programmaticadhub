@@ -28,6 +28,8 @@ from .systems import NAMES, canonical
 CRUX = "https://raw.githubusercontent.com/InternetHealthReport/crux-top-lists-country/main/data/country/us/{}.csv.gz"
 TRANCO = "https://tranco-list.eu/top-1m.csv.zip"
 ADULT = re.compile(r"porn|xxx|xvid|xnxx|hentai|sex|nude|escort|camgirl|xhamster|redtube|onlyfans|milf|erotic|rule34|casino|betting", re.I)
+# Country endings of sites aimed at other countries. Endings such as .co, .io or .tv are used worldwide.
+WORLDWIDE = set("co io tv me gg us fm to ly im ai cc sh is la so uk ca".split())
 KNOWN = set(NAMES.values())
 root = tldextract.TLDExtract(suffix_list_urls=())
 
@@ -53,7 +55,8 @@ def candidates():
         if e.domain and e.suffix:
             best[d] = min(best.get(d, 10**9), int(row["rank"]))
     print(len(tr), "Tranco domains,", len(best), "Chrome-visited sites")
-    return sorted(((b, tr.get(d, 10**7), d) for d, b in best.items() if not ADULT.search(d)))
+    return sorted(((b, tr.get(d, 10**7), d) for d, b in best.items() if not ADULT.search(d)
+                   and (len(d.rsplit(".", 1)[1]) > 2 or d.rsplit(".", 1)[1] in WORLDWIDE)))
 
 
 def fetch(sess, domain):

@@ -2,9 +2,6 @@ name: Find top sites
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [hub/discover.py]
 
 permissions:
   contents: write
