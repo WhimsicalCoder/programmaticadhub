@@ -8,8 +8,10 @@ For every DIRECT line the SSP's file gives one of these answers:
   unknown        the SSP does not list the account
   unchecked      the SSP has no readable sellers.json"""
 import argparse
+import base64
 import json
 import re
+import zlib
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -113,30 +115,37 @@ def main():
                     "manager": meta.get("MANAGERDOMAIN", []), "counts": c, "lines": lines})
     Path(a.out).write_text(json.dumps({"pubs": out, "total": total, "unreadable": bad}, ensure_ascii=False))
     print(total)
-    report(out, books)
+    usable, pubs2, rows = clear_cases(out, books, want)
+    print("USABLE", len(usable), "of", len(want), "ad systems")
+    pack = base64.b64encode(zlib.compress(json.dumps([pubs2, rows], ensure_ascii=False).encode(), 9)).decode()
+    for i in range(0, len(pack), 3000):
+        print("PACK", pack[i:i + 3000])
 
 
-def report(out, books):
-    """Figures for judging whether the check itself is sound."""
-    by = defaultdict(Counter)
+def google_bidding(s):
+    """Accounts an SSP opens for Google's Open Bidding or Exchange Bidding. They are always intermediaries, by design."""
+    return s[1] == "google.com" or bool(re.search(r"\b(EB|OB|open bidding|exchange bidding|EBDA)\b", s[2] or ""))
+
+
+def clear_cases(out, books, want):
+    """Only the plain contradiction: the publisher says DIRECT, the SSP says intermediary.
+
+    Left out: SSPs whose two files do not use the same account numbers, Google bidding accounts, and
+    accounts of other publishers, which CTV services list for good reasons (channels sell their own share)."""
+    usable = {x for x, b in books.items() if b and len(b) >= 0.4 * len(want[x])}
+    rows, pubs = [], []
+    seen_files = {}
     for p in out:
-        for v, system, *_ in p["lines"]:
-            by[system][v] += 1
-    print("SYSTEMS system | found in sellers.json | unknown other intermediary")
-    for system, c in sorted(by.items(), key=lambda x: -sum(x[1].values()))[:45]:
-        print("SYS", system, len(books.get(system) or []), c["unknown"], c["other"], c["intermediary"])
-    size = sorted(out, key=lambda p: -sum(p["counts"].values()))
-    print("SIZES", [sum(p["counts"].values()) for p in size][:12], "median", sum(size[len(size) // 2]["counts"].values()))
-    share = sorted(p["counts"]["unknown"] / max(1, sum(p["counts"].values())) for p in out)
-    print("UNKNOWN share per file: quartiles", [round(share[int(len(share) * q)], 2) for q in (.25, .5, .75)])
-    for d in ("tubitv.com", "samsungtvplus.com", "vizio.com", "hulu.com", "pluto.tv", "foxsports.com", "cbsnews.com", "newson.us", "philo.com", "fubo.tv", "plex.tv", "haystack.tv"):
-        for p in out:
-            if p["domain"] == d:
-                print("PUB", d, dict(p["counts"]), "owner", p["owner"], "manager", p["manager"][:3])
-                for v in ("intermediary", "other", "unknown"):
-                    print("   ", v, [x[1:] for x in p["lines"] if x[0] == v][:5])
-    who = Counter((x[1], x[2], x[5] or x[4], x[0]) for p in out for x in p["lines"] if x[0] != "unknown")
-    print("ACCOUNTS", who.most_common(25))
+        mine = {}
+        for v, system, account, kind, domain, name in p["lines"]:
+            if v == "intermediary" and system in usable and not google_bidding((kind, domain, name)):
+                mine.setdefault((canonical(system), account.lower()), [system, account, name, domain])
+        total = sum(p["counts"].values())
+        key = tuple(sorted(map(tuple, (x[:2] for x in p["lines"])))), total
+        twin = seen_files.setdefault(key, p["domain"]) if p["lines"] else p["domain"]
+        pubs.append([p["domain"], p["name"], int(p["apps"] or 0), total, len(mine), "" if twin == p["domain"] else twin])
+        rows += [[p["domain"], *x] for x in mine.values()]
+    return usable, pubs, rows
 
 
 if __name__ == "__main__":
