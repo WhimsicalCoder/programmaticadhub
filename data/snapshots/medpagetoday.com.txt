@@ -1,0 +1,16 @@
+deepintent.com,1236,DIRECT
+google.com,pub-8228251605965337,DIRECT
+indexexchange.com,183617,DIRECT
+indexexchange.com,184746,DIRECT
+liveintent.com,15143,DIRECT
+liveintent.com,15384,DIRECT
+liveintent.com,6204,DIRECT
+media.net,8CU3355VP,DIRECT
+media.net,8CU9XYSK3,DIRECT
+openx.com,537150862,DIRECT
+openx.com,539013327,DIRECT
+openx.com,566413278,DIRECT
+pubmatic.com,157709,DIRECT
+rubiconproject.com,13346,DIRECT
+rubiconproject.com,17750,DIRECT
+triplelift.com,10769-EB,DIRECT

@@ -1,0 +1,5 @@
+google.com,pub-0521848186422428,DIRECT
+indexexchange.com,196803,DIRECT
+rubiconproject.com,23906,DIRECT
+sonobi.com,bb6442a6a1,RESELLER
+yourbow.com,124,DIRECT

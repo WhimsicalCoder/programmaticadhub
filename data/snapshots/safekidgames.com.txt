@@ -1,0 +1,14 @@
+admetricspro.com,761,DIRECT
+appnexus.com,3584,RESELLER
+appnexus.com,7143,DIRECT
+google.com,pub-1752690355379860,DIRECT
+google.com,pub-3543495324512019,DIRECT
+google.com,pub-4113681882311455,RESELLER
+google.com,pub-8460394618887212,DIRECT
+rubiconproject.com,14980,RESELLER
+rubiconproject.com,19254,DIRECT
+rubiconproject.com,19254,RESELLER
+rubiconproject.com,19256,DIRECT
+rubiconproject.com,20152,RESELLER
+rubiconproject.com,20182,RESELLER
+superawesome.tv,630,DIRECT

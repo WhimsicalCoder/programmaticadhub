@@ -1,0 +1,12 @@
+appnexus.com,11550,DIRECT
+appnexus.com,3781,DIRECT
+contextweb.com,562529,DIRECT
+deepintent.com,1267,DIRECT
+doceree.com,3f502d69-ffc6-450b-b569-7b8fc945c66f,DIRECT
+google.com,pub-5202891376976789,DIRECT
+indexexchange.com,192251,DIRECT
+longitudeads.com,9228,DIRECT
+openx.com,537119862,DIRECT
+pubmatic.com,160037,DIRECT
+pubmatic.com,167408,DIRECT
+rubiconproject.com,13708,DIRECT

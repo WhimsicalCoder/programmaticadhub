@@ -1,0 +1,13 @@
+adform.com,2865,RESELLER
+amxrtb.com,105199704,DIRECT
+appnexus.com,12290,RESELLER
+improvedigital.com,1944,RESELLER
+indexexchange.com,191503,RESELLER
+lijit.com,260380,RESELLER
+mgid.com,656733,DIRECT
+openx.com,559680764,RESELLER
+pubmatic.com,161527,RESELLER
+rubiconproject.com,17960,RESELLER
+rubiconproject.com,23844,RESELLER
+smartadserver.com,3056,RESELLER
+yahoo.com,49648,RESELLER

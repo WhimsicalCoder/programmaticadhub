@@ -1,0 +1,10 @@
+ad.caprofitx.adtdp.com,151,DIRECT
+aps.amazon.com,3488,DIRECT
+google.com,pub-2576013490643933,DIRECT
+google.com,pub-3051498715506423,DIRECT
+google.com,pub-3859050685269056,RESELLER
+google.com,pub-4560331049790501,RESELLER
+google.com,pub-6534893375935575,DIRECT
+pubmatic.com,160096,RESELLER
+sharethrough.com,7144eb80,RESELLER
+smartadserver.com,4125,RESELLER

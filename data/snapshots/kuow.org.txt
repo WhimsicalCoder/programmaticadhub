@@ -1,0 +1,7 @@
+adswizz.com,36833,RESELLER
+appnexus.com,1577,RESELLER
+google.com,pub-9339774454499577,DIRECT
+rubiconproject.com,9755,RESELLER
+smartadserver.com,4831,RESELLER
+smartyads.com,100152,RESELLER
+tritondigital.com,36833,DIRECT

@@ -1,0 +1,8 @@
+adswizz.com,251287,RESELLER
+appnexus.com,1577,RESELLER
+instreamatic.com,183,RESELLER
+rubiconproject.com,9755,RESELLER
+smartadserver.com,4831,RESELLER
+smartyads.com,100152,RESELLER
+targetspot.com,85,RESELLER
+tritondigital.com,251287,DIRECT

@@ -1,0 +1,10 @@
+adyoulike.com,0689aaf6338e4451105d5124b78141c1,DIRECT
+conversantmedia.com,101344,DIRECT
+distributedmedialab.com,0013,DIRECT
+google.com,pub-9806303972116563,DIRECT
+nativo.com,6101,DIRECT
+rubiconproject.com,28551,DIRECT
+sharethrough.com,5955,DIRECT
+smartadserver.com,5955,DIRECT
+triplelift.com,14788,DIRECT
+triplelift.com,14788-EB,DIRECT

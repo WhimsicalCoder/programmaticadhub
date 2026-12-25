@@ -1,0 +1,16 @@
+appnexus.com,1360,RESELLER
+exponential.com,172840,DIRECT
+google.com,pub-1582934948546467,DIRECT
+google.com,pub-7981721436039132,DIRECT
+gumgum.com,11645,RESELLER
+indexexchange.com,176280,RESELLER
+indexexchange.com,193255,DIRECT
+lijit.com,255493,DIRECT
+lijit.com,255493-eb,DIRECT
+media.net,8CUBU25C2,DIRECT
+openx.com,538959099,RESELLER
+openx.com,542531249,DIRECT
+pubmatic.com,159855,DIRECT
+rubiconproject.com,22884,DIRECT
+sovrn.com,255493,DIRECT
+tribalfusion.com,172840,DIRECT

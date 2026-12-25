@@ -1,0 +1,14 @@
+eskimi.com,2020000030,RESELLER
+google.com,pub-5060638684282727,DIRECT
+google.com,pub-8099500083149366,RESELLER
+inmobi.com,0ca78709a4c24398b644410320ce6057,DIRECT
+lijit.com,502742,RESELLER
+media.net,8CA53JDNP,DIRECT
+opera.com,pub6871903319744,RESELLER
+playdigo.com,2010,RESELLER
+playgama.com,p_002edb1b-6c47-4153-88e9-dac517762f41,DIRECT
+se7en.es,212430,RESELLER
+sharethrough.com,5900,DIRECT
+smartadserver.com,5900,DIRECT
+smartyads.com,478,RESELLER
+zmaticoo.com,5135082,RESELLER

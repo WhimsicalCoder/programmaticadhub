@@ -1,0 +1,10 @@
+appnexus.com,3703,RESELLER
+contextweb.com,560288,RESELLER
+google.com,pub-0008809431231526,DIRECT
+google.com,pub-3515913239267445,RESELLER
+openx.com,537149888,RESELLER
+pubmatic.com,154037,RESELLER
+pubmatic.com,156439,RESELLER
+rubiconproject.com,16114,RESELLER
+smartadserver.com,3265,RESELLER
+sovrn.com,257611,RESELLER

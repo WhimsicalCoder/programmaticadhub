@@ -1,681 +1,116 @@
 [
- {
-  "date": "2026-12-24T19:10:06+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Just before Christmas, Meta started a Dooh campaign to promote their AI-Agent Muse. For 7 days Picadilly Lights is showing 3D animations of the AI-Agent helping with holiday chores. Meta launched a DooH campaign featuring its AI-Agent Muse. It was planned by Sparkfoundry. The highlight of the campaign is a 3D Deepscreen showcase on the […]",
-  "title": "Meta’s AI-agent Muse on Piccadilly Lights: Tech giants need real-life billboards to advertise (Invidis)",
-  "url": "https://digitalsignagepulse.com/news/metas-ai-agent-muse-on-piccadilly-lights-tech-giants-need-real-life-billboards-to-advertise/"
- },
- {
-  "date": "2026-12-24T14:52:39+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Thursday, January 7 | 2:00 PM–2:40 PM PT, LVCC, West Hall, Level 2, W218 Panelists: – Matt Milne, CRO & President, TiVo Ads, Xperi – Christiana Cacciapuoti, SVP of Growth, Madhive – Eason Zhu, CTO, Weprotalk Technology (Hong Kong) Co., Limited – Matt Van Houten, SVP – Product, Operations & Business Development, DIRECTV – Moderator: […]",
-  "title": "OAAA’s panel at CES 2027: High-Resolution Displays as a Retail and Experience Driver – January 7 2:00 PM–2:40 PM PT",
-  "url": "https://digitalsignagepulse.com/news/oaaas-panel-at-ces-2027-high-resolution-displays-as-a-retail-and-experience-driver-january-7-200-pm-240-pm-pt/"
- },
- {
-  "date": "2026-12-24T14:46:55+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Hackers gained unauthorized access to digital advertising billboards across İstanbul on Monday morning, displaying the slogan “Fascism will be defeated, freedom will prevail” and prompting an investigation by the İstanbul Metropolitan Municipality, the BirGün daily reported. Photographs circulating on social media showed an image of a hooded hacker along with a hammer and sickle on […]",
-  "title": "Hackers display anti-fascist slogan on digital billboards across İstanbul (Turkish Minute)",
-  "url": "https://digitalsignagepulse.com/news/hackers-display-anti-fascist-slogan-on-billboards-across-istanbul/"
- },
- {
-  "date": "2026-12-24T14:06:00+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Nurlan Urazbaev is editor-in-chief of digitalsignagepulse.com – the global DOOH news monitor. Nurlan’s career spans three decades of working in international broadcasting, advertising and DOOH ad tech marketing. Billboard Insider asked Nurlan to reflect on the biggest out of home news stories of 2026 and the stories he’ll be watching in 2027. To me, the […]",
-  "title": "The biggest OOH stories of 2026 and what to watch in 2027 (Billboard Insider)",
-  "url": "https://digitalsignagepulse.com/news/the-biggest-ooh-stories-of-2026-and-what-to-watch-in-2027/"
- },
- {
-  "date": "2026-12-24T08:57:48+00:00",
-  "source": "OOH Today",
-  "text": "Taking an Extended Holiday. We'll be back on Monday, December 28th The post —OOH Is Never on Holiday first appeared on OOH TODAY .",
-  "title": "—OOH Is Never on Holiday",
-  "url": "https://oohtoday.com/ooh-is-never-on-holiday/"
- },
- {
-  "date": "2026-12-24T07:36:01+00:00",
-  "source": "PPC Land",
-  "text": "A Washington DC judge lets a consumer group sue Meta over claims it fights scam ads, OpenAI rations GPT-Ada and Vermont widens its data broker law in January.",
-  "title": "Judge lets consumer group sue Meta over its claims that it fights scam ads",
-  "url": "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/"
- },
- {
-  "date": "2026-12-24T05:35:11+00:00",
-  "source": "AdExchanger",
-  "text": "For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement standards. A more unified approach to consumer privacy. While I would happily welcome all of those things, I have something a little more personal in mind this […] The post All I Want For Christmas Is Paren",
-  "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
-  "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/"
- },
- {
-  "date": "2026-12-24T05:03:28+00:00",
-  "source": "AdExchanger",
-  "text": "Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing. The post Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic appeared first on AdExchanger .",
-  "title": "Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic",
-  "url": "https://www.adexchanger.com/daily-news-roundup/thursday-24122026/"
- },
- {
-  "date": "2026-12-24T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.",
-  "title": "Digiday’s guide to what’s in and out for publishers in 2027",
-  "url": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/"
- },
- {
-  "date": "2026-12-24T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.",
-  "title": "Digiday+ Research: How content formats shape creator campaign performance",
-  "url": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/"
- },
- {
-  "date": "2026-12-24T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?",
-  "title": "The creator economy’s winners and losers of 2026",
-  "url": "https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/"
- },
- {
-  "date": "2026-12-24T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "As AI agents threaten to reshape online shopping, TikTok Shop is betting that creators, livestreams and human connection will remain central to how people discover and buy products.",
-  "title": "TikTok Shop looks back on 2026 and sees creators everywhere",
-  "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/"
- },
- {
-  "date": "2026-12-23T21:12:23+00:00",
-  "source": "PPC Land",
-  "text": "Snack brands launching in Britain cannot count on pixels: green gave away Barbeque and purple gave away Pizza. How much of a pack can a paid ad still show?",
-  "title": "Blurred pack, clear flavour: UK watchdog bans two Arnott's Shapes ads",
-  "url": "https://ppc.land/blurred-pack-clear-flavour-uk-watchdog-bans-two-arnotts-shapes-ads/"
- },
- {
-  "date": "2026-12-23T21:06:25+00:00",
-  "source": "PPC Land",
-  "text": "Help pages for Smart campaigns now point new advertisers to Performance Max. Old campaigns still run, setup steps remain online, and no final date is given.",
-  "title": "Google's easiest ad campaign now comes with a forwarding address",
-  "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"
- },
- {
-  "date": "2026-12-23T20:55:57+00:00",
-  "source": "PPC Land",
-  "text": "State lawyers want $2,500 for every violation, and millions of Californians have played. DraftKings says it will keep running its contests. What happens next?",
-  "title": "California sues DraftKings over games Google won't advertise there",
-  "url": "https://ppc.land/california-sues-draftkings-over-games-google-wont-advertise-there/"
- },
- {
-  "date": "2026-12-23T20:47:51+00:00",
-  "source": "PPC Land",
-  "text": "A €65 laser session that cost €390 and a UK discount shown to Irish shoppers also broke the rules. Zara won with a detailed reply and medical certificates.",
-  "title": "Five advertisers gave Ireland's ad watchdog no answer. All five lost",
-  "url": "https://ppc.land/five-advertisers-gave-irelands-ad-watchdog-no-answer-all-five-lost/"
- },
- {
-  "date": "2026-12-23T20:45:57+00:00",
-  "source": "PPC Land",
-  "text": "Texas proved at least one violation over Family Pairing, but no penalty is set. Whether hashed data sent to ad-measurement firms breaks the law is undecided.",
-  "title": "A parent on TikTok can be anyone. A Texas judge says that breaks the law",
-  "url": "https://ppc.land/a-parent-on-tiktok-can-be-anyone-a-texas-judge-says-that-breaks-the-law/"
- },
- {
-  "date": "2026-12-23T20:42:43+00:00",
-  "source": "PPC Land",
-  "text": "Alcohol-free Stella fronts Netflix's Emily in Paris send-off in three countries, but Canada waits until early 2027 for the bottle. Who is the campaign for?",
-  "title": "Canada gets the Stella Artois ad before it gets the beer",
-  "url": "https://ppc.land/canada-gets-the-stella-artois-ad-before-it-gets-the-beer/"
- },
- {
-  "date": "2026-12-23T20:41:25+00:00",
-  "source": "PPC Land",
-  "text": "Season one drew over 21 million views and hit No. 1 in 26 countries. Filming on The Redeemer starts in summer 2027, so its premiere falls into the ad-plan era.",
-  "title": "Netflix will have ads in Norway before Harry Hole is back",
-  "url": "https://ppc.land/netflix-will-have-ads-in-norway-before-harry-hole-is-back/"
- },
- {
-  "date": "2026-12-23T20:37:48+00:00",
-  "source": "PPC Land",
-  "text": "Lock Upp's first Netflix run passed 125 million viewing hours, up from 50 million in July. India still has no Netflix ad plan, so where does that leave brands?",
-  "title": "Netflix's biggest show in India returns January 16, with no ad breaks to sell",
-  "url": "https://ppc.land/netflixs-biggest-show-in-india-returns-january-16-with-no-ad-breaks-to-sell/"
- },
- {
-  "date": "2026-12-23T20:23:04+00:00",
-  "source": "PPC Land",
-  "text": "Intentional Discovery would let Gemini explain why a sponsored product fits. Advertisers still cannot buy AI placements directly or see how those ads perform.",
-  "title": "Google's AI answers earn fewer ad clicks. Now it wants credit for a glance",
-  "url": "https://ppc.land/googles-ai-answers-earn-fewer-ad-clicks-now-it-wants-credit-for-a-glance/"
- },
- {
-  "date": "2026-12-23T15:14:24+00:00",
-  "source": "Digiday",
-  "text": "Partner insights from Snap, Inc. As consumers spend more time communicating through private messages on social media, platforms are beginning to introduce advertising into spaces traditionally reserved for conversations between friends and family. In-message advertising complements existing social placements by giving brands another way to connect with audiences, but doesn’t replace other parts of",
-  "title": "How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps",
-  "url": "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/"
- },
- {
-  "date": "2026-12-23T14:53:07+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "By Park Yuna: In Seoul's Myeong-dong, the biggest attractions this Christmas are not inside the department stores, but on their walls. Crowds gather outside Lotte Department Store, looking up at a newly unveiled, 77-meter-wide media facade as colorful images unfold across its Young Plaza building. A few blocks away, visitors hold up their phones to […]",
-  "title": "Seoul wants its own Times Square. Is Myeong-dong ready? (The Korea Herald)",
-  "url": "https://digitalsignagepulse.com/news/seoul-wants-its-own-times-square-is-myeong-dong-ready/"
- },
- {
-  "date": "2026-12-23T14:49:43+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Barry Frey, President of DPAA: As we look back on 2026, one of the most important developments in advertising as a result of the massive disruption caused by AI was something that might initially seem counterintuitive: the more artificial our world became, the real world proved more valuable. AI showed how it can transform how […]",
-  "title": "DPAA’s Barry Frey: reality wins in an AI world (Invidis)",
-  "url": "https://digitalsignagepulse.com/news/dpaas-barry-frey-reality-wins-in-an-ai-world/"
- },
- {
-  "date": "2026-12-23T14:40:48+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "At least six digital signage CMS platforms are reported to have been hit by a series of AI-assisted security breaches in the last week. The consequences of the attacks were first reported online on Saturday night, when leading CMS provider Yodeck said it had received reports of blank screens from customers. Digital signage consultancy invidis […]",
-  "title": "Cyberattacker breaches six digital signage CMS platforms (AVInteractive)",
-  "url": "https://digitalsignagepulse.com/news/cyberattacker-breaches-six-digital-signage-cms-platforms/"
- },
- {
-  "date": "2026-12-23T14:33:23+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Margot Taylor, Amazon Ads: For marketers heading into budget conversations, it’s worth looking at how streaming, display and retail media are reported internally. If three teams measure their work separately, they may miss part of the story or give more than one channel credit for the same purchase. It’s also worth asking retail media partners […]",
-  "title": "Why proof, not screens, will drive retail media growth in Canada (Marketing News Canada)",
-  "url": "https://digitalsignagepulse.com/news/why-proof-not-screens-will-drive-retail-media-growth-in-canada/"
- },
- {
-  "date": "2026-12-23T14:13:39+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "SignValue’s take: four things caught our attention: Lamar has more billboard faces than the next 10 out-of-home competitors. The best margins in the business. Lamar’s cashflow margin is 46.7%. Being bigger has led to scale economies. This takes discipline. OUTFRONT spent 10 years under Jeremy Male growing revenue without growing cashflow. Local local local. Local […]",
-  "title": "Lamar Advertising vs competition: bigger than everyone else, the best margins in the business (Billboard Insider)",
-  "url": "https://digitalsignagepulse.com/news/lamar-advertising-vs-competition-bigger-than-everyone-else-the-best-margins-in-the-business/"
- },
- {
-  "date": "2026-12-23T11:12:08+00:00",
-  "source": "PPC Land",
-  "text": "Data on 370 million Europeans is at stake, a Dutch foundation says. Its Amsterdam hearing falls two weeks after the move. Can Frankfurt act before January 1?",
-  "title": "Criteo is moving to America. A lawsuit wants Europe's data to stay",
-  "url": "https://ppc.land/criteo-is-moving-to-america-a-lawsuit-wants-europes-data-to-stay/"
- },
- {
-  "date": "2026-12-23T11:00:00+00:00",
-  "source": "ExchangeWire",
-  "text": "In our final 2027 predictions feature, we look at the importance of creators on the media plan, and how that will shift over the next 12 months… The post 2027 Predictions: Creators and Media Converge? appeared first on ExchangeWire.com .",
-  "title": "2027 Predictions: Creators and Media Converge?",
-  "url": "https://www.exchangewire.com/blog/2026/12/23/2027-predictions-creators-and-media-converge/"
- },
- {
-  "date": "2026-12-23T10:00:20+00:00",
-  "source": "AdExchanger",
-  "text": "Meet Hooligan Sports, an Austin-based sports entertainment startup and creator network that is expanding its soccer content footprint while keeping in mind a cautionary tale about succeeding in the field. The post What This Sports Media Startup Learned From Another’s Failure appeared first on AdExchanger .",
-  "title": "What This Sports Media Startup Learned From Another’s Failure",
-  "url": "https://www.adexchanger.com/tv/what-this-sports-media-startup-learned-from-anothers-failure/"
- },
- {
-  "date": "2026-12-23T09:22:00+00:00",
-  "source": "ExchangeWire",
-  "text": "ExchangeWire columnists Paul Evans and Shirley Marschall have spent 2026 looking at ad tech's challenges. Neither are afraid of offering constructive criticism... Here, they team up to review the year and look at what needs to be done better... The post 2026 in Review: Our Columnists Look Back appeared first on ExchangeWire.com .",
-  "title": "2026 in Review: Our Columnists Look Back",
-  "url": "https://www.exchangewire.com/blog/2026/12/23/2026-in-review-our-columnists-look-back/"
- },
- {
-  "date": "2026-12-23T09:21:34+00:00",
-  "source": "ExchangeWire",
-  "text": "In today’s Digest: Google rolls back claim on AI clickthroughs; Snapchat putting users in ads?; 2027 predictions… The post Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs appeared first on ExchangeWire.com .",
-  "title": "Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs",
-  "url": "https://www.exchangewire.com/blog/2026/12/23/digest-google-removes-blog-claiming-ai-leads-to-far-fewer-clickthroughs/"
- },
- {
-  "date": "2026-12-23T08:35:35+00:00",
-  "source": "PPC Land",
-  "text": "Companies selling them may owe a $900 fee, a $20,000 bond and $200 a day if unregistered. Eight brokers have already paid $435,800. Who else now counts as one?",
-  "title": "Vermont's data broker law reaches cookie IDs and ad segments on January 1",
-  "url": "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/"
- },
- {
-  "date": "2026-12-23T08:13:04+00:00",
-  "source": "OOH Today",
-  "text": "A holiday estimate from the StreetMetrics North Pole desk The post Out-of-Home Is the Only Ad Santa Sees first appeared on OOH TODAY .",
-  "title": "Out-of-Home Is the Only Ad Santa Sees",
-  "url": "https://oohtoday.com/out-of-home-is-the-only-ad-santa-sees/"
- },
- {
-  "date": "2026-12-23T08:06:48+00:00",
-  "source": "PPC Land",
-  "text": "Display, video and audio budgets in six countries keep the old fee math until spring. Old report pages still vanish on January 31, so what has yet to move over?",
-  "title": "Amazon's January ad fee change slips to April. The report deletion does not",
-  "url": "https://ppc.land/amazons-january-ad-fee-change-slips-to-april-the-report-deletion-does-not/"
- },
- {
-  "date": "2026-12-23T07:38:21+00:00",
-  "source": "PPC Land",
-  "text": "Google will ban unauthorised AI agents from DV360 in January while testing ads inside its AI answers, as Wise Music sues Anthropic and Suno for up to $875m.",
-  "title": "Google bars AI agents from DV360 as it tests ads inside its AI answers",
-  "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/"
- },
- {
-  "date": "2026-12-23T07:20:20+00:00",
-  "source": "OOH Today",
-  "text": "Historic beachfront broadcast and immersive fan experiences create a new frontier for experiential marketing and premium waterfront advertising. The post ESPN’s Super Bowl Beach Broadcast Opens a New Frontier for Waterfront Advertising first appeared on OOH TODAY .",
-  "title": "ESPN’s Super Bowl Beach Broadcast Opens a New Frontier for Waterfront Advertising",
-  "url": "https://oohtoday.com/espns-super-bowl-beach-broadcast-opens-a-new-frontier-for-waterfront-advertising/"
- },
- {
-  "date": "2026-12-23T06:15:14+00:00",
-  "source": "OOH Today",
-  "text": "The latest offering includes eight digital Unipoles and two static Hoardings, creating new investment opportunities within Dubai’s growing out-of-home advertising sector. The post Mada Media announces new bid for 10 advertising assets across Dubai first appeared on OOH TODAY .",
-  "title": "Mada Media announces new bid for 10 advertising assets across Dubai",
-  "url": "https://oohtoday.com/mada-media-announces-new-bid-for-10-advertising-assets-across-dubai/"
- },
- {
-  "date": "2026-12-23T05:03:04+00:00",
-  "source": "AdExchanger",
-  "text": "Bigger ≠ Better Despite the pomp and circumstance surrounding ChatGPT Ads, OpenAI’s key new revenue line is still scrabbling. Since launching in March, ChatGPT Ads has grown from 602 advertisers to more than 185,000, per research from Similarweb. To be fair, that’s a lot of new advertisers. But there are cracks in the facade, too. […] The post OpenAI’s Ad Growth Stalls; Safari On The Global Privac",
-  "title": "OpenAI’s Ad Growth Stalls; Safari On The Global Privacy Control Bandwagon",
-  "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-23122026/"
- },
- {
-  "date": "2026-12-23T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "Shaken, stirred and served with a garnish of ad tech drama",
-  "title": "Digiday’s holiday menu: If the platforms were cocktails",
-  "url": "https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/"
- },
- {
-  "date": "2026-12-23T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here is a second installment of their answers.",
-  "title": "Media agency execs’ predictions on what’s going to influence them the most in 2027, part 2",
-  "url": "https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/"
- },
- {
-  "date": "2026-12-23T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.",
-  "title": "Fashion’s AI shopping agents need a better brief from brands",
-  "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/"
- },
- {
-  "date": "2026-12-22T23:51:39+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "by Florian Rotberg: Since Sunday, several digital signage CMS providers have been targeted, with Yodeck and Novisign the most prominent to be affected. Screenly has reported that it has been under constant attack since Monday morning. The same actor has successfully infiltrated at least six CMS platforms (Algomill, Ez Ad TV, Grafana, Novisign, Rockbot, Yodeck) […]",
-  "title": "Update: At least six digital signage CMS platforms have been infiltrated in the past days (Invidis)",
-  "url": "https://digitalsignagepulse.com/news/at-least-six-digital-signage-cms-platforms-have-been-infiltrated-in-the-past-days/"
- },
- {
-  "date": "2026-12-22T21:04:37+00:00",
-  "source": "PPC Land",
-  "text": "Bots and custom scripts that click through campaigns count too, AI or not. Advertisers have until January 2027 to move, and Google has yet to name an exact day.",
-  "title": "Google to AI agents: hands off DV360, use the service entrance",
-  "url": "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/"
- },
- {
-  "date": "2026-12-22T21:03:29+00:00",
-  "source": "PPC Land",
-  "text": "Chicken Soup for the Soul, Cognella and John Carreyrou's company want a ruling on 2,348 books before any trial. Can buying a book later excuse taking it first?",
-  "title": "Meta could buy the books. Publishers say it pirated them first",
-  "url": "https://ppc.land/meta-could-buy-the-books-publishers-say-it-pirated-them-first/"
- },
- {
-  "date": "2026-12-22T21:01:29+00:00",
-  "source": "PPC Land",
-  "text": "Suing on the ad firm's behalf now takes 3% of its stock, about 1.95 million shares. Holders with 66% of the votes approved it in writing. What can the rest do?",
-  "title": "Viant is now a Texas company, and small investors lose a way to sue",
-  "url": "https://ppc.land/viant-is-now-a-texas-company-and-small-investors-lose-a-way-to-sue/"
- },
- {
-  "date": "2026-12-22T20:53:30+00:00",
-  "source": "PPC Land",
-  "text": "Accounts with no spend for 15 months are canceled automatically. Google's help pages now warn that some may never be reopened, and give no cutoff for the wait.",
-  "title": "Google Ads deletes \"always\" from its promise on canceled accounts",
-  "url": "https://ppc.land/google-ads-deletes-always-from-its-promise-on-canceled-accounts/"
- },
- {
-  "date": "2026-12-22T20:51:14+00:00",
-  "source": "PPC Land",
-  "text": "YouTube and Demand Gen buyers on Google's allowlist get a column for first-time brand searches. The same person can qualify twice, so what does \"new\" measure?",
-  "title": "Google Ads will call a brand search \"new\" again after 53 days",
-  "url": "https://ppc.land/google-ads-will-call-a-brand-search-new-again-after-53-days/"
- },
- {
-  "date": "2026-12-22T20:36:56+00:00",
-  "source": "PPC Land",
-  "text": "Search advertisers who never wrote a callout may still find one in Headline 1, 2 or 3, lifted from their own landing page. Who decides, and what keeps it out?",
-  "title": "The line under a Google ad can now be promoted to headline",
-  "url": "https://ppc.land/the-line-under-a-google-ad-can-now-be-promoted-to-headline/"
- },
- {
-  "date": "2026-12-22T20:35:30+00:00",
-  "source": "PPC Land",
-  "text": "Drug makers now have 33 approved locations for over-the-counter ads, up from 28. Certification still applies, and Vietnam adds a test. What about Shopping?",
-  "title": "Google puts five Southeast Asian countries on its medicine ad list",
-  "url": "https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/"
- },
- {
-  "date": "2026-12-22T20:09:16+00:00",
-  "source": "Digiday",
-  "text": "Partner insights from Snap Inc. Social media has traditionally centered on public-facing feeds, video and creator content. However, consumers are increasingly using social platforms for private conversations — and that has major implications for how advertisers reach audiences. Fifty-three percent of U.S. Gen Zers use social media primarily for direct messaging rather than public posting, […]",
-  "title": "What marketers need to know about messaging as a media channel",
-  "url": "https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/"
- },
- {
-  "date": "2026-12-22T19:38:32+00:00",
-  "source": "Digiday",
-  "text": "Partner insights from CMI Media Group As audiences seek more meaningful connections beyond their screens, brands are exploring new ways to show up in the real-world moments that inspire and energize consumers. However, experiential marketing has often been overlooked as a way for pharmaceutical brands to connect with patients and caregivers. Recently introduced by CMI […]",
-  "title": "How experiential marketing is creating new engagement opportunities for pharma brands",
-  "url": "https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/"
- },
- {
-  "date": "2026-12-22T15:01:05+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Roxanne Harley, VP Strategy & Growth, Azerion: 58% of OOH users cite measurement and attribution uncertainty as a barrier to investment. The significant advances in measurement capabilities should see greater adoption of incrementality testing and cross-media measurement in 2027, as industry understanding catches up with what's already possible. OOH's biggest opportunity is to marry the […]",
-  "title": "Industry executives make predictions for OOH advertising in 2027 (ExchangeWire)",
-  "url": "https://digitalsignagepulse.com/news/industry-executives-make-predictions-for-ooh-advertising-in-2027/"
- },
- {
-  "date": "2026-12-22T15:00:19+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Sandhi Sarun: India’s out-of-home (OOH) advertising industry is projected to grow faster than the overall advertising market in 2026, buoyed by new airports, expanding metro networks, digitisation of traditional inventory and a widening advertiser base. Yet, even as the medium expands its physical footprint, questions around pricing, profitability and advertiser returns remain unresolved. While me",
-  "title": "India’s OOH ad industry finds growth, but the question of effectiveness persists (Exchange4Media)",
-  "url": "https://digitalsignagepulse.com/news/indias-ooh-industry-finds-growth-but-the-question-of-effectiveness-persists/"
- },
- {
-  "date": "2026-12-22T14:36:06+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Dan Berthiaume: Walmart Inc. will provide Sam’s Club and international retail media network advertisers the same functionality it offers U.S. advertisers. In the first half of 2027, the discount retailer’s Walmart Connect retail media network (launched in 2021 as a revamped version of the Walmart Media Group) will offer the same search and display capabilities […]",
-  "title": "Walmart Connect to extend ad capabilities to Sam’s Club, international (Chain Store Age)",
-  "url": "https://digitalsignagepulse.com/news/walmart-connect-to-extend-ad-capabilities-to-sams-club-international/"
- },
- {
-  "date": "2026-12-22T14:32:31+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Tiberiu Dănețiu, Board Member and Director of Corporate Affairs & Retail Media at Auchan Romania: This year, we took Auchan’s Retail Media ecosystem to the next level by launching our new in-store digital concept at Auchan Drumul Taberei, featuring Romania’s first immersive LED entrances and transforming the very architecture of the store into a communication […]",
-  "title": "Auchan’s Retail Media has launched in-store ad network in Romania (Business Review EU)",
-  "url": "https://digitalsignagepulse.com/news/auchans-retail-media-has-launched-in-store-ad-network-in-romania/"
- },
- {
-  "date": "2026-12-22T14:08:13+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Interview with Chris Rothfelder: They’re kind of things that are so easy to overlook, like properly defining the parties to the lease. You’ve been negotiating your lease with John Smith for the past six months, and so instinctively you write John Smith as the lessor when the actual property owner is Smith Incorporated. Really making […]",
-  "title": "Two mistakes out-of-home ad operators make in leases (Billboard Insider)",
-  "url": "https://digitalsignagepulse.com/news/two-mistakes-out-of-home-ad-operators-make-in-leases/"
- },
- {
-  "date": "2026-12-22T13:00:28+00:00",
-  "source": "AdExchanger",
-  "text": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from improving monetization and advertising effectiveness to building deeper, more sustained relationships with viewers. We asked three Wurl executives how […] The post How The Business O",
-  "title": "How The Business Of Streaming TV Will Transform In 2027",
-  "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/"
- },
- {
-  "date": "2026-12-22T13:00:00+00:00",
-  "source": "ExchangeWire",
-  "text": "Our predictions series continues, this time a panel of experts looks at attention, quality and the signals that will define how media is bought in 2027... The post 2027 Predictions: Which Metric will Buyers Actually Trade On? appeared first on ExchangeWire.com .",
-  "title": "2027 Predictions: Which Metric will Buyers Actually Trade On?",
-  "url": "https://www.exchangewire.com/blog/2026/12/22/2027-predictions-which-metric-will-buyers-actually-trade-on/"
- },
- {
-  "date": "2026-12-22T09:01:18+00:00",
-  "source": "ExchangeWire",
-  "text": "In today's news: Meta's Muse ad strategy, plus a Hight Court loss; Stagwell moves towards AI-Agent Advertising... The post Digest: Meta’s Muse to be Used for Ad Targeting? appeared first on ExchangeWire.com .",
-  "title": "Digest: Meta’s Muse to be Used for Ad Targeting?",
-  "url": "https://www.exchangewire.com/blog/2026/12/22/digest-metas-muse-to-be-used-for-ad-targeting/"
- },
- {
-  "date": "2026-12-22T08:15:05+00:00",
-  "source": "OOH Today",
-  "text": "From Red Bull to Rolls, Doomsday to Dune--these are the top 10 OOH creative executions that came to our attention last week! The post OOH Best Creative Last Week Today first appeared on OOH TODAY .",
-  "title": "OOH Best Creative Last Week Today",
-  "url": "https://oohtoday.com/ooh-best-creative-last-week-today-323/"
- },
- {
-  "date": "2026-12-22T07:15:49+00:00",
-  "source": "OOH Today",
-  "text": "DPAA Plans to Expand the Innovation Hub to Other Major Industry Events Throughout 2027. The post DPAA to Unveil “DOOH Innovation Hub” at CES 2027 first appeared on OOH TODAY .",
-  "title": "DPAA to Unveil “DOOH Innovation Hub” at CES 2027",
-  "url": "https://oohtoday.com/dpaa-to-unveil-dooh-innovation-hub-at-ces-2027/"
- },
- {
-  "date": "2026-12-22T06:15:31+00:00",
-  "source": "OOH Today",
-  "text": "Multi-year advertising partnership highlights new opportunities across Detroit's elevated transit system and the influence of three accomplished female leaders. The post Brooklyn Outdoor Brokers 3-Year Train Wrap Deal on Detroit People Mover first appeared on OOH TODAY .",
-  "title": "Brooklyn Outdoor Brokers 3-Year Train Wrap Deal on Detroit People Mover",
-  "url": "https://oohtoday.com/brooklyn-outdoor-brokers-3-year-train-wrap-deal-on-detroit-people-mover/"
- },
- {
-  "date": "2026-12-22T06:15:23+00:00",
-  "source": "AdExchanger",
-  "text": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob Emrich, founder and executive chairman of Infillion, thinks the man […] The post Building The ‘Fully Realized’ Ad Stack appear",
-  "title": "Building The ‘Fully Realized’ Ad Stack",
-  "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/"
- },
- {
-  "date": "2026-12-22T05:03:55+00:00",
-  "source": "AdExchanger",
-  "text": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger .",
-  "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
-  "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/"
- },
- {
-  "date": "2026-12-22T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.",
-  "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
-  "url": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/"
- },
- {
-  "date": "2026-12-22T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.",
-  "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
-  "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/"
- },
- {
-  "date": "2026-12-22T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.",
-  "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
-  "url": "https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/"
- },
- {
-  "date": "2026-12-22T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.",
-  "title": "The 3 biggest AI decisions marketers made in 2026",
-  "url": "https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/"
- },
- {
-  "date": "2026-12-22T02:47:33+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Yodeck, Screenly and Novisign targeted – invidis urges vigilance across support teams. by Florian Rotberg: The digital signage industry is facing a wave of attacks on CMS platforms. Since Sunday, several software providers have been targeted, with Yodeck the first to be affected. Screenly has reported that it has been under constant attack since Monday […]",
-  "title": "Digital signage industry on alert as CMS providers are under attack (Invidis)",
-  "url": "https://digitalsignagepulse.com/news/digital-signage-industry-on-alert-as-cms-providers-are-under-attack/"
- },
- {
-  "date": "2026-12-22T02:45:51+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "By Florian Rotberg: Thousands of networks still operate with aging media players, outdated operating systems, unpatched devices and software versions that should have been retired years ago. Unlike enterprise IT environments, digital signage networks often have long replacement cycles, fragmented ownership and complicated operational structures. Who is responsible for updating a media player insta",
-  "title": "One of digital signage’s biggest vulnerabilities is not necessarily the latest CMS platform. It is the installed base (Invidis)",
-  "url": "https://digitalsignagepulse.com/news/one-of-digital-signages-biggest-vulnerabilities-is-not-necessarily-the-latest-cms-platform-it-is-the-installed-base/"
- },
- {
-  "date": "2026-12-22T02:37:54+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "by Florian Rotberg: The real revolution is happening inside the systems, in software, AI, cybersecurity and the technology stacks that connect displays, content, data and enterprise platforms. And that is precisely why ISE 2027 could be one of the most important editions in years. AI and cybersecurity are rewriting the rules For decades, our industry […]",
-  "title": "Opinion: The biggest revolution in digital signage won’t be on display (Invidis)",
-  "url": "https://digitalsignagepulse.com/news/opinion-the-biggest-revolution-in-digital-signage-wont-be-on-display/"
- },
- {
-  "date": "2026-12-21T19:48:00+00:00",
-  "source": "Marketing Dive",
-  "text": "One format builds off of popular in-store demos while the retailer is also introducing offsite retargeting on Facebook and Instagram.",
-  "title": "Sam’s Club rolls out new ad options as e-commerce surges",
-  "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/"
- },
- {
-  "date": "2026-12-21T18:51:02+00:00",
-  "source": "Digiday",
-  "text": "Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market audience. The problem is timing. A behavioral signal records what […]",
-  "title": "Advertisers are shifting from what consumers did to what households are likely to do next",
-  "url": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/"
- },
- {
-  "date": "2026-12-21T15:11:23+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Perion’s board continues to back Affle’s $11.70-per-share acquisition offer following the withdrawal of a rival bid. Shareholders will vote on December 31, 2026. Global technology company Affle 3i’s proposed $420 million acquisition of Israeli advertising technology company Perion Network is proceeding to a shareholder vote after a third party withdrew its competing acquisition proposal. In […]",
-  "title": "Affle’s $420 million Perion deal heads to shareholder vote as competing bid is withdrawn (BMI)",
-  "url": "https://digitalsignagepulse.com/news/affles-420-million-perion-deal-heads-to-shareholder-vote-as-competing-bid-is-withdrawn/"
- },
- {
-  "date": "2026-12-21T15:04:00+00:00",
-  "source": "Marketing Dive",
-  "text": "Placing the tournament behind a paywall limits advertisers’ reach and likely won’t deliver a meaningful gain in paid subscribers, the research firm predicts.",
-  "title": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester",
-  "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/"
- },
- {
-  "date": "2026-12-21T14:50:32+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Imagine a media buyer walking past a double-sided digital kiosk outside a train station at 4 p.m. Both sides are running the same ad. On the side facing the station, she can read the offer. On the street side, she can see the headline, but the price is barely legible. The network operator sends her […]",
-  "title": "When proof of play isn’t proof of visibility: the hardware blind spot in DOOH and how to fix it",
-  "url": "https://digitalsignagepulse.com/news/when-proof-of-play-isnt-proof-of-visibility-the-hardware-blind-spot-in-dooh-and-how-to-fix-it/"
- },
- {
-  "date": "2026-12-21T14:47:05+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "by Florian Rotberg. 98 percent of players are back online, while content uploads remain blocked. The attack on one of the industry’s largest CMS platforms is a warning for the whole digital signage sector. An unauthorized party gained access to Yodeck’s cloud infrastructure on 19 December 2026 and used it to push an unauthorized app […]",
-  "title": "Digital signage software provider Yodeck recovers after serious security incident (Invidis)",
-  "url": "https://digitalsignagepulse.com/news/digital-signage-software-provider-yodeck-recovers-after-serious-security-incident/"
- },
- {
-  "date": "2026-12-21T14:00:00+00:00",
-  "source": "ExchangeWire",
-  "text": "In our latest 2027 prediction piece, an expert panel looks at the biggest challenges facing publishers in the year ahead, and how they can turn them into opportunities… The post 2027 Predictions: Publishing – A Changing Landscape appeared first on ExchangeWire.com .",
-  "title": "2027 Predictions: Publishing – A Changing Landscape",
-  "url": "https://www.exchangewire.com/blog/2026/12/21/2027-predictions-publishing-a-changing-landscape/"
- },
- {
-  "date": "2026-12-21T10:00:00+00:00",
-  "source": "Ad Age",
-  "text": "Brands found inventive ways to entertain this year, from offbeat comedies to beautifully crafted tear-jerkers.",
-  "title": "The 10 best holiday ads of 2026",
-  "url": "https://adage.com/creativity/campaigns-commercials/aa-best-holiday-ads-2026-apple-disney-geico-mcdonalds-netflix-walmart/"
- },
- {
-  "date": "2026-12-21T09:45:00+00:00",
-  "source": "Ad Age",
-  "text": "The deadline for 2027 Ad Age Gen Zers to Watch nominations has been extended to Jan. 11.",
-  "title": "2027 Ad Age Gen Zers to Watch deadline extended—how to submit by Jan. 11",
-  "url": "https://adage.com/events-awards/aa-gen-zers-to-watch-2027-advertising-marketing-deadline-extended/"
- },
- {
-  "date": "2026-12-21T09:00:00+00:00",
-  "source": "ExchangeWire",
-  "text": "In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai. The post Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk appeared first on ExchangeWire.com .",
-  "title": "Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk",
-  "url": "https://www.exchangewire.com/blog/2026/12/21/digest-tiktok-faces-e1-9bn-eu-fine-kokai-replaces-solimar-across-the-trade-desk/"
- },
- {
-  "date": "2026-12-21T08:02:47+00:00",
-  "source": "OOH Today",
-  "text": "Career opportunities in out-of-home, including management, printing, mobile billboards, truck sides, and experiential and ... apply, to hr@socialindoor.com. Use the subject line: “OOH Venue Relations Specialist – Denver”... The post —OOH Classifieds Today first appeared on OOH TODAY .",
-  "title": "—OOH Classifieds Today",
-  "url": "https://oohtoday.com/ooh-classifieds-today-178/"
- },
- {
-  "date": "2026-12-21T07:33:54+00:00",
-  "source": "OOH Today",
-  "text": "Since 2016, OAAA and Geopath have honored OOH campaigns that produce quantifiable results for local businesses ... Here are the eligibility requirements... The post 2027 AWARDS —ENTER! OOH Local Case Study first appeared on OOH TODAY .",
-  "title": "2027 AWARDS —ENTER! OOH Local Case Study",
-  "url": "https://oohtoday.com/2027-awards-enter-ooh-local-case-study/"
- },
- {
-  "date": "2026-12-21T07:00:38+00:00",
-  "source": "OOH Today",
-  "text": "first major campaign in the Florida market, created with independent creative agency SPARK... across Tampa Bay, Sarasota, Daytona, Ocala, and Orlando, the campaign spans out-of-home The post “Keep Coasting” first appeared on OOH TODAY .",
-  "title": "“Keep Coasting”",
-  "url": "https://oohtoday.com/keep-coasting/"
- },
- {
-  "date": "2026-12-21T06:00:13+00:00",
-  "source": "AdExchanger",
-  "text": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist appeared first on AdExchanger .",
-  "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
-  "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/"
- },
- {
-  "date": "2026-12-21T05:35:12+00:00",
-  "source": "AdExchanger",
-  "text": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But now, publishers are using AI-driven custom audiences […] The post Social Media-Esque Performance Optimization Helped The ",
-  "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
-  "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/"
- },
- {
-  "date": "2026-12-21T05:17:59+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "New York, NY – DPAA, the global trade marketing association driving the growth and digitization of out-of-home (OOH) advertising, is launching its DOOH Innovation Hub, a new industry initiative that will debut at CES 2027 in Las Vegas. For the first time at CES, DPAA is bringing together its community of leading out-of-home media owners, […]",
-  "title": "DPAA launches DOOH Innovation Hub at CES 2027",
-  "url": "https://digitalsignagepulse.com/news/dpaa-launches-dooh-innovation-hub-at-ces/"
- },
- {
-  "date": "2026-12-21T05:03:16+00:00",
-  "source": "AdExchanger",
-  "text": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger .",
-  "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
-  "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/"
- },
- {
-  "date": "2026-12-21T05:01:00+00:00",
-  "source": "Digiday",
-  "text": "On its Dec. 17 earnings call, the Swoosh reported strong demand for its “Vice City” collection.",
-  "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
-  "url": "https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/"
- },
- {
-  "date": "2026-12-20T15:31:21+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Annual General Meeting to Proceed as Scheduled on December 31, 2026. TEL AVIV, Israel--(BUSINESS WIRE)--Perion Network Ltd. (\"Perion\" or the \"Company\") (Nasdaq & TASE: PERI), an advanced technology leader solving for the complexities of digital advertising through AI-native execution infrastructure, today announced that the third party that submitted the non-binding Competing Proposal during the g",
-  "title": "CTV, digital out-of-home, commerce and retail media provider Perion announces next steps in merger with Affle (BusinessWire)",
-  "url": "https://digitalsignagepulse.com/news/ctv-digital-out-of-home-commerce-and-retail-media-provider-perion-announces-next-steps-in-merger-with-affle/"
- },
- {
-  "date": "2026-12-20T15:12:59+00:00",
-  "source": "Digital Signage Pulse",
-  "text": "Johannesburg MMC for Economic Development and Spatial Planning, Ayanda Allie, led a crackdown on illegal advertising in the city. As part of this crackdown, billboards from Volkswagen, DStv, Panache Paints, and Castrol were taken down, with Allie warning that they will not relent. “The Johannesburg Property Company is ramping up action against Illegal Outdoor Advertising,” […]",
-  "title": "Crackdown on illegal outdoor advertising in Johannesburg hits Volkswagen, DStv, Castrol, and Panache Paints (Newsday)",
-  "url": "https://digitalsignagepulse.com/news/crackdown-in-outdoor-advertising-in-johannesburg-hits-volkswagen-dstv-castrol-and-panache-paints/"
- },
- {
-  "date": "2026-12-19T08:03:16+00:00",
-  "source": "OOH Today",
-  "text": "Career opportunities in out-of-home, including management, printing, mobile billboards, truck sides, and experiential and ... The post —OOH Classifieds Today first appeared on OOH TODAY .",
-  "title": "—OOH Classifieds Today",
-  "url": "https://oohtoday.com/ooh-classifieds-today-177/"
- },
- {
-  "date": "2026-12-19T00:02:46+00:00",
-  "source": "Ad Age",
-  "text": "A new “Interests” connector could unlock valuable consumer insights for marketers and may raise privacy concerns.",
-  "title": "Meta’s Muse will use AI conversations to inform ads on Facebook and Instagram",
-  "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/"
- },
- {
-  "date": "2026-12-18T15:00:00+00:00",
-  "source": "Marketing Dive",
-  "text": "“Hacks” scribe Pat Regan, who stars in a new spot aimed at procrastinators, shares his thoughts around using humor to connect with consumers.",
-  "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
-  "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/"
- },
- {
-  "date": "2026-12-18T12:40:55+00:00",
-  "source": "ExchangeWire",
-  "text": "Our predictions series continues, looking at creativity in the AI age. Let's see what our experts expect over the next 12 months... The post 2027 Predictions: What Does AI Mean for Creativity? appeared first on ExchangeWire.com .",
-  "title": "2027 Predictions: What Does AI Mean for Creativity?",
-  "url": "https://www.exchangewire.com/blog/2026/12/18/2027-predictions-what-does-ai-mean-for-creativity/"
- },
- {
-  "date": "2026-12-18T10:01:00+00:00",
-  "source": "Ad Age",
-  "text": "Creators are discovering that they can turn just about anything into social media ad space, from their foreheads to their toilets and even their dogs. And brands are buying it.",
-  "title": "Creators are turning their foreheads and toilets into ad space—and brands are buying",
-  "url": "https://adage.com/influencers-creators/aa-social-ad-space-foreheads-toilets-dogs-dude-wipes-tubi-clorox/"
- }
+{"date": "2026-12-25T04:52:08+00:00", "source": "StreamTV Insider", "text": "Holiday messaging and imagery were winners among November’s new streaming ads, per iSpot.", "title": "Food, festive ads fight it out for best new November CTV spots", "url": "https://www.streamtvinsider.com/advertising/food-festive-ads-fight-it-out-best-new-november-ctv-spots"},
+{"date": "2026-12-25T04:52:08+00:00", "source": "StreamTV Insider", "text": "In this Road to the Show installment, dentsu's Christian McAlinden advises how European brands and ad buyers can better leverage CTV and unlock its full potential to drive desired results.", "title": "Industry Voices: From brand building to buying – CTV’s next act in Europe", "url": "https://www.streamtvinsider.com/advertising/industry-voices-brand-building-buying-ctvs-next-act-europe"},
+{"date": "2026-12-25T04:52:08+00:00", "source": "StreamTV Insider", "text": "Advertiser Perceptions' survey of agency and marketer executives found 73% plan to increase spending on CTV next year, with 66% using incremental or new budgets.", "title": "Advertisers plan to boost CTV investment in 2027", "url": "https://www.streamtvinsider.com/advertising/advertisers-plan-boost-ctv-investment-2027"},
+{"date": "2026-12-25T04:52:08+00:00", "source": "StreamTV Insider", "text": "Join us on the Road to the Show Lisbon with this week's installment covering the value and challenge of CTV home screen advertising in Europe.", "title": "The CTV home screen opportunity in Europe", "url": "https://www.streamtvinsider.com/advertising/ctv-home-screen-opportunity-europe"},
+{"date": "2026-12-25T04:52:08+00:00", "source": "StreamTV Insider", "text": "Nielsen took DoubleVerify and its ad verification platform private for $13.60 per share.", "title": "Nielsen completes $2.15B DoubleVerify buy", "url": "https://www.streamtvinsider.com/advertising/nielsen-completes-215b-doubleverify-buy"},
+{"date": "2026-12-25T04:52:08+00:00", "source": "StreamTV Insider", "text": "TVREV's Alan Wolk unpacks V's proposal for a new TV measurement system called VIP (Verified Inch Price) that bases ad buying on TV size and device location demographics.", "title": "Wolk’s Week in Review: Can V Really Shake Up TV Measurement?", "url": "https://www.streamtvinsider.com/advertising/wolks-week-review-can-v-really-shake-tv-measurement"},
+{"date": "2026-12-24T19:10:06+00:00", "source": "Digital Signage Pulse", "text": "Just before Christmas, Meta started a Dooh campaign to promote their AI-Agent Muse. For 7 days Picadilly Lights is showing 3D animations of the AI-Agent helping with holiday chores. Meta launched a DooH campaign featuring its AI-Agent Muse. It was planned by Sparkfoundry. The highlight of the campaign is a 3D Deepscreen showcase on the […]", "title": "Meta’s AI-agent Muse on Piccadilly Lights: Tech giants need real-life billboards to advertise (Invidis)", "url": "https://digitalsignagepulse.com/news/metas-ai-agent-muse-on-piccadilly-lights-tech-giants-need-real-life-billboards-to-advertise/"},
+{"date": "2026-12-24T14:52:39+00:00", "source": "Digital Signage Pulse", "text": "Thursday, January 7 | 2:00 PM–2:40 PM PT, LVCC, West Hall, Level 2, W218 Panelists: – Matt Milne, CRO & President, TiVo Ads, Xperi – Christiana Cacciapuoti, SVP of Growth, Madhive – Eason Zhu, CTO, Weprotalk Technology (Hong Kong) Co., Limited – Matt Van Houten, SVP – Product, Operations & Business Development, DIRECTV – Moderator: […]", "title": "OAAA’s panel at CES 2027: High-Resolution Displays as a Retail and Experience Driver – January 7 2:00 PM–2:40 PM PT", "url": "https://digitalsignagepulse.com/news/oaaas-panel-at-ces-2027-high-resolution-displays-as-a-retail-and-experience-driver-january-7-200-pm-240-pm-pt/"},
+{"date": "2026-12-24T14:46:55+00:00", "source": "Digital Signage Pulse", "text": "Hackers gained unauthorized access to digital advertising billboards across İstanbul on Monday morning, displaying the slogan “Fascism will be defeated, freedom will prevail” and prompting an investigation by the İstanbul Metropolitan Municipality, the BirGün daily reported. Photographs circulating on social media showed an image of a hooded hacker along with a hammer and sickle on […]", "title": "Hackers display anti-fascist slogan on digital billboards across İstanbul (Turkish Minute)", "url": "https://digitalsignagepulse.com/news/hackers-display-anti-fascist-slogan-on-billboards-across-istanbul/"},
+{"date": "2026-12-24T14:06:00+00:00", "source": "Digital Signage Pulse", "text": "Nurlan Urazbaev is editor-in-chief of digitalsignagepulse.com – the global DOOH news monitor. Nurlan’s career spans three decades of working in international broadcasting, advertising and DOOH ad tech marketing. Billboard Insider asked Nurlan to reflect on the biggest out of home news stories of 2026 and the stories he’ll be watching in 2027. To me, the […]", "title": "The biggest OOH stories of 2026 and what to watch in 2027 (Billboard Insider)", "url": "https://digitalsignagepulse.com/news/the-biggest-ooh-stories-of-2026-and-what-to-watch-in-2027/"},
+{"date": "2026-12-24T11:40:59+00:00", "source": "TVNewsCheck", "text": "Underlying monthly inflation eased in November as U.S. consumers increased spending, providing evidence of continued economic momentum heading into 2027. The post Surging Holiday Sales Signal More Ad Competition appeared first on TV News Check .", "title": "Surging Holiday Sales Signal More Ad Competition", "url": "https://tvnewscheck.com/business/article/surging-holiday-sales-signal-more-ad-competition/"},
+{"date": "2026-12-24T10:31:09+00:00", "source": "Broadband TV News", "text": "A1 Slovenija is the latest Slovenian television operator to announce plans to restore the ability of viewers to skip commercials during time-shifted viewing of Pro Plus channels. According to local […]", "title": "A1 Slovenija joins revolt over Pro Plus ad-skipping restrictions", "url": "https://www.broadbandtvnews.com/2026/12/24/a1-slovenija-joins-revolt-over-pro-plus-ad-skipping-restrictions/"},
+{"date": "2026-12-24T08:57:48+00:00", "source": "OOH Today", "text": "Taking an Extended Holiday. We'll be back on Monday, December 28th The post —OOH Is Never on Holiday first appeared on OOH TODAY .", "title": "—OOH Is Never on Holiday", "url": "https://oohtoday.com/ooh-is-never-on-holiday/"},
+{"date": "2026-12-24T07:36:01+00:00", "source": "PPC Land", "text": "A Washington DC judge lets a consumer group sue Meta over claims it fights scam ads, OpenAI rations GPT-Ada and Vermont widens its data broker law in January.", "title": "Judge lets consumer group sue Meta over its claims that it fights scam ads", "url": "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/"},
+{"date": "2026-12-24T05:35:11+00:00", "source": "AdExchanger", "text": "For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement standards. A more unified approach to consumer privacy. While I would happily welcome all of those things, I have something a little more personal in mind this […] The post All I Want For Christmas Is Paren", "title": "All I Want For Christmas Is Parental Control Over Streaming Ads", "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/"},
+{"date": "2026-12-24T05:03:28+00:00", "source": "AdExchanger", "text": "Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing. The post Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic appeared first on AdExchanger .", "title": "Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic", "url": "https://www.adexchanger.com/daily-news-roundup/thursday-24122026/"},
+{"date": "2026-12-24T05:01:00+00:00", "source": "Digiday", "text": "2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.", "title": "Digiday’s guide to what’s in and out for publishers in 2027", "url": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/"},
+{"date": "2026-12-24T05:01:00+00:00", "source": "Digiday", "text": "Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.", "title": "Digiday+ Research: How content formats shape creator campaign performance", "url": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/"},
+{"date": "2026-12-24T05:01:00+00:00", "source": "Digiday", "text": "TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?", "title": "The creator economy’s winners and losers of 2026", "url": "https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/"},
+{"date": "2026-12-24T05:01:00+00:00", "source": "Digiday", "text": "As AI agents threaten to reshape online shopping, TikTok Shop is betting that creators, livestreams and human connection will remain central to how people discover and buy products.", "title": "TikTok Shop looks back on 2026 and sees creators everywhere", "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/"},
+{"date": "2026-12-23T21:12:23+00:00", "source": "PPC Land", "text": "Snack brands launching in Britain cannot count on pixels: green gave away Barbeque and purple gave away Pizza. How much of a pack can a paid ad still show?", "title": "Blurred pack, clear flavour: UK watchdog bans two Arnott's Shapes ads", "url": "https://ppc.land/blurred-pack-clear-flavour-uk-watchdog-bans-two-arnotts-shapes-ads/"},
+{"date": "2026-12-23T21:06:25+00:00", "source": "PPC Land", "text": "Help pages for Smart campaigns now point new advertisers to Performance Max. Old campaigns still run, setup steps remain online, and no final date is given.", "title": "Google's easiest ad campaign now comes with a forwarding address", "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"},
+{"date": "2026-12-23T20:55:57+00:00", "source": "PPC Land", "text": "State lawyers want $2,500 for every violation, and millions of Californians have played. DraftKings says it will keep running its contests. What happens next?", "title": "California sues DraftKings over games Google won't advertise there", "url": "https://ppc.land/california-sues-draftkings-over-games-google-wont-advertise-there/"},
+{"date": "2026-12-23T20:47:51+00:00", "source": "PPC Land", "text": "A €65 laser session that cost €390 and a UK discount shown to Irish shoppers also broke the rules. Zara won with a detailed reply and medical certificates.", "title": "Five advertisers gave Ireland's ad watchdog no answer. All five lost", "url": "https://ppc.land/five-advertisers-gave-irelands-ad-watchdog-no-answer-all-five-lost/"},
+{"date": "2026-12-23T20:45:57+00:00", "source": "PPC Land", "text": "Texas proved at least one violation over Family Pairing, but no penalty is set. Whether hashed data sent to ad-measurement firms breaks the law is undecided.", "title": "A parent on TikTok can be anyone. A Texas judge says that breaks the law", "url": "https://ppc.land/a-parent-on-tiktok-can-be-anyone-a-texas-judge-says-that-breaks-the-law/"},
+{"date": "2026-12-23T20:42:43+00:00", "source": "PPC Land", "text": "Alcohol-free Stella fronts Netflix's Emily in Paris send-off in three countries, but Canada waits until early 2027 for the bottle. Who is the campaign for?", "title": "Canada gets the Stella Artois ad before it gets the beer", "url": "https://ppc.land/canada-gets-the-stella-artois-ad-before-it-gets-the-beer/"},
+{"date": "2026-12-23T20:41:25+00:00", "source": "PPC Land", "text": "Season one drew over 21 million views and hit No. 1 in 26 countries. Filming on The Redeemer starts in summer 2027, so its premiere falls into the ad-plan era.", "title": "Netflix will have ads in Norway before Harry Hole is back", "url": "https://ppc.land/netflix-will-have-ads-in-norway-before-harry-hole-is-back/"},
+{"date": "2026-12-23T20:37:48+00:00", "source": "PPC Land", "text": "Lock Upp's first Netflix run passed 125 million viewing hours, up from 50 million in July. India still has no Netflix ad plan, so where does that leave brands?", "title": "Netflix's biggest show in India returns January 16, with no ad breaks to sell", "url": "https://ppc.land/netflixs-biggest-show-in-india-returns-january-16-with-no-ad-breaks-to-sell/"},
+{"date": "2026-12-23T20:23:04+00:00", "source": "PPC Land", "text": "Intentional Discovery would let Gemini explain why a sponsored product fits. Advertisers still cannot buy AI placements directly or see how those ads perform.", "title": "Google's AI answers earn fewer ad clicks. Now it wants credit for a glance", "url": "https://ppc.land/googles-ai-answers-earn-fewer-ad-clicks-now-it-wants-credit-for-a-glance/"},
+{"date": "2026-12-23T15:14:24+00:00", "source": "Digiday", "text": "Partner insights from Snap, Inc. As consumers spend more time communicating through private messages on social media, platforms are beginning to introduce advertising into spaces traditionally reserved for conversations between friends and family. In-message advertising complements existing social placements by giving brands another way to connect with audiences, but doesn’t replace other parts of", "title": "How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps", "url": "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/"},
+{"date": "2026-12-23T14:53:07+00:00", "source": "Digital Signage Pulse", "text": "By Park Yuna: In Seoul's Myeong-dong, the biggest attractions this Christmas are not inside the department stores, but on their walls. Crowds gather outside Lotte Department Store, looking up at a newly unveiled, 77-meter-wide media facade as colorful images unfold across its Young Plaza building. A few blocks away, visitors hold up their phones to […]", "title": "Seoul wants its own Times Square. Is Myeong-dong ready? (The Korea Herald)", "url": "https://digitalsignagepulse.com/news/seoul-wants-its-own-times-square-is-myeong-dong-ready/"},
+{"date": "2026-12-23T14:49:43+00:00", "source": "Digital Signage Pulse", "text": "Barry Frey, President of DPAA: As we look back on 2026, one of the most important developments in advertising as a result of the massive disruption caused by AI was something that might initially seem counterintuitive: the more artificial our world became, the real world proved more valuable. AI showed how it can transform how […]", "title": "DPAA’s Barry Frey: reality wins in an AI world (Invidis)", "url": "https://digitalsignagepulse.com/news/dpaas-barry-frey-reality-wins-in-an-ai-world/"},
+{"date": "2026-12-23T14:40:48+00:00", "source": "Digital Signage Pulse", "text": "At least six digital signage CMS platforms are reported to have been hit by a series of AI-assisted security breaches in the last week. The consequences of the attacks were first reported online on Saturday night, when leading CMS provider Yodeck said it had received reports of blank screens from customers. Digital signage consultancy invidis […]", "title": "Cyberattacker breaches six digital signage CMS platforms (AVInteractive)", "url": "https://digitalsignagepulse.com/news/cyberattacker-breaches-six-digital-signage-cms-platforms/"},
+{"date": "2026-12-23T14:33:23+00:00", "source": "Digital Signage Pulse", "text": "Margot Taylor, Amazon Ads: For marketers heading into budget conversations, it’s worth looking at how streaming, display and retail media are reported internally. If three teams measure their work separately, they may miss part of the story or give more than one channel credit for the same purchase. It’s also worth asking retail media partners […]", "title": "Why proof, not screens, will drive retail media growth in Canada (Marketing News Canada)", "url": "https://digitalsignagepulse.com/news/why-proof-not-screens-will-drive-retail-media-growth-in-canada/"},
+{"date": "2026-12-23T14:13:39+00:00", "source": "Digital Signage Pulse", "text": "SignValue’s take: four things caught our attention: Lamar has more billboard faces than the next 10 out-of-home competitors. The best margins in the business. Lamar’s cashflow margin is 46.7%. Being bigger has led to scale economies. This takes discipline. OUTFRONT spent 10 years under Jeremy Male growing revenue without growing cashflow. Local local local. Local […]", "title": "Lamar Advertising vs competition: bigger than everyone else, the best margins in the business (Billboard Insider)", "url": "https://digitalsignagepulse.com/news/lamar-advertising-vs-competition-bigger-than-everyone-else-the-best-margins-in-the-business/"},
+{"date": "2026-12-23T13:16:53+00:00", "source": "Beet.TV", "text": "LONDON – Having successfully monetized the television commercial break, the pause button and virtually every other moment of human inactivity in the living room, the advertising industry has identified another lucrative opportunity. It’s the period of marital discord that precedes the selection of something to watch. The home screen of a connected television is becoming […]", "title": "There’s Advertising Gold in Time It Takes Deciding What to Watch: Magnite’s Leon Siotis", "url": "https://www.beet.tv/2026/12/theres-advertising-gold-in-time-it-takes-deciding-what-to-watch-magnites-leon-siotis.html"},
+{"date": "2026-12-23T11:12:08+00:00", "source": "PPC Land", "text": "Data on 370 million Europeans is at stake, a Dutch foundation says. Its Amsterdam hearing falls two weeks after the move. Can Frankfurt act before January 1?", "title": "Criteo is moving to America. A lawsuit wants Europe's data to stay", "url": "https://ppc.land/criteo-is-moving-to-america-a-lawsuit-wants-europes-data-to-stay/"},
+{"date": "2026-12-23T11:00:00+00:00", "source": "ExchangeWire", "text": "In our final 2027 predictions feature, we look at the importance of creators on the media plan, and how that will shift over the next 12 months… The post 2027 Predictions: Creators and Media Converge? appeared first on ExchangeWire.com .", "title": "2027 Predictions: Creators and Media Converge?", "url": "https://www.exchangewire.com/blog/2026/12/23/2027-predictions-creators-and-media-converge/"},
+{"date": "2026-12-23T10:00:20+00:00", "source": "AdExchanger", "text": "Meet Hooligan Sports, an Austin-based sports entertainment startup and creator network that is expanding its soccer content footprint while keeping in mind a cautionary tale about succeeding in the field. The post What This Sports Media Startup Learned From Another’s Failure appeared first on AdExchanger .", "title": "What This Sports Media Startup Learned From Another’s Failure", "url": "https://www.adexchanger.com/tv/what-this-sports-media-startup-learned-from-anothers-failure/"},
+{"date": "2026-12-23T09:22:00+00:00", "source": "ExchangeWire", "text": "ExchangeWire columnists Paul Evans and Shirley Marschall have spent 2026 looking at ad tech's challenges. Neither are afraid of offering constructive criticism... Here, they team up to review the year and look at what needs to be done better... The post 2026 in Review: Our Columnists Look Back appeared first on ExchangeWire.com .", "title": "2026 in Review: Our Columnists Look Back", "url": "https://www.exchangewire.com/blog/2026/12/23/2026-in-review-our-columnists-look-back/"},
+{"date": "2026-12-23T09:21:34+00:00", "source": "ExchangeWire", "text": "In today’s Digest: Google rolls back claim on AI clickthroughs; Snapchat putting users in ads?; 2027 predictions… The post Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs appeared first on ExchangeWire.com .", "title": "Digest: Google Removes Blog Claiming AI Leads to ‘Far Fewer’ Clickthroughs", "url": "https://www.exchangewire.com/blog/2026/12/23/digest-google-removes-blog-claiming-ai-leads-to-far-fewer-clickthroughs/"},
+{"date": "2026-12-23T08:35:35+00:00", "source": "PPC Land", "text": "Companies selling them may owe a $900 fee, a $20,000 bond and $200 a day if unregistered. Eight brokers have already paid $435,800. Who else now counts as one?", "title": "Vermont's data broker law reaches cookie IDs and ad segments on January 1", "url": "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/"},
+{"date": "2026-12-23T08:25:09+00:00", "source": "Advanced Television", "text": "Nielsen, the specialist in audience measurement, has released the Q3 2026 Ad Supported Gauge report, which reveals that broadcast represented 26.9 per cent of ad-supported viewing in the US, gaining 0.3 share points from Q2 and 0.5 share points year-over-year, reflecting a lift likely driven by the FIFA World Cup coverage in July. Overall, ad-supported […]", "title": "Nielsen: Broadcast gains ad supported viewing share in Q3", "url": "https://www.advanced-television.com/2026/12/23/nielsen-broadcast-gains-ad-supported-viewing-share-in-q3/"},
+{"date": "2026-12-23T08:13:04+00:00", "source": "OOH Today", "text": "A holiday estimate from the StreetMetrics North Pole desk The post Out-of-Home Is the Only Ad Santa Sees first appeared on OOH TODAY .", "title": "Out-of-Home Is the Only Ad Santa Sees", "url": "https://oohtoday.com/out-of-home-is-the-only-ad-santa-sees/"},
+{"date": "2026-12-23T08:06:48+00:00", "source": "PPC Land", "text": "Display, video and audio budgets in six countries keep the old fee math until spring. Old report pages still vanish on January 31, so what has yet to move over?", "title": "Amazon's January ad fee change slips to April. The report deletion does not", "url": "https://ppc.land/amazons-january-ad-fee-change-slips-to-april-the-report-deletion-does-not/"},
+{"date": "2026-12-23T07:38:21+00:00", "source": "PPC Land", "text": "Google will ban unauthorised AI agents from DV360 in January while testing ads inside its AI answers, as Wise Music sues Anthropic and Suno for up to $875m.", "title": "Google bars AI agents from DV360 as it tests ads inside its AI answers", "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/"},
+{"date": "2026-12-23T07:20:20+00:00", "source": "OOH Today", "text": "Historic beachfront broadcast and immersive fan experiences create a new frontier for experiential marketing and premium waterfront advertising. The post ESPN’s Super Bowl Beach Broadcast Opens a New Frontier for Waterfront Advertising first appeared on OOH TODAY .", "title": "ESPN’s Super Bowl Beach Broadcast Opens a New Frontier for Waterfront Advertising", "url": "https://oohtoday.com/espns-super-bowl-beach-broadcast-opens-a-new-frontier-for-waterfront-advertising/"},
+{"date": "2026-12-23T06:15:14+00:00", "source": "OOH Today", "text": "The latest offering includes eight digital Unipoles and two static Hoardings, creating new investment opportunities within Dubai’s growing out-of-home advertising sector. The post Mada Media announces new bid for 10 advertising assets across Dubai first appeared on OOH TODAY .", "title": "Mada Media announces new bid for 10 advertising assets across Dubai", "url": "https://oohtoday.com/mada-media-announces-new-bid-for-10-advertising-assets-across-dubai/"},
+{"date": "2026-12-23T05:03:04+00:00", "source": "AdExchanger", "text": "Bigger ≠ Better Despite the pomp and circumstance surrounding ChatGPT Ads, OpenAI’s key new revenue line is still scrabbling. Since launching in March, ChatGPT Ads has grown from 602 advertisers to more than 185,000, per research from Similarweb. To be fair, that’s a lot of new advertisers. But there are cracks in the facade, too. […] The post OpenAI’s Ad Growth Stalls; Safari On The Global Privac", "title": "OpenAI’s Ad Growth Stalls; Safari On The Global Privacy Control Bandwagon", "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-23122026/"},
+{"date": "2026-12-23T05:01:00+00:00", "source": "Digiday", "text": "Shaken, stirred and served with a garnish of ad tech drama", "title": "Digiday’s holiday menu: If the platforms were cocktails", "url": "https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/"},
+{"date": "2026-12-23T05:01:00+00:00", "source": "Digiday", "text": "Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here is a second installment of their answers.", "title": "Media agency execs’ predictions on what’s going to influence them the most in 2027, part 2", "url": "https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/"},
+{"date": "2026-12-23T05:01:00+00:00", "source": "Digiday", "text": "A product page may describe a dress as an embroidered maxi, but that tells the assistant little about how formal it is.", "title": "Fashion’s AI shopping agents need a better brief from brands", "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/"},
+{"date": "2026-12-22T23:51:39+00:00", "source": "Digital Signage Pulse", "text": "by Florian Rotberg: Since Sunday, several digital signage CMS providers have been targeted, with Yodeck and Novisign the most prominent to be affected. Screenly has reported that it has been under constant attack since Monday morning. The same actor has successfully infiltrated at least six CMS platforms (Algomill, Ez Ad TV, Grafana, Novisign, Rockbot, Yodeck) […]", "title": "Update: At least six digital signage CMS platforms have been infiltrated in the past days (Invidis)", "url": "https://digitalsignagepulse.com/news/at-least-six-digital-signage-cms-platforms-have-been-infiltrated-in-the-past-days/"},
+{"date": "2026-12-22T21:04:37+00:00", "source": "PPC Land", "text": "Bots and custom scripts that click through campaigns count too, AI or not. Advertisers have until January 2027 to move, and Google has yet to name an exact day.", "title": "Google to AI agents: hands off DV360, use the service entrance", "url": "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/"},
+{"date": "2026-12-22T21:03:29+00:00", "source": "PPC Land", "text": "Chicken Soup for the Soul, Cognella and John Carreyrou's company want a ruling on 2,348 books before any trial. Can buying a book later excuse taking it first?", "title": "Meta could buy the books. Publishers say it pirated them first", "url": "https://ppc.land/meta-could-buy-the-books-publishers-say-it-pirated-them-first/"},
+{"date": "2026-12-22T21:01:29+00:00", "source": "PPC Land", "text": "Suing on the ad firm's behalf now takes 3% of its stock, about 1.95 million shares. Holders with 66% of the votes approved it in writing. What can the rest do?", "title": "Viant is now a Texas company, and small investors lose a way to sue", "url": "https://ppc.land/viant-is-now-a-texas-company-and-small-investors-lose-a-way-to-sue/"},
+{"date": "2026-12-22T20:53:30+00:00", "source": "PPC Land", "text": "Accounts with no spend for 15 months are canceled automatically. Google's help pages now warn that some may never be reopened, and give no cutoff for the wait.", "title": "Google Ads deletes \"always\" from its promise on canceled accounts", "url": "https://ppc.land/google-ads-deletes-always-from-its-promise-on-canceled-accounts/"},
+{"date": "2026-12-22T20:51:14+00:00", "source": "PPC Land", "text": "YouTube and Demand Gen buyers on Google's allowlist get a column for first-time brand searches. The same person can qualify twice, so what does \"new\" measure?", "title": "Google Ads will call a brand search \"new\" again after 53 days", "url": "https://ppc.land/google-ads-will-call-a-brand-search-new-again-after-53-days/"},
+{"date": "2026-12-22T20:36:56+00:00", "source": "PPC Land", "text": "Search advertisers who never wrote a callout may still find one in Headline 1, 2 or 3, lifted from their own landing page. Who decides, and what keeps it out?", "title": "The line under a Google ad can now be promoted to headline", "url": "https://ppc.land/the-line-under-a-google-ad-can-now-be-promoted-to-headline/"},
+{"date": "2026-12-22T20:35:30+00:00", "source": "PPC Land", "text": "Drug makers now have 33 approved locations for over-the-counter ads, up from 28. Certification still applies, and Vietnam adds a test. What about Shopping?", "title": "Google puts five Southeast Asian countries on its medicine ad list", "url": "https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/"},
+{"date": "2026-12-22T20:20:15+00:00", "source": "TVNewsCheck", "text": "Tech industry organizations are urging the Supreme Court to grant Meta Platform's request to review a Washington state law requiring companies to disclose detailed information about online political ads. The post Tech Industry To SCOTUS: Kill Political Ad Disclosure Law appeared first on TV News Check .", "title": "Tech Industry To SCOTUS: Kill Political Ad Disclosure Law", "url": "https://tvnewscheck.com/regulation/article/tech-industry-to-scotus-kill-political-ad-disclosure-law/"},
+{"date": "2026-12-22T20:09:16+00:00", "source": "Digiday", "text": "Partner insights from Snap Inc. Social media has traditionally centered on public-facing feeds, video and creator content. However, consumers are increasingly using social platforms for private conversations — and that has major implications for how advertisers reach audiences. Fifty-three percent of U.S. Gen Zers use social media primarily for direct messaging rather than public posting, […]", "title": "What marketers need to know about messaging as a media channel", "url": "https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/"},
+{"date": "2026-12-22T20:00:16+00:00", "source": "The Desk", "text": "Traditional television accounted for 51.8 percent of ad-supported viewing, Nielsen said; broadcast was the only unit to increase its share of TV time.— This story first appears at TheDesk.net , a premium source for original news and analysis on the business of media and technology. Never miss a story — make sure our stories appear in your Google search results by adding us as a trusted source , an", "title": "Nielsen: Broadcast gains share of ad-supported viewing in Q3", "url": "https://thedesk.net/2026/12/nielsen-q3-ad-supported-gauge-2026/"},
+{"date": "2026-12-22T19:38:32+00:00", "source": "Digiday", "text": "Partner insights from CMI Media Group As audiences seek more meaningful connections beyond their screens, brands are exploring new ways to show up in the real-world moments that inspire and energize consumers. However, experiential marketing has often been overlooked as a way for pharmaceutical brands to connect with patients and caregivers. Recently introduced by CMI […]", "title": "How experiential marketing is creating new engagement opportunities for pharma brands", "url": "https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/"},
+{"date": "2026-12-22T17:55:20+00:00", "source": "The Desk", "text": "The agreement covers national and local television, Peacock, mobile platforms and NBC Universal's free, ad-supported streaming channels.— This story first appears at TheDesk.net , a premium source for original news and analysis on the business of media and technology. Never miss a story — make sure our stories appear in your Google search results by adding us as a trusted source , and sign up for ", "title": "Nielsen signs multiyear measurement agreement with Comcast, NBC Universal", "url": "https://thedesk.net/2026/12/nielsen-comcast-nbc-universal-measurement-agreement/"},
+{"date": "2026-12-22T15:01:05+00:00", "source": "Digital Signage Pulse", "text": "Roxanne Harley, VP Strategy & Growth, Azerion: 58% of OOH users cite measurement and attribution uncertainty as a barrier to investment. The significant advances in measurement capabilities should see greater adoption of incrementality testing and cross-media measurement in 2027, as industry understanding catches up with what's already possible. OOH's biggest opportunity is to marry the […]", "title": "Industry executives make predictions for OOH advertising in 2027 (ExchangeWire)", "url": "https://digitalsignagepulse.com/news/industry-executives-make-predictions-for-ooh-advertising-in-2027/"},
+{"date": "2026-12-22T15:00:19+00:00", "source": "Digital Signage Pulse", "text": "Sandhi Sarun: India’s out-of-home (OOH) advertising industry is projected to grow faster than the overall advertising market in 2026, buoyed by new airports, expanding metro networks, digitisation of traditional inventory and a widening advertiser base. Yet, even as the medium expands its physical footprint, questions around pricing, profitability and advertiser returns remain unresolved. While me", "title": "India’s OOH ad industry finds growth, but the question of effectiveness persists (Exchange4Media)", "url": "https://digitalsignagepulse.com/news/indias-ooh-industry-finds-growth-but-the-question-of-effectiveness-persists/"},
+{"date": "2026-12-22T14:36:06+00:00", "source": "Digital Signage Pulse", "text": "Dan Berthiaume: Walmart Inc. will provide Sam’s Club and international retail media network advertisers the same functionality it offers U.S. advertisers. In the first half of 2027, the discount retailer’s Walmart Connect retail media network (launched in 2021 as a revamped version of the Walmart Media Group) will offer the same search and display capabilities […]", "title": "Walmart Connect to extend ad capabilities to Sam’s Club, international (Chain Store Age)", "url": "https://digitalsignagepulse.com/news/walmart-connect-to-extend-ad-capabilities-to-sams-club-international/"},
+{"date": "2026-12-22T14:32:31+00:00", "source": "Digital Signage Pulse", "text": "Tiberiu Dănețiu, Board Member and Director of Corporate Affairs & Retail Media at Auchan Romania: This year, we took Auchan’s Retail Media ecosystem to the next level by launching our new in-store digital concept at Auchan Drumul Taberei, featuring Romania’s first immersive LED entrances and transforming the very architecture of the store into a communication […]", "title": "Auchan’s Retail Media has launched in-store ad network in Romania (Business Review EU)", "url": "https://digitalsignagepulse.com/news/auchans-retail-media-has-launched-in-store-ad-network-in-romania/"},
+{"date": "2026-12-22T14:08:13+00:00", "source": "Digital Signage Pulse", "text": "Interview with Chris Rothfelder: They’re kind of things that are so easy to overlook, like properly defining the parties to the lease. You’ve been negotiating your lease with John Smith for the past six months, and so instinctively you write John Smith as the lessor when the actual property owner is Smith Incorporated. Really making […]", "title": "Two mistakes out-of-home ad operators make in leases (Billboard Insider)", "url": "https://digitalsignagepulse.com/news/two-mistakes-out-of-home-ad-operators-make-in-leases/"},
+{"date": "2026-12-22T13:00:28+00:00", "source": "AdExchanger", "text": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from improving monetization and advertising effectiveness to building deeper, more sustained relationships with viewers. We asked three Wurl executives how […] The post How The Business O", "title": "How The Business Of Streaming TV Will Transform In 2027", "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/"},
+{"date": "2026-12-22T13:00:00+00:00", "source": "ExchangeWire", "text": "Our predictions series continues, this time a panel of experts looks at attention, quality and the signals that will define how media is bought in 2027... The post 2027 Predictions: Which Metric will Buyers Actually Trade On? appeared first on ExchangeWire.com .", "title": "2027 Predictions: Which Metric will Buyers Actually Trade On?", "url": "https://www.exchangewire.com/blog/2026/12/22/2027-predictions-which-metric-will-buyers-actually-trade-on/"},
+{"date": "2026-12-22T09:01:18+00:00", "source": "ExchangeWire", "text": "In today's news: Meta's Muse ad strategy, plus a Hight Court loss; Stagwell moves towards AI-Agent Advertising... The post Digest: Meta’s Muse to be Used for Ad Targeting? appeared first on ExchangeWire.com .", "title": "Digest: Meta’s Muse to be Used for Ad Targeting?", "url": "https://www.exchangewire.com/blog/2026/12/22/digest-metas-muse-to-be-used-for-ad-targeting/"},
+{"date": "2026-12-22T08:15:05+00:00", "source": "OOH Today", "text": "From Red Bull to Rolls, Doomsday to Dune--these are the top 10 OOH creative executions that came to our attention last week! The post OOH Best Creative Last Week Today first appeared on OOH TODAY .", "title": "OOH Best Creative Last Week Today", "url": "https://oohtoday.com/ooh-best-creative-last-week-today-323/"},
+{"date": "2026-12-22T07:15:49+00:00", "source": "OOH Today", "text": "DPAA Plans to Expand the Innovation Hub to Other Major Industry Events Throughout 2027. The post DPAA to Unveil “DOOH Innovation Hub” at CES 2027 first appeared on OOH TODAY .", "title": "DPAA to Unveil “DOOH Innovation Hub” at CES 2027", "url": "https://oohtoday.com/dpaa-to-unveil-dooh-innovation-hub-at-ces-2027/"},
+{"date": "2026-12-22T06:15:31+00:00", "source": "OOH Today", "text": "Multi-year advertising partnership highlights new opportunities across Detroit's elevated transit system and the influence of three accomplished female leaders. The post Brooklyn Outdoor Brokers 3-Year Train Wrap Deal on Detroit People Mover first appeared on OOH TODAY .", "title": "Brooklyn Outdoor Brokers 3-Year Train Wrap Deal on Detroit People Mover", "url": "https://oohtoday.com/brooklyn-outdoor-brokers-3-year-train-wrap-deal-on-detroit-people-mover/"},
+{"date": "2026-12-22T06:15:23+00:00", "source": "AdExchanger", "text": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob Emrich, founder and executive chairman of Infillion, thinks the man […] The post Building The ‘Fully Realized’ Ad Stack appear", "title": "Building The ‘Fully Realized’ Ad Stack", "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/"},
+{"date": "2026-12-22T05:03:55+00:00", "source": "AdExchanger", "text": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger .", "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs", "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/"},
+{"date": "2026-12-22T05:01:00+00:00", "source": "Digiday", "text": "Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.", "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari", "url": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/"},
+{"date": "2026-12-22T05:01:00+00:00", "source": "Digiday", "text": "AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel.", "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?", "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/"},
+{"date": "2026-12-22T05:01:00+00:00", "source": "Digiday", "text": "Von Dutch has been on a mission to shed its association with Y2K and turn it into a modern lifestyle brand.", "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years", "url": "https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/"},
+{"date": "2026-12-22T05:01:00+00:00", "source": "Digiday", "text": "Marketers weighed ChatGPT ads, AI visibility and agent-led media buying as 2026 shifts AI from experiment to infrastructure.", "title": "The 3 biggest AI decisions marketers made in 2026", "url": "https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/"},
+{"date": "2026-12-22T02:47:33+00:00", "source": "Digital Signage Pulse", "text": "Yodeck, Screenly and Novisign targeted – invidis urges vigilance across support teams. by Florian Rotberg: The digital signage industry is facing a wave of attacks on CMS platforms. Since Sunday, several software providers have been targeted, with Yodeck the first to be affected. Screenly has reported that it has been under constant attack since Monday […]", "title": "Digital signage industry on alert as CMS providers are under attack (Invidis)", "url": "https://digitalsignagepulse.com/news/digital-signage-industry-on-alert-as-cms-providers-are-under-attack/"},
+{"date": "2026-12-22T02:45:51+00:00", "source": "Digital Signage Pulse", "text": "By Florian Rotberg: Thousands of networks still operate with aging media players, outdated operating systems, unpatched devices and software versions that should have been retired years ago. Unlike enterprise IT environments, digital signage networks often have long replacement cycles, fragmented ownership and complicated operational structures. Who is responsible for updating a media player insta", "title": "One of digital signage’s biggest vulnerabilities is not necessarily the latest CMS platform. It is the installed base (Invidis)", "url": "https://digitalsignagepulse.com/news/one-of-digital-signages-biggest-vulnerabilities-is-not-necessarily-the-latest-cms-platform-it-is-the-installed-base/"},
+{"date": "2026-12-22T02:37:54+00:00", "source": "Digital Signage Pulse", "text": "by Florian Rotberg: The real revolution is happening inside the systems, in software, AI, cybersecurity and the technology stacks that connect displays, content, data and enterprise platforms. And that is precisely why ISE 2027 could be one of the most important editions in years. AI and cybersecurity are rewriting the rules For decades, our industry […]", "title": "Opinion: The biggest revolution in digital signage won’t be on display (Invidis)", "url": "https://digitalsignagepulse.com/news/opinion-the-biggest-revolution-in-digital-signage-wont-be-on-display/"},
+{"date": "2026-12-21T22:32:55+00:00", "source": "TVREV", "text": "The latest video from our Thought Leaders Circle features Taylor Stewart, VP, Growth and Emerging Channels at TripleLift.", "title": "CTV And Social Video Are Better Together For Gen Z And Gen Alpha", "url": "https://www.tvrev.com/ctv-and-social-video-are-better-together-for-gen-z-and-gen-alpha/"},
+{"date": "2026-12-21T21:37:40+00:00", "source": "Beet.TV", "text": "LONDON — CTV inherited much of its supply chain from mobile and display, where one screen served one user and one brand. Bérangère Degni-Rezé, head of TV Plus EMEA at Samsung Ads, thinks that borrowed design explains some of CTV’s inefficiencies. A television in a living room works differently, she says, and the supply chain […]", "title": "Samsung Ads’ Bérangère Degni-Rezé: Judge CTV Intermediaries on Value", "url": "https://www.beet.tv/2026/12/samsung-ads-berangere-degni-reze-judge-ctv-intermediaries-on-value.html"},
+{"date": "2026-12-21T21:37:17+00:00", "source": "Beet.TV", "text": "RANCHO PALOS VERDES, Calif. – Somewhere in America, a 24-year-old media planner is one accidental deletion of a spreadsheet column away from causing a financial crisis that would require congressional hearings. Such is the state of technological advancement in an advertising industry that’s spending considerable time discussing the potential of artificial intelligence while entrusting billions […]", "title": "DatafuelX’s Dan Aversano Wants AI to Save Advertising from Terrifying Dependence on Excel", "url": "https://www.beet.tv/2026/12/datafuelxs-dan-aversano-wants-ai-to-save-advertising-from-terrifying-dependence-on-excel.html"},
+{"date": "2026-12-21T19:48:00+00:00", "source": "Marketing Dive", "text": "One format builds off of popular in-store demos while the retailer is also introducing offsite retargeting on Facebook and Instagram.", "title": "Sam’s Club rolls out new ad options as e-commerce surges", "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/"},
+{"date": "2026-12-21T18:51:02+00:00", "source": "Digiday", "text": "Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market audience. The problem is timing. A behavioral signal records what […]", "title": "Advertisers are shifting from what consumers did to what households are likely to do next", "url": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/"},
+{"date": "2026-12-21T15:11:23+00:00", "source": "Digital Signage Pulse", "text": "Perion’s board continues to back Affle’s $11.70-per-share acquisition offer following the withdrawal of a rival bid. Shareholders will vote on December 31, 2026. Global technology company Affle 3i’s proposed $420 million acquisition of Israeli advertising technology company Perion Network is proceeding to a shareholder vote after a third party withdrew its competing acquisition proposal. In […]", "title": "Affle’s $420 million Perion deal heads to shareholder vote as competing bid is withdrawn (BMI)", "url": "https://digitalsignagepulse.com/news/affles-420-million-perion-deal-heads-to-shareholder-vote-as-competing-bid-is-withdrawn/"},
+{"date": "2026-12-21T15:04:00+00:00", "source": "Marketing Dive", "text": "Placing the tournament behind a paywall limits advertisers’ reach and likely won’t deliver a meaningful gain in paid subscribers, the research firm predicts.", "title": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester", "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/"},
+{"date": "2026-12-21T14:50:32+00:00", "source": "Digital Signage Pulse", "text": "Imagine a media buyer walking past a double-sided digital kiosk outside a train station at 4 p.m. Both sides are running the same ad. On the side facing the station, she can read the offer. On the street side, she can see the headline, but the price is barely legible. The network operator sends her […]", "title": "When proof of play isn’t proof of visibility: the hardware blind spot in DOOH and how to fix it", "url": "https://digitalsignagepulse.com/news/when-proof-of-play-isnt-proof-of-visibility-the-hardware-blind-spot-in-dooh-and-how-to-fix-it/"},
+{"date": "2026-12-21T14:47:05+00:00", "source": "Digital Signage Pulse", "text": "by Florian Rotberg. 98 percent of players are back online, while content uploads remain blocked. The attack on one of the industry’s largest CMS platforms is a warning for the whole digital signage sector. An unauthorized party gained access to Yodeck’s cloud infrastructure on 19 December 2026 and used it to push an unauthorized app […]", "title": "Digital signage software provider Yodeck recovers after serious security incident (Invidis)", "url": "https://digitalsignagepulse.com/news/digital-signage-software-provider-yodeck-recovers-after-serious-security-incident/"},
+{"date": "2026-12-21T14:00:00+00:00", "source": "ExchangeWire", "text": "In our latest 2027 prediction piece, an expert panel looks at the biggest challenges facing publishers in the year ahead, and how they can turn them into opportunities… The post 2027 Predictions: Publishing – A Changing Landscape appeared first on ExchangeWire.com .", "title": "2027 Predictions: Publishing – A Changing Landscape", "url": "https://www.exchangewire.com/blog/2026/12/21/2027-predictions-publishing-a-changing-landscape/"},
+{"date": "2026-12-21T10:00:00+00:00", "source": "Ad Age", "text": "Brands found inventive ways to entertain this year, from offbeat comedies to beautifully crafted tear-jerkers.", "title": "The 10 best holiday ads of 2026", "url": "https://adage.com/creativity/campaigns-commercials/aa-best-holiday-ads-2026-apple-disney-geico-mcdonalds-netflix-walmart/"},
+{"date": "2026-12-21T09:45:00+00:00", "source": "Ad Age", "text": "The deadline for 2027 Ad Age Gen Zers to Watch nominations has been extended to Jan. 11.", "title": "2027 Ad Age Gen Zers to Watch deadline extended—how to submit by Jan. 11", "url": "https://adage.com/events-awards/aa-gen-zers-to-watch-2027-advertising-marketing-deadline-extended/"},
+{"date": "2026-12-21T09:00:00+00:00", "source": "ExchangeWire", "text": "In today’s ExchangeWire News Digest, we cover the EU fining TikTok €1.9bn and ordering it to remove addictive design features and The Trade Desk retiring Solimar and moving all accounts to Kokai. The post Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk appeared first on ExchangeWire.com .", "title": "Digest: TikTok Faces €1.9bn EU Fine; Kokai Replaces Solimar Across The Trade Desk", "url": "https://www.exchangewire.com/blog/2026/12/21/digest-tiktok-faces-e1-9bn-eu-fine-kokai-replaces-solimar-across-the-trade-desk/"},
+{"date": "2026-12-21T08:02:47+00:00", "source": "OOH Today", "text": "Career opportunities in out-of-home, including management, printing, mobile billboards, truck sides, and experiential and ... apply, to hr@socialindoor.com. Use the subject line: “OOH Venue Relations Specialist – Denver”... The post —OOH Classifieds Today first appeared on OOH TODAY .", "title": "—OOH Classifieds Today", "url": "https://oohtoday.com/ooh-classifieds-today-178/"},
+{"date": "2026-12-21T07:33:54+00:00", "source": "OOH Today", "text": "Since 2016, OAAA and Geopath have honored OOH campaigns that produce quantifiable results for local businesses ... Here are the eligibility requirements... The post 2027 AWARDS —ENTER! OOH Local Case Study first appeared on OOH TODAY .", "title": "2027 AWARDS —ENTER! OOH Local Case Study", "url": "https://oohtoday.com/2027-awards-enter-ooh-local-case-study/"},
+{"date": "2026-12-21T07:00:38+00:00", "source": "OOH Today", "text": "first major campaign in the Florida market, created with independent creative agency SPARK... across Tampa Bay, Sarasota, Daytona, Ocala, and Orlando, the campaign spans out-of-home The post “Keep Coasting” first appeared on OOH TODAY .", "title": "“Keep Coasting”", "url": "https://oohtoday.com/keep-coasting/"},
+{"date": "2026-12-21T06:00:13+00:00", "source": "AdExchanger", "text": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist appeared first on AdExchanger .", "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist", "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/"},
+{"date": "2026-12-21T05:35:12+00:00", "source": "AdExchanger", "text": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But now, publishers are using AI-driven custom audiences […] The post Social Media-Esque Performance Optimization Helped The ", "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits", "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/"},
+{"date": "2026-12-21T05:17:59+00:00", "source": "Digital Signage Pulse", "text": "New York, NY – DPAA, the global trade marketing association driving the growth and digitization of out-of-home (OOH) advertising, is launching its DOOH Innovation Hub, a new industry initiative that will debut at CES 2027 in Las Vegas. For the first time at CES, DPAA is bringing together its community of leading out-of-home media owners, […]", "title": "DPAA launches DOOH Innovation Hub at CES 2027", "url": "https://digitalsignagepulse.com/news/dpaa-launches-dooh-innovation-hub-at-ces/"},
+{"date": "2026-12-21T05:03:16+00:00", "source": "AdExchanger", "text": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger .", "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads", "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/"},
+{"date": "2026-12-21T05:01:00+00:00", "source": "Digiday", "text": "On its Dec. 17 earnings call, the Swoosh reported strong demand for its “Vice City” collection.", "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss", "url": "https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/"},
+{"date": "2026-12-20T15:31:21+00:00", "source": "Digital Signage Pulse", "text": "Annual General Meeting to Proceed as Scheduled on December 31, 2026. TEL AVIV, Israel--(BUSINESS WIRE)--Perion Network Ltd. (\"Perion\" or the \"Company\") (Nasdaq & TASE: PERI), an advanced technology leader solving for the complexities of digital advertising through AI-native execution infrastructure, today announced that the third party that submitted the non-binding Competing Proposal during the g", "title": "CTV, digital out-of-home, commerce and retail media provider Perion announces next steps in merger with Affle (BusinessWire)", "url": "https://digitalsignagepulse.com/news/ctv-digital-out-of-home-commerce-and-retail-media-provider-perion-announces-next-steps-in-merger-with-affle/"},
+{"date": "2026-12-20T15:12:59+00:00", "source": "Digital Signage Pulse", "text": "Johannesburg MMC for Economic Development and Spatial Planning, Ayanda Allie, led a crackdown on illegal advertising in the city. As part of this crackdown, billboards from Volkswagen, DStv, Panache Paints, and Castrol were taken down, with Allie warning that they will not relent. “The Johannesburg Property Company is ramping up action against Illegal Outdoor Advertising,” […]", "title": "Crackdown on illegal outdoor advertising in Johannesburg hits Volkswagen, DStv, Castrol, and Panache Paints (Newsday)", "url": "https://digitalsignagepulse.com/news/crackdown-in-outdoor-advertising-in-johannesburg-hits-volkswagen-dstv-castrol-and-panache-paints/"},
+{"date": "2026-12-19T08:03:16+00:00", "source": "OOH Today", "text": "Career opportunities in out-of-home, including management, printing, mobile billboards, truck sides, and experiential and ... The post —OOH Classifieds Today first appeared on OOH TODAY .", "title": "—OOH Classifieds Today", "url": "https://oohtoday.com/ooh-classifieds-today-177/"},
+{"date": "2026-12-19T06:01:39+00:00", "source": "The Desk", "text": "Broadcast and cable accounted for the largest share of ad exposure in October, but streaming is gaining ground, according to Comscore's latest report.— This story first appears at TheDesk.net , a premium source for original news and analysis on the business of media and technology. Never miss a story — make sure our stories appear in your Google search results by adding us as a trusted source , an", "title": "Comscore: Traditional TV retains most TV ad exposure in October", "url": "https://thedesk.net/2026/12/comscore-score-report-october-2026-data/"},
+{"date": "2026-12-19T00:02:46+00:00", "source": "Ad Age", "text": "A new “Interests” connector could unlock valuable consumer insights for marketers and may raise privacy concerns.", "title": "Meta’s Muse will use AI conversations to inform ads on Facebook and Instagram", "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/"},
+{"date": "2026-12-18T15:00:00+00:00", "source": "Marketing Dive", "text": "“Hacks” scribe Pat Regan, who stars in a new spot aimed at procrastinators, shares his thoughts around using humor to connect with consumers.", "title": "How Target is tailoring its holiday ads to reach last-minute shoppers", "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/"},
+{"date": "2026-12-18T12:40:55+00:00", "source": "ExchangeWire", "text": "Our predictions series continues, looking at creativity in the AI age. Let's see what our experts expect over the next 12 months... The post 2027 Predictions: What Does AI Mean for Creativity? appeared first on ExchangeWire.com .", "title": "2027 Predictions: What Does AI Mean for Creativity?", "url": "https://www.exchangewire.com/blog/2026/12/18/2027-predictions-what-does-ai-mean-for-creativity/"},
+{"date": "2026-12-18T10:01:00+00:00", "source": "Ad Age", "text": "Creators are discovering that they can turn just about anything into social media ad space, from their foreheads to their toilets and even their dogs. And brands are buying it.", "title": "Creators are turning their foreheads and toilets into ad space—and brands are buying", "url": "https://adage.com/influencers-creators/aa-social-ad-space-foreheads-toilets-dogs-dude-wipes-tubi-clorox/"}
 ]

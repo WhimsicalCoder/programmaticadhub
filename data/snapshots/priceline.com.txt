@@ -1,0 +1,7 @@
+google.com,pub-5583623279643270,DIRECT
+google.com,pub-8244969383185455,DIRECT
+indexexchange.com,186243,DIRECT
+liveintent.com,4415,DIRECT
+openx.com,539014227,DIRECT
+rubiconproject.com,16130,DIRECT
+rubiconproject.com,17218,DIRECT

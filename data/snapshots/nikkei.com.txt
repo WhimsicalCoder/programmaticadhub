@@ -1,0 +1,6 @@
+google.com,pub-7408331184241567,DIRECT
+impact-ad.jp,3305,DIRECT
+pubmatic.com,155955,DIRECT
+pubmatic.com,157960,DIRECT
+rubiconproject.com,13774,DIRECT
+teads.tv,15752,DIRECT

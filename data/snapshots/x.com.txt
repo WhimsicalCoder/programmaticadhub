@@ -1,0 +1,7 @@
+google.com,pub-3661441281163245,DIRECT
+inmobi.com,96cc28b6e1ab400084467ed0f0a0a29f,DIRECT
+nativo.com,6007,DIRECT
+pubmatic.com,165711,DIRECT
+rubiconproject.com,27094,DIRECT
+triplelift.com,14595,DIRECT
+triplelift.com,14595-EB,DIRECT

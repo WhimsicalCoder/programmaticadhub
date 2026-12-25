@@ -1,0 +1,10 @@
+google.com,pub-2564961138660902,DIRECT
+google.com,pub-8210337028037787,DIRECT
+google.com,pub-9404316924771596,DIRECT
+lijit.com,235972,DIRECT
+nwmediapartners.com,1004,DIRECT
+openx.com,537150268,DIRECT
+openx.com,538959099,RESELLER
+openx.com,539924617,RESELLER
+sovrn.com,235972,DIRECT
+xandr.com,14796,DIRECT

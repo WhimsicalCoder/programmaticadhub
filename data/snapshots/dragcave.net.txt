@@ -1,0 +1,6 @@
+appnexus.com,4052,RESELLER
+contextweb.com,561998,RESELLER
+conversantmedia.com,32612,DIRECT
+google.com,pub-9809178634330480,DIRECT
+openx.com,540031703,RESELLER
+pubmatic.com,158100,RESELLER

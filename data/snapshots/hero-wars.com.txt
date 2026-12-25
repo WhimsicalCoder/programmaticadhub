@@ -1,0 +1,16 @@
+adingo.jp,27573,RESELLER
+advertising.com,7126,RESELLER
+applixir.com,ABD,DIRECT
+appnexus.com,10080,RESELLER
+facebook.com,pub-8637246282765423,RESELLER
+google.com,pub-9871897611748477,RESELLER
+onetag.com,775d7b40364f940,DIRECT
+onetag.com,775d7b40364f940-OB,DIRECT
+pubmatic.com,159855,RESELLER
+pubmatic.com,161593,RESELLER
+rubiconproject.com,11006,RESELLER
+rubiconproject.com,24238,RESELLER
+rubiconproject.com,24240,DIRECT
+rubiconproject.com,24240,RESELLER
+smartadserver.com,4111,RESELLER
+yahoo.com,58905,RESELLER

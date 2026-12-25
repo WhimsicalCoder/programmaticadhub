@@ -1,0 +1,12 @@
+appnexus.com,3820,DIRECT
+google.com,pub-2400833883574909,DIRECT
+indexexchange.com,182276,DIRECT
+indexexchange.com,184043,DIRECT
+nativo.com,5911,DIRECT
+pubmatic.com,157030,DIRECT
+pubmatic.com,160772,DIRECT
+pubmatic.com,32637,DIRECT
+rubiconproject.com,12222,DIRECT
+rubiconproject.com,16240,DIRECT
+triplelift.com,2891,DIRECT
+triplelift.com,2891-EB,DIRECT

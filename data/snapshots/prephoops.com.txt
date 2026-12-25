@@ -1,0 +1,6 @@
+google.com,pub-5678290477615499,DIRECT
+google.com,pub-9901933027289444,DIRECT
+rubiconproject.com,28989,RESELLER
+sharethrough.com,5464-OB,RESELLER
+smartadserver.com,5464-OB,RESELLER
+triplelift.com,14969-EB,DIRECT

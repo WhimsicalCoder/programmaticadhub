@@ -1,0 +1,15 @@
+adtech.com,11300,DIRECT
+aolcloud.net,11300,DIRECT
+appnexus.com,1908,RESELLER
+appnexus.com,7944,RESELLER
+contextweb.com,560806,DIRECT
+districtm.io,100626,DIRECT
+google.com,pub-2025752310091758,DIRECT
+google.com,pub-7220325737934965,DIRECT
+google.com,pub-9628061608401614,DIRECT
+lijit.com,247260,DIRECT
+rhythmone.com,248436562,RESELLER
+rhythmone.com,2851963316,RESELLER
+rhythmone.com,3096168944,RESELLER
+sonobi.com,7ee9e41966,DIRECT
+sovrn.com,247260,DIRECT

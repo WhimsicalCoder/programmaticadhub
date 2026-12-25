@@ -1,0 +1,8 @@
+google.com,pub-1067768462113947,DIRECT
+google.com,pub-2259409436529642,DIRECT
+google.com,pub-3263320582416791,DIRECT
+indexexchange.com,214070,DIRECT
+pubmatic.com,164509,DIRECT
+rubiconproject.com,19318,DIRECT
+sharethrough.com,5968,DIRECT
+smartadserver.com,5968,DIRECT

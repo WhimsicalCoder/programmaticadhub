@@ -1,0 +1,8 @@
+google.com,pub-3667481140385156,DIRECT
+google.com,pub-8099500083149366,RESELLER
+indexexchange.com,212092,RESELLER
+media.net,8CU89HI89,RESELLER
+onetag.com,96270e85fa98b10-OB,RESELLER
+playgama.com,p_276b199e-4284-45c2-a959-9fe84ed85165,DIRECT
+sharethrough.com,5900-OB,RESELLER
+smartadserver.com,5900-OB,RESELLER

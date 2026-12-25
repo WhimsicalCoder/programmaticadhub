@@ -1,0 +1,7 @@
+google.com,pub-3767724411775859,DIRECT
+google.com,pub-6522912635984550,DIRECT
+indexexchange.com,221434,DIRECT
+media.net,8CAXGMDUI,DIRECT
+openx.com,651132819,DIRECT
+pubmatic.com,159855,DIRECT
+rubiconproject.com,22884,DIRECT

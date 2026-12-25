@@ -1,0 +1,8 @@
+appnexus.com,4052,RESELLER
+conversantmedia.com,29244,DIRECT
+exponential.com,66110,DIRECT
+google.com,pub-2051007210431666,RESELLER
+google.com,pub-4679359681480144,RESELLER
+google.com,pub-9446512090355518,DIRECT
+indexexchange.com,176280,RESELLER
+tribalfusion.com,66110,DIRECT

@@ -1,0 +1,16 @@
+appnexus.com,1908,RESELLER
+appnexus.com,6839,DIRECT
+districtm.io,100600,RESELLER
+google.com,csnstores,DIRECT
+google.com,pub-3800150437733354,DIRECT
+google.com,pub-7439041255533808,RESELLER
+indexexchange.com,186812,DIRECT
+liveintent.com,14281,DIRECT
+liveintent.com,38216,DIRECT
+media.net,8CU17386W,DIRECT
+openx.com,537116400,DIRECT
+openx.com,540501161,DIRECT
+rubiconproject.com,13410,DIRECT
+sharethrough.com,0d60edd5,RESELLER
+triplelift.com,3025,DIRECT
+triplelift.com,4781,DIRECT

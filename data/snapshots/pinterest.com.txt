@@ -1,0 +1,10 @@
+aps.amazon.com,5173,DIRECT
+bidease.com,hkJ5qAbsWvs8,DIRECT
+facebook.com,1361796899360142,DIRECT
+google.com,pub-4467446537663915,DIRECT
+openx.com,567392135,DIRECT
+pinterest.com,1,DIRECT
+pubmatic.com,168374,DIRECT
+pubmatic.com,168375,DIRECT
+rubiconproject.com,13086,DIRECT
+themediagrid.com,4M1IQS,DIRECT

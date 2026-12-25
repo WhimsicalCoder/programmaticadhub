@@ -1,0 +1,8 @@
+appnexus.com,3703,RESELLER
+contextweb.com,560288,RESELLER
+indexexchange.com,179394,RESELLER
+openx.com,537149888,RESELLER
+pubmatic.com,154037,RESELLER
+pubmatic.com,156439,RESELLER
+rubiconproject.com,16114,RESELLER
+sovrn.com,257611,RESELLER

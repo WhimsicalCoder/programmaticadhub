@@ -1,0 +1,7 @@
+appnexus.com,1356,RESELLER
+emxdgt.com,2451,DIRECT
+google.com,pub-1797879565661428,DIRECT
+google.com,pub-8630945773245406,DIRECT
+indexexchange.com,199662,DIRECT
+indexexchange.com,199662,RESELLER
+media.net,8CU789222,DIRECT

@@ -1,0 +1,5 @@
+appnexus.com,11550,DIRECT
+contextweb.com,561000,DIRECT
+deepintent.com,1254,DIRECT
+doceree.com,23,DIRECT
+google.com,pub-2385272380175234,DIRECT

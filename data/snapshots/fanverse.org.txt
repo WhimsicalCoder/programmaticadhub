@@ -1,0 +1,8 @@
+districtm.io,100600,DIRECT
+google.com,pub-7439041255533808,RESELLER
+media.net,8CUSXM1FT,DIRECT
+openx.com,537100188,RESELLER
+pubmatic.com,159463,RESELLER
+rubiconproject.com,19396,RESELLER
+spotx.tv,211156,RESELLER
+spotxchange.com,211156,RESELLER

@@ -1,0 +1,16 @@
+adingo.jp,33367,RESELLER
+appnexus.com,13099,RESELLER
+google.com,pub-4447798665724970,DIRECT
+google.com,pub-4962906324150194,DIRECT
+indexexchange.com,214324,DIRECT
+media.net,8CU8S6B55,DIRECT
+onetag.com,9515cf6691b7e20,DIRECT
+onetag.com,9515cf6691b7e20-OB,DIRECT
+openx.com,564177234,DIRECT
+pubmatic.com,159855,DIRECT
+pubmatic.com,161593,RESELLER
+rubiconproject.com,11006,RESELLER
+rubiconproject.com,22884,DIRECT
+smartadserver.com,4194,RESELLER
+smartadserver.com,4194-OB,RESELLER
+video.unrulymedia.com,586616193,RESELLER

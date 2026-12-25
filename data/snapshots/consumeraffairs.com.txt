@@ -1,0 +1,16 @@
+advertising.com,8603,RESELLER
+aol.com,53392,RESELLER
+appnexus.com,3364,RESELLER
+contextweb.com,560382,RESELLER
+freewheel.tv,799841,RESELLER
+freewheel.tv,799921,RESELLER
+google.com,pub-0200629403145096,DIRECT
+indexexchange.com,183756,RESELLER
+openx.com,539154393,RESELLER
+pubmatic.com,156307,RESELLER
+rhythmone.com,1166984029,RESELLER
+rubiconproject.com,16698,RESELLER
+spotx.tv,71451,RESELLER
+spotxchange.com,71451,RESELLER
+taboola.com,1232711,DIRECT
+tremorhub.com,z87wm,RESELLER

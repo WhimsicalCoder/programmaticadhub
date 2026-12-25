@@ -1,0 +1,13 @@
+adingo.jp,27211,RESELLER
+appnexus.com,1356,RESELLER
+emxdgt.com,2321,DIRECT
+google.com,pub-1601336265974890,DIRECT
+google.com,pub-9614315134095288,DIRECT
+google.com,pub-9932189667849434,DIRECT
+growthlabforpublishers.com,94215682,DIRECT
+indexexchange.com,198292,DIRECT
+media.net,8CUV8QT2K,DIRECT
+onetag.com,76e97111208bb00-OB,DIRECT
+openx.com,556676974,DIRECT
+pubmatic.com,159855,DIRECT
+rubiconproject.com,22884,DIRECT

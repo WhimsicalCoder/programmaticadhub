@@ -1,0 +1,15 @@
+appnexus.com,1019,RESELLER
+axonix.com,59143,RESELLER
+google.com,pub-0361585119112827,DIRECT
+krushmedia.com,AJxF6R572a9M6CaTvK,RESELLER
+lijit.com,583435,DIRECT
+lijit.com,583435-eb,DIRECT
+motorik.io,100463,RESELLER
+openx.com,538959099,RESELLER
+opera.com,pub10014056052800,RESELLER
+pubmatic.com,137711,RESELLER
+pubmatic.com,156212,RESELLER
+rubiconproject.com,17960,RESELLER
+smaato.com,1100056344,RESELLER
+smartadserver.com,4926,RESELLER
+video.unrulymedia.com,2444764291,RESELLER

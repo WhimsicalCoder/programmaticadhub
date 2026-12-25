@@ -1,0 +1,15 @@
+adtech.com,10062,DIRECT
+aolcloud.net,10062,DIRECT
+appnexus.com,1908,RESELLER
+appnexus.com,3781,DIRECT
+conversantmedia.com,41132,DIRECT
+districtm.io,100721,DIRECT
+google.com,pub-9590475550419649,DIRECT
+indexexchange.com,183549,DIRECT
+indexexchange.com,188469,DIRECT
+lijit.com,237742,DIRECT
+openx.com,537119862,DIRECT
+rubiconproject.com,13708,DIRECT
+rubiconproject.com,19556,DIRECT
+sharethrough.com,a43ce5ab,DIRECT
+sovrn.com,237742,DIRECT

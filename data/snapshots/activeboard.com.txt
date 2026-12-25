@@ -1,0 +1,17 @@
+152media.com,152,RESELLER
+33across.com,0010b00002bTS1QAAW,RESELLER
+adform.com,1484,RESELLER
+adtelligent.com,534151,RESELLER
+connectad.io,416,RESELLER
+indexexchange.com,191541,RESELLER
+lijit.com,252889,RESELLER
+media.net,8CU2I176C,RESELLER
+mgid.com,762667,DIRECT
+nextmillennium.io,16454,RESELLER
+onetag.com,753951255855558,RESELLER
+openx.com,540890784,RESELLER
+pubmatic.com,156191,RESELLER
+rubiconproject.com,21118,RESELLER
+setupad.com,2712,DIRECT
+smartadserver.com,3527,RESELLER
+triplelift.com,12405,RESELLER

@@ -1,0 +1,12 @@
+appnexus.com,10454,DIRECT
+fastlane.rubiconproject.com,16378,DIRECT
+freewheel.tv,1601956-169843,DIRECT
+freewheel.tv,1601956-524565,DIRECT
+google.com,pub-9427740327237055,DIRECT
+indexexchange.com,187496,DIRECT
+indexexchange.com,187711,DIRECT
+pubmatic.com,161988,DIRECT
+rubiconproject.com,16378,DIRECT
+rubiconproject.com,21178,RESELLER
+telaria.com,s6syw-pkm1m,DIRECT
+tremorhub.com,s6syw-pkm1m,DIRECT

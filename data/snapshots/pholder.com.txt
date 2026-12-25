@@ -1,0 +1,10 @@
+appnexus.com,7597,RESELLER
+google.com,pub-7432526183074928,DIRECT
+indexexchange.com,193091,RESELLER
+media.net,8CU33YS38,RESELLER
+openx.com,540393169,RESELLER
+outbrain.com,007ec2d401b0c29e11e71d7879ab211a1f,DIRECT
+pubmatic.com,160065,RESELLER
+rubiconproject.com,19668,RESELLER
+sharethrough.com,3820,RESELLER
+smartadserver.com,3820,RESELLER

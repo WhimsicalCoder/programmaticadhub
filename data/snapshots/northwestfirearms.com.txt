@@ -1,0 +1,12 @@
+appnexus.com,1360,RESELLER
+google.com,pub-4051036840849759,DIRECT
+gumgum.com,11645,RESELLER
+lijit.com,228106,DIRECT
+lijit.com,228106-eb,DIRECT
+openx.com,538959099,RESELLER
+openx.com,539924617,RESELLER
+pubmatic.com,137711,RESELLER
+pubmatic.com,156212,RESELLER
+pubmatic.com,156700,RESELLER
+rubiconproject.com,17960,RESELLER
+sovrn.com,228106,DIRECT

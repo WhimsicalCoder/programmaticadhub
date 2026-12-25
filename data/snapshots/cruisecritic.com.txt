@@ -1,0 +1,6 @@
+google.com,pub-3284748043784390,DIRECT
+indexexchange.com,187955,DIRECT
+media.net,8CU433B3P,DIRECT
+openx.com,537125831,DIRECT
+openx.com,539821165,DIRECT
+yahoo.com,57493,DIRECT

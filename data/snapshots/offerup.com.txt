@@ -1,0 +1,16 @@
+google.com,pub-1435994207721770,DIRECT
+google.com,pub-2063624914407440,DIRECT
+indexexchange.com,200648,DIRECT
+inmobi.com,79f4efc8ef404e63bbc18e69a73c0ab6,DIRECT
+inmobi.com,e62590625d054617acf6de9eb1e0f3e5,RESELLER
+media.net,8CU5VFQ1V,DIRECT
+mobilefuse.com,4455,DIRECT
+pubmatic.com,160781,DIRECT
+pubnative.net,1008281,RESELLER
+risecodes.com,6a995ca15c045700010c906b,DIRECT
+rubiconproject.com,23568,DIRECT
+sharethrough.com,4528,DIRECT
+smartadserver.com,4528,DIRECT
+tappx.com,44374,DIRECT
+triplelift.com,10647-EB,RESELLER
+vrtcal.com,330,DIRECT

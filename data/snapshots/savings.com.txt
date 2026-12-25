@@ -1,0 +1,13 @@
+admanmedia.com,799,RESELLER
+appnexus.com,2758,RESELLER
+aps.amazon.com,10da8bbd-fe51-423f-8998-1ed5591763a1,DIRECT
+contextweb.com,558355,RESELLER
+google.com,pub-8279824567859049,DIRECT
+gumgum.com,11372,DIRECT
+improvedigital.com,1884,RESELLER
+inmobi.com,33efdc31405149e9856376a0eb54b258,DIRECT
+krushmedia.com,AJxF6R621a9M6CaTvK,RESELLER
+openx.com,537149485,RESELLER
+pubmatic.com,157897,RESELLER
+rubiconproject.com,23434,RESELLER
+smartadserver.com,4005,RESELLER

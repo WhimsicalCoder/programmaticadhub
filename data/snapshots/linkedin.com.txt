@@ -1,0 +1,8 @@
+adform.com,9,RESELLER
+appnexus.com,14911,DIRECT
+appnexus.com,232,DIRECT
+concept.dk,C-00481,DIRECT
+google.com,pub-4307100767376023,RESELLER
+google.com,pub-5846180339472338,DIRECT
+pubmatic.com,158846,RESELLER
+rubiconproject.com,17246,RESELLER

@@ -1,0 +1,10 @@
+33across.com,0013300001kQj2HAAS,RESELLER
+google.com,pub-3482191357610873,DIRECT
+openx.com,540274407,RESELLER
+pubmatic.com,156557,RESELLER
+rubiconproject.com,18694,RESELLER
+sharethrough.com,1NBQknIR,RESELLER
+smaato.com,1100047713,RESELLER
+smartadserver.com,4012,RESELLER
+smartadserver.com,4342,RESELLER
+yahoo.com,59531,RESELLER

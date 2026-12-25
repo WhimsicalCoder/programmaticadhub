@@ -1,0 +1,15 @@
+appnexus.com,3781,DIRECT
+google.com,pub-5286346120013326,RESELLER
+indexexchange.com,192251,DIRECT
+longitudeads.com,9363,DIRECT
+media.net,8CAGFDJGN,DIRECT
+media.net,8CU7BR6J3,DIRECT
+media.net,8CUA0SYJJ,DIRECT
+pubmatic.com,160037,DIRECT
+pubmatic.com,160620,DIRECT
+rubiconproject.com,13708,DIRECT
+sharethrough.com,5772,DIRECT
+smartadserver.com,5772,DIRECT
+triplelift.com,14128,RESELLER
+triplelift.com,9091,RESELLER
+triplelift.com,9098,DIRECT

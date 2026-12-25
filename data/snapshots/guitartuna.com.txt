@@ -1,0 +1,13 @@
+adingo.jp,30997,RESELLER
+ezoic.ai,80b0c748a6f69a4a693d69c38b4348a2,DIRECT
+google.com,pub-1164220389861002,RESELLER
+google.com,pub-1175987143200523,RESELLER
+google.com,pub-4152552776930088,DIRECT
+google.com,pub-6644558441501035,DIRECT
+google.com,pub-9783652625132852,DIRECT
+improvedigital.com,2383,RESELLER
+media.net,8CAAT6RE8,DIRECT
+media.net,8CU21638R,DIRECT
+sharethrough.com,ArBQp2hu,DIRECT
+smaato.com,1100057294,DIRECT
+sonobi.com,b9b6d1ca00,RESELLER

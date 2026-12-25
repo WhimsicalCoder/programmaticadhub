@@ -1,0 +1,7 @@
+google.com,pub-5060663379040713,DIRECT
+indexexchange.com,184081,RESELLER
+media.net,8CU4IVL54,DIRECT
+media.net,8CU756X1Y,DIRECT
+safex.tv,5017,DIRECT
+spotx.tv,71426,RESELLER
+spotxchange.com,149886,DIRECT

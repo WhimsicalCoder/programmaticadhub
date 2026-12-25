@@ -1,0 +1,16 @@
+aps.amazon.com,116b1ddc-e0d8-4a40-b575-bc9ae75ca34c,DIRECT
+deepintent.com,1236,DIRECT
+everydayhealthgroup.com,eh-4,DIRECT
+google.com,pub-8228251605965337,DIRECT
+indexexchange.com,183617,DIRECT
+indexexchange.com,184746,DIRECT
+media.net,8CU3355VP,DIRECT
+media.net,8CU9XYSK3,DIRECT
+openx.com,537150862,DIRECT
+openx.com,556877144,DIRECT
+openx.com,566413278,DIRECT
+pubmatic.com,157709,DIRECT
+pubmatic.com,159522,DIRECT
+rubiconproject.com,13346,DIRECT
+triplelift.com,11265,DIRECT
+triplelift.com,11265-EB,DIRECT

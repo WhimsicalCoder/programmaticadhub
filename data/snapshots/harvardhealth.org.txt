@@ -1,0 +1,8 @@
+aps.amazon.com,116b1ddc-e0d8-4a40-b575-bc9ae75ca34c,DIRECT
+deepintent.com,1236,DIRECT
+everydayhealthgroup.com,eh-5,DIRECT
+google.com,pub-8228251605965337,DIRECT
+media.net,8CU9XYSK3,DIRECT
+rubiconproject.com,13346,DIRECT
+yahoo.com,100068,DIRECT
+yahoo.com,100076,DIRECT

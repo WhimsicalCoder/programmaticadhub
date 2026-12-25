@@ -1,0 +1,11 @@
+appnexus.com,14218,DIRECT
+appnexus.com,3098,DIRECT
+criteo.com,B-058116,DIRECT
+google.com,pub-7323557385461520,DIRECT
+indexexchange.com,186247,DIRECT
+indexexchange.com,189412,DIRECT
+indexexchange.com,192959,DIRECT
+indexexchange.com,208816,DIRECT
+rubiconproject.com,16072,DIRECT
+rubiconproject.com,20436,DIRECT
+themediagrid.com,AKQLWO,DIRECT

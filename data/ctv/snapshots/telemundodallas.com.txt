@@ -1,0 +1,8 @@
+concert.io,cbs-11d6ff9a17,DIRECT
+freewheel.tv,169843,DIRECT
+google.com,pub-5405132603504384,RESELLER
+google.com,pub-5672557457834454,DIRECT
+rubiconproject.com,24610,DIRECT
+telaria.com,sipgi-2a20p,DIRECT
+tremorhub.com,sipgi-2a20p,DIRECT
+video.unrulymedia.com,509786055,DIRECT

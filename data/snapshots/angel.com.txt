@@ -1,0 +1,13 @@
+appnexus.com,13779,RESELLER
+freewheel.tv,1119233,RESELLER
+freewheel.tv,535082-r-523319,RESELLER
+freewheel.tv,sg1251726,RESELLER
+indexexchange.com,205322,RESELLER
+lkqd.net,1100059665,DIRECT
+pubmatic.com,162263,RESELLER
+pubmatic.com,167133,DIRECT
+springserve.com,1043,RESELLER
+telaria.com,oyz9g-ocspl,RESELLER
+tremorhub.com,oyz9g-ocspl,RESELLER
+video.unrulymedia.com,686913342,RESELLER
+yahoo.com,59120,RESELLER

@@ -1,0 +1,10 @@
+google.com,pub-7269238500499280,RESELLER
+nextmillennium.io,16995,DIRECT
+openx.com,537153564,RESELLER
+pubmatic.com,157689,DIRECT
+pubmatic.com,160318,RESELLER
+rubiconproject.com,19142,RESELLER
+rubiconproject.com,22412,RESELLER
+triplelift.com,14848,RESELLER
+triplelift.com,7001,RESELLER
+undertone.com,3757,DIRECT

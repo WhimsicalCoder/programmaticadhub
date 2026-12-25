@@ -1,0 +1,11 @@
+google.com,pub-1301581561755234,RESELLER
+hearst.com,17157925,DIRECT
+indexexchange.com,184046,DIRECT
+media.net,8CU2871MY,DIRECT
+onetag.com,76863b90aa8e6f0-OB,DIRECT
+openx.com,537150845,DIRECT
+pubmatic.com,157075,DIRECT
+rubiconproject.com,15896,DIRECT
+sharethrough.com,5040-OB,DIRECT
+smartadserver.com,5040-OB,DIRECT
+triplelift.com,967-eb,DIRECT

@@ -1,0 +1,9 @@
+appnexus.com,1908,RESELLER
+aps.amazon.com,5702107f-bc03-4815-bde0-a43bb6d9783e,DIRECT
+coxmt.com,2000068024302,RESELLER
+districtm.io,100962,RESELLER
+google.com,pub-7494543079410386,DIRECT
+openx.com,540191398,RESELLER
+pubmatic.com,157150,RESELLER
+rubiconproject.com,18020,RESELLER
+yldbt.com,5b522cc167f6b300b89dc6d3,RESELLER

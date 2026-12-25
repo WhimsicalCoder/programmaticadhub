@@ -1,0 +1,6 @@
+google.com,pub-3092400408132569,DIRECT
+indexexchange.com,184665,RESELLER
+indexexchange.com,190273,DIRECT
+inskinmedia.com,126050,DIRECT
+minute-ly.com,MIN-109600,DIRECT
+teads.tv,21935,DIRECT

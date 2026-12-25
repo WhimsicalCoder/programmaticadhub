@@ -1,0 +1,12 @@
+google.com,pub-7713921866414974,DIRECT
+indexexchange.com,197730,DIRECT
+indexexchange.com,198961,DIRECT
+liveintent.com,71215,DIRECT
+liveintent.com,71216,DIRECT
+openx.com,556587298,DIRECT
+openx.com,557541923,DIRECT
+pubmatic.com,161391,DIRECT
+pubmatic.com,161558,DIRECT
+rubiconproject.com,24184,DIRECT
+yieldmo.com,2940041454598169412,DIRECT
+yieldmo.com,3073459995979751834,DIRECT

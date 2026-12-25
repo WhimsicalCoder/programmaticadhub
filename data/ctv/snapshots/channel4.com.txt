@@ -1,0 +1,8 @@
+ebx.tv,174057,DIRECT
+freewheel.tv,174057,DIRECT
+freewheel.tv,515035,RESELLER
+freewheel.tv,530726,RESELLER
+freewheel.tv,535131,RESELLER
+groupm.com,357,RESELLER
+telaria.com,h4yko-xujzz,RESELLER
+tremorhub.com,h4yko-xujzz,RESELLER

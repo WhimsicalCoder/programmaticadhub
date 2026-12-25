@@ -1,0 +1,16 @@
+appnexus.com,12400,DIRECT
+foxtelmedia.com.au,1060,DIRECT
+google.com,pub-7082778644367489,DIRECT
+indexexchange.com,196349,DIRECT
+indexexchange.com,201939,DIRECT
+indexexchange.com,208263,DIRECT
+pubmatic.com,157184,DIRECT
+pubmatic.com,158829,DIRECT
+telaria.com,bm8d1-pri7d,DIRECT
+telaria.com,bm8d1-ud49t,DIRECT
+telaria.com,bm8d1-xsj24,DIRECT
+tremorhub.com,bm8d1-pri7d,DIRECT
+tremorhub.com,bm8d1-ud49t,DIRECT
+tremorhub.com,bm8d1-xsj24,DIRECT
+video.unrulymedia.com,2625832359,DIRECT
+yahoo.com,60174,DIRECT

@@ -1,0 +1,14 @@
+appnexus.com,16774,RESELLER
+google.com,pub-2948254873405498,DIRECT
+google.com,pub-7178919035426667,DIRECT
+google.com,pub-7445498265268462,DIRECT
+google.com,pub-9298860897894361,RESELLER
+google.com,pub-9422585382673566,RESELLER
+inmobi.com,e05e4461515245fc8ca91510ed240025,DIRECT
+pubmatic.com,159855,RESELLER
+rubiconproject.com,22884,RESELLER
+smaato.com,1100054930,RESELLER
+thebeglobal.com,22877914214,DIRECT
+udmserve.net,4273,DIRECT
+video.unrulymedia.com,321428479,RESELLER
+yandex.com,306176649,DIRECT

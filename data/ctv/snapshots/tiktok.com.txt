@@ -1,0 +1,4 @@
+ads.tiktok.com,1180,DIRECT
+ads.tiktok.com,1233,DIRECT
+facebook.com,1347706945309996,DIRECT
+google.com,pub-7506666259595989,DIRECT

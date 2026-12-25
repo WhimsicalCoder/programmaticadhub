@@ -1,0 +1,8 @@
+adswizz.com,239,DIRECT
+adswizz.com,239_3,DIRECT
+adswizz.com,Pandora,DIRECT
+adswizz.com,pandora,DIRECT
+google.com,pub-7193423889248675,DIRECT
+indexexchange.com,188031,DIRECT
+pandora.com,239_3,DIRECT
+rubiconproject.com,13084,DIRECT

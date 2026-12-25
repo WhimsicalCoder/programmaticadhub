@@ -1,0 +1,5 @@
+google.com,pub-3411540836559285,DIRECT
+pubmatic.com,160835,RESELLER
+revcontent.com,72670,DIRECT
+rubiconproject.com,24588,RESELLER
+smartadserver.com,4531,RESELLER

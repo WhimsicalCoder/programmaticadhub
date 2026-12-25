@@ -1,0 +1,10 @@
+adingo.jp,33880,RESELLER
+google.com,pub-8790708065089024,DIRECT
+google.com,pub-8848407497773913,DIRECT
+indexexchange.com,179971,DIRECT
+openx.com,559803572,DIRECT
+pubmatic.com,159855,DIRECT
+rubiconproject.com,22884,DIRECT
+rubiconproject.com,28831,DIRECT
+smartadserver.com,4194,RESELLER
+smartadserver.com,4194-OB,RESELLER

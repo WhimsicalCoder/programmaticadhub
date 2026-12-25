@@ -1,0 +1,14 @@
+google.com,pub-1301877944886160,DIRECT
+google.com,pub-8018952079120436,DIRECT
+lkqd.net,1691,DIRECT
+octopus-x.com,66dff11eae4059cd42468f0b2d4e2acd,DIRECT
+olaexbiz.com,100245,DIRECT
+openx.com,545705254,DIRECT
+openx.com,559697620,DIRECT
+pubnative.net,1007303,RESELLER
+pubnative.net,1007311,RESELLER
+pubnative.net,1016772,DIRECT
+rubiconproject.com,26310,DIRECT
+smaato.com,1100056271,DIRECT
+themediagrid.com,IOY14K,DIRECT
+verve.com,15290,RESELLER
