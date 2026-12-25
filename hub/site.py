@@ -8,7 +8,7 @@ from html import escape as h
 from pathlib import Path
 from urllib.parse import urlparse
 
-from . import news, tracker
+from . import news, shell, tracker
 from .shell import page
 
 def small_pages(site, cfg):
@@ -40,6 +40,11 @@ def main(argv=None):
     site = root / "site"
     shutil.rmtree(site, ignore_errors=True)
     site.mkdir()
+    # Approved takes only: a take goes live when it is added to data/takes.json.
+    takes = sorted(tracker.load(root / "data" / "takes.json", []), key=lambda t: t["date"], reverse=True)
+    shell.NAV = [x for x in shell.NAV if x[0] != "buyers-take/"]
+    if takes:
+        shell.NAV.insert(1, ("buyers-take/", "Buyer\u2019s take"))
     small_pages(site, cfg)
 
     today = now.date().isoformat()
@@ -57,9 +62,9 @@ def main(argv=None):
         print(f"{ok} feeds read, {len(arts)} stories from the last {news.KEEP_DAYS} days")
         tracker.save(saved, arts)
     feeds = tracker.rows(root / "feeds.csv")
-    news.write(site, cfg, arts, (web_evs, web), (ctv_evs, ctv), feeds, now)
+    news.write(site, cfg, arts, (web_evs, web), (ctv_evs, ctv), feeds, now, takes)
 
-    paths = ["", "latest/", "ctv/", "ctv/app-ads-txt/", "ads-txt-tracker/", "contact/",
+    paths = ["", *(["buyers-take/"] if takes else []), "latest/", "ctv/", "ctv/app-ads-txt/", "ads-txt-tracker/", "contact/",
              *(f"{t}/week/{p.name}/" for t in ("ads-txt-tracker", "ctv/app-ads-txt") for p in sorted((site / t / "week").glob("*")))]
     (site / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

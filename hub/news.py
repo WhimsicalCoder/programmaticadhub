@@ -192,9 +192,13 @@ CSS = """
 .mini{display:grid;grid-template-columns:18px 1fr;gap:6px;padding:5px 0;font-size:15px}
 .new{list-style:none;margin:0;padding:0}.new li{padding:8px 0;font-size:15px;line-height:1.38}
 .river{max-width:720px}.river .new li{padding:7px 0;font-size:16px}
+.take{padding:12px 0 2px}.take h3{font-size:15px;line-height:1.35;font-weight:600;margin:0;border:0;padding:0}
+.take h3 a{color:var(--ink);text-decoration:none}.take h3 a:hover{text-decoration:underline}.take p{margin:5px 0 4px;font-size:15px;line-height:1.5}
+.st+.takes{margin:6px 0 30px;padding:14px 0 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .sp{display:block;color:var(--ink);text-decoration:none;font-size:15px}
 """
 JS = """
+{const k=document.getElementById('takes'),s=document.querySelectorAll('.st');if(k&&s[2]&&getComputedStyle(document.querySelector('.cols')).gridTemplateColumns.split(' ').length<2)s[2].after(k)}
 document.querySelectorAll('time').forEach(t=>{const m=Math.max(0,(Date.now()-new Date(t.dateTime))/6e4);
 t.textContent=m<60?Math.max(1,Math.round(m))+' min ago':m<1440?Math.round(m/60)+' hr ago':Math.round(m/1440)+(m<2160?' day ago':' days ago')})
 """
@@ -227,6 +231,34 @@ def stories(front):
     return out or '<p class="empty">No stories yet. The feeds are read every hour.</p>'
 
 
+def take_items(takes):
+    return "".join(f'<div class="take"><h3>{link(t)}</h3><p>{h(t["take"])}</p><div class="src">On {h(t["source"])}, {when(t["date"])}</div></div>' for t in takes)
+
+
+def takes_box(cfg, takes, now):
+    """The newest day's takes, for up to four days. Nothing is shown when there is none."""
+    recent = [t for t in takes if t["date"][:10] >= (now.date() - dt.timedelta(days=4)).isoformat()]
+    today = [t for t in recent if t["date"][:10] == recent[0]["date"][:10]][:4] if recent else []
+    if not today:
+        return ""
+    return (f'<section class="takes" id="takes"><h2>Buyer\u2019s take</h2>{take_items(today)}'
+            f'<p class="note"><a href="{h(root_url(cfg))}/buyers-take/">All takes</a></p></section>')
+
+
+def takes_page(site, cfg, takes):
+    if not takes:
+        return
+    by_day = {}
+    for t in takes:
+        by_day.setdefault(t["date"][:10], []).append(t)
+    body = "".join(f'<section class="day"><h3>{nice(d)}</h3>{take_items(x)}</section>' for d, x in by_day.items())
+    (site / "buyers-take").mkdir(parents=True, exist_ok=True)
+    (site / "buyers-take" / "index.html").write_text(page(
+        cfg, f"Buyer\u2019s take | {cfg['hub_name']}", "Short comments on the day's ad tech news, for people who buy media.", "/buyers-take/",
+        f'<main class="river"><h1>Buyer\u2019s take</h1><p class="sub">What the day\u2019s ad tech news means if you buy media.</p>{body}</main><p style="margin:50px 0"></p>',
+        active="buyers-take/", css=CSS, js=JS))
+
+
 def changes_box(cfg, title, evs, pubs, noun, path, now, empty=""):
     names = {p["domain"]: p["name"] for p in pubs}
     week = (now.date() - dt.timedelta(days=6)).isoformat()
@@ -239,7 +271,7 @@ def changes_box(cfg, title, evs, pubs, noun, path, now, empty=""):
     return f'<section><h2>{title}</h2>{items}<p class="note"><a href="{h(root_url(cfg))}/{path}/">See the tracker</a></p></section>'
 
 
-def write(site, cfg, arts, web, ctv, feeds, now):
+def write(site, cfg, arts, web, ctv, feeds, now, takes=()):
     """web and ctv are (events, publishers) from the two trackers."""
     weights = {f["name"]: float(f["weight"]) for f in feeds}
     tv = {f["name"] for f in feeds if f.get("topic") == "ctv"}
@@ -267,7 +299,7 @@ def write(site, cfg, arts, web, ctv, feeds, now):
                f'<b>{h(sp["name"])}</b><br>{h(sp["text"])}</a></section>') if sp else ""
     updated = f'<p class="note" style="margin-top:18px">Updated {when(now.isoformat(timespec="seconds"))}</p>'
     body = f"""<main><h1 class="sr">Top ad tech news</h1>{updated}
-<div class="cols news"><div>{stories(front)}</div><aside class="side">{sponsor}
+<div class="cols news"><div>{stories(front)}</div><aside class="side">{takes_box(cfg, takes, now)}{sponsor}
 {changes_box(cfg, "Ads.txt changes", *web, "site", "ads-txt-tracker", now)}{tv_box}
 {f'<section><h2>Latest</h2><ul class="new">{newest}</ul><p class="note"><a href="{h(url)}/latest/">All headlines</a></p></section>' if newest else ''}
 <section><h2>Weekly email</h2><p class="note" style="margin:8px 0 10px">Which publishers added or dropped which ad partners.</p>{signup(cfg)}</section></aside></div></main>"""
@@ -277,6 +309,7 @@ def write(site, cfg, arts, web, ctv, feeds, now):
     tv_body = f"""<main><h1>CTV advertising news</h1><p class="sub">Connected TV and streaming ad stories from the last {KEEP_DAYS} days.</p>
 <div class="cols news"><div>{stories(tv_front)}</div><aside class="side">
 {changes_box(cfg, "App-ads.txt changes", *ctv, "app publisher", "ctv/app-ads-txt", now, waiting)}</aside></div></main>"""
+    takes_page(site, cfg, takes)
     (site / "ctv").mkdir(parents=True, exist_ok=True)
     (site / "ctv" / "index.html").write_text(page(
         cfg, f"CTV advertising news | {cfg['hub_name']}", "Connected TV and streaming ad stories, with daily app-ads.txt changes at CTV app publishers.",

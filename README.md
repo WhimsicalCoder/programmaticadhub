@@ -53,3 +53,7 @@ Signups go to the Buttondown list named in `newsletter_action`. Two ways to send
 pip install -r requirements.txt
 python -m hub.site            # or --offline to reuse saved data
 ```
+
+## Buyer's take
+
+Short comments on a few headlines. They live in `data/takes.json`, newest day shown on the front page for up to four days, all of them at `/buyers-take/`. Each entry has `date`, `source`, `title`, `url` and `take`. Only add a take after a person has read and approved it: whatever is in the file goes live. With no takes, the column and its menu link are hidden.

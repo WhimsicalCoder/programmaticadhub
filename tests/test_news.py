@@ -57,6 +57,14 @@ def test_feed():
     assert len(news.parse_feed(xml, {"name": "T", "filter": ""}, NOW)) == 4
 
 
+def test_takes():
+    cfg = {"root_url": "https://x.test"}
+    t = lambda d, n: {"date": d + "T10:00:00+00:00", "url": "https://e.com/" + n, "title": n, "source": "S", "take": "<b>" + n}
+    box = news.takes_box(cfg, [t("2026-12-24", "one"), t("2026-12-23", "two")], NOW)
+    assert "one" in box and "two" not in box and "&lt;b&gt;" in box, "only the newest day, and always escaped"
+    assert news.takes_box(cfg, [], NOW) == "" and news.takes_box(cfg, [t("2026-12-10", "old")], NOW) == ""
+
+
 if __name__ == "__main__":
     for k, f in list(globals().items()):
         if k.startswith("test_"):
