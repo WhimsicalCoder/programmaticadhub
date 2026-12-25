@@ -50,7 +50,7 @@ jobs:
       - run: |
           git config user.name "hub-bot"
           git config user.email "hub-bot@users.noreply.github.com"
-          git add data/top_sites.csv
-          git commit -m "List the most visited sites that sell programmatic ads"
+          git add data/top_sites_us.csv
+          git commit -m "List the US's most visited sites that sell programmatic ads"
           git pull --rebase
           git push

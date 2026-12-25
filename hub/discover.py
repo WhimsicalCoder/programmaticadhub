@@ -1,10 +1,11 @@
-"""Find the most visited sites that sell programmatic ads: see .github/workflows/discover.yml
+"""Find the sites Americans visit most that sell programmatic ads: see .github/workflows/discover.yml
 
 Candidates are sites in Google's public Chrome usage list (CrUX), most visited group first and
 ordered by Tranco rank inside each group. A site counts when its ads.txt lists at least 5 ad
-partners, 3 of them known exchanges. Writes data/top_sites.csv."""
+partners, 3 of them known exchanges. Writes data/top_sites_us.csv."""
 import argparse
 import csv
+import datetime
 import gzip
 import io
 import json
@@ -23,7 +24,8 @@ import tldextract
 from . import adstxt
 from .systems import NAMES, canonical
 
-CRUX = "https://raw.githubusercontent.com/zakird/crux-top-lists/main/data/global/current.csv.gz"
+# US list: sites ranked by page loads from Chrome users in the United States, one file per month.
+CRUX = "https://raw.githubusercontent.com/InternetHealthReport/crux-top-lists-country/main/data/country/us/{}.csv.gz"
 TRANCO = "https://tranco-list.eu/top-1m.csv.zip"
 ADULT = re.compile(r"porn|xxx|xvid|xnxx|hentai|sex|nude|escort|camgirl|xhamster|redtube|onlyfans|milf|erotic|rule34|casino|betting", re.I)
 KNOWN = set(NAMES.values())
@@ -36,7 +38,13 @@ def candidates():
     for line in z.read(z.namelist()[0]).decode().splitlines():
         r, d = line.strip().split(",")
         tr[d] = int(r)
-    body = requests.get(CRUX, timeout=120)
+    month = datetime.date.today().replace(day=1)
+    for _ in range(4):                     # newest month that has been published
+        body = requests.get(CRUX.format(month.strftime("%Y%m")), timeout=120)
+        if body.ok:
+            print("US list for", month.strftime("%B %Y"))
+            break
+        month = (month - datetime.timedelta(days=1)).replace(day=1)
     body.raise_for_status()
     best = {}
     for row in csv.DictReader(io.StringIO(gzip.decompress(body.content).decode())):
@@ -117,7 +125,7 @@ def merge(folder, want):
     found.sort(key=lambda x: (x[1], x[2] or 10**7))
     print(f"checked {done} of {of}, found {len(found)}, not used: {why.most_common(12)}")
     found = found[:want]
-    with (Path(__file__).resolve().parent.parent / "data" / "top_sites.csv").open("w", newline="") as f:
+    with (Path(__file__).resolve().parent.parent / "data" / "top_sites_us.csv").open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["domain", "chrome_top", "tranco_rank", "partners", "lines", "direct_lines"])
         w.writerows(found)
