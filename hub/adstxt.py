@@ -47,7 +47,15 @@ def parse(text):
     return out
 
 
-def fetch_ads_txt(sess, domain, file="ads.txt", scheme="https"):
+def variables(text):
+    """OWNERDOMAIN and MANAGERDOMAIN lines."""
+    out = {}
+    for k, v in re.findall(r"^[ \t]*(OWNERDOMAIN|MANAGERDOMAIN)[ \t]*=[ \t]*([^\s,#]+)", text, re.I | re.M):
+        out.setdefault(k.upper(), []).append(v.lower())
+    return out
+
+
+def fetch_ads_txt(sess, domain, file="ads.txt", scheme="https", meta=None):
     """Return (records, error). An empty or HTML file is an error, never 'everything removed'."""
     end, err = time.time() + 25, None
     for host in (domain, "www." + domain):
@@ -70,6 +78,8 @@ def fetch_ads_txt(sess, domain, file="ads.txt", scheme="https"):
                         continue
                     recs = parse(text)
                     if recs:
+                        if meta is not None:
+                            meta.update(variables(text))
                         return recs, None
                     err = err or "no seller lines in file"
                     continue

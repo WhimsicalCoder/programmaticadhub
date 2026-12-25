@@ -84,6 +84,16 @@ def test_digest():
     assert len(joined) == 1 and joined[0]["pubs"][0] == "big" and len(joined[0]["pubs"]) == 8
 
 
+def test_direct():
+    from hub import direct
+    book = {"1": ("PUBLISHER", "a.com", "A", False), "2": ("INTERMEDIARY", "net.com", "Net", False),
+            "3": ("PUBLISHER", "z.com", "Z", False), "4": ("PUBLISHER", None, "", True), "5": ("INTERMEDIARY", "own.com", "A", False)}
+    ask = lambda i: direct.judge(("ssp.com", i, "DIRECT"), book, {"a.com", "own.com"}, {"alpha"})[0]
+    assert [ask(i) for i in "123456"] == ["match", "intermediary", "other", "confidential", "match", "unknown"]
+    assert direct.judge(("x.com", "1", "DIRECT"), None, set(), set())[0] == "unchecked"
+    assert adstxt.variables("OWNERDOMAIN=a.com\nownerdomain = B.com # x\n#MANAGERDOMAIN=c.com") == {"OWNERDOMAIN": ["a.com", "b.com"]}
+
+
 def test_lists():
     assert len(tracker.web_list(ROOT)) > 1000 and len(tracker.ctv_list(ROOT)) > 100, "a site list was emptied"
 
