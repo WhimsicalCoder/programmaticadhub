@@ -1,3 +1,13 @@
 [
-
+{"add": [["contextweb.com", "560288", "RESELLER", "Smart AdServer"]], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "PulsePoint", "pub": "newsweek.com", "rem": [], "seen": "2026-12-25", "size": 3},
+{"add": [["triplelift.com", "12571-EB", "RESELLER", null], ["triplelift.com", "12572", "RESELLER", "Synacor"]], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 2, "n_rem": 0, "partner": "TripleLift", "pub": "newsweek.com", "rem": [], "seen": "2026-12-25", "size": 3},
+{"add": [["pubmatic.com", "156439", "RESELLER", "SMART Ad Server"]], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "PubMatic", "pub": "newsweek.com", "rem": [], "seen": "2026-12-25", "size": 3},
+{"add": [["rubiconproject.com", "16114", "RESELLER", "SmartAdServer"]], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "Magnite", "pub": "newsweek.com", "rem": [], "seen": "2026-12-25", "size": 3},
+{"add": [["video.unrulymedia.com", "592590137", "RESELLER", "Syn Technologies fka iMedia Brands Inc"]], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "Nexxen", "pub": "newsweek.com", "rem": [], "seen": "2026-12-25", "size": 3},
+{"add": [], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 1, "partner": "Nativo", "pub": "newsweek.com", "rem": [["nativo.com", "6067", "RESELLER", "Advertising.com"]], "seen": "2026-12-25", "size": 3},
+{"add": [], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 2, "partner": "Sharethrough", "pub": "newsweek.com", "rem": [["sharethrough.com", "5119", "DIRECT", "Newsweek STR"], ["sharethrough.com", "5647", "RESELLER", "iMDS"]], "seen": "2026-12-25", "size": 3},
+{"add": [], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 3, "partner": "Equativ", "pub": "newsweek.com", "rem": [["smartadserver.com", "4342", "RESELLER", "Sharethrough SSP  Global Supply"], ["smartadserver.com", "5119", "DIRECT", "Newsweek STR"], ["smartadserver.com", "5647", "RESELLER", "iMDS"]], "seen": "2026-12-25", "size": 3},
+{"add": [], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 1, "partner": "Smaato", "pub": "newsweek.com", "rem": [["smaato.com", "1100047713", "RESELLER", "Sharethrough"]], "seen": "2026-12-25", "size": 3},
+{"add": [], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 1, "partner": "imds.tv", "pub": "newsweek.com", "rem": [["imds.tv", "82646", "DIRECT", null]], "seen": "2026-12-25", "size": 3},
+{"add": [], "date": "2026-12-26", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 1, "partner": "The MediaGrid", "pub": "newsweek.com", "rem": [["themediagrid.com", "KMX76A", "RESELLER", "iMedia Brands Inc."]], "seen": "2026-12-25", "size": 3}
 ]

@@ -1,0 +1,10 @@
+aps.amazon.com,3253,DIRECT
+criteo.com,B-061090,DIRECT
+google.com,pub-5295392311952814,DIRECT
+indexexchange.com,185135,DIRECT
+indexexchange.com,185567,DIRECT
+jadserve.postrelease.com,1147,DIRECT
+openx.com,537116791,DIRECT
+openx.com,539168784,DIRECT
+rubiconproject.com,10109,DIRECT
+rubiconproject.com,18208,DIRECT
