@@ -56,6 +56,11 @@ def about_ads(title, text):
     return bool(ADS.search(title) or CORE.search(title)) or len({m.group(0).lower() for m in ADS.finditer(text)}) >= 2
 
 
+def is_definition(title, text):
+    """Glossary pages some outlets put in their feed: "Ad size" with the summary "Ad size is the ..."."""
+    return len(title.split()) <= 7 and bool(re.match(rf"(?:an? |the )?{re.escape(title)} (?:is|are|was|counts?|means?|refers?|describes?|measures?|shows?)\b", text, re.I))
+
+
 def story_date(e):
     t = e.get("published_parsed") or e.get("updated_parsed")
     if t:
@@ -75,6 +80,8 @@ def parse_feed(body, feed, now):
             continue
         text = clean(e.get("summary"))[:400]
         if feed["filter"] == "ads" and not about_ads(title, text):
+            continue
+        if is_definition(title, text):
             continue
         t = story_date(e)
         if not t:                          # without a date an old story would look new
@@ -109,7 +116,7 @@ def collect(root, cfg, old, now):
     # Saved stories are checked again, so editing feeds.csv takes effect at once.
     rule = {f["name"]: f["filter"] for f in feeds}
     cut = (now - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    return sorted((a for a in seen.values() if a["date"] >= cut and a["source"] in rule
+    return sorted((a for a in seen.values() if a["date"] >= cut and a["source"] in rule and not is_definition(a["title"], a["text"])
                    and (rule[a["source"]] != "ads" or about_ads(a["title"], a["text"]))), key=lambda a: a["date"], reverse=True), ok
 
 

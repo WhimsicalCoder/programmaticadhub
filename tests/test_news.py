@@ -57,6 +57,11 @@ def test_feed():
     assert len(news.parse_feed(xml, {"name": "T", "filter": ""}, NOW)) == 4
 
 
+def test_definitions():
+    assert news.is_definition("Ad requests", "Ad requests count the times Amazon served an ad") and news.is_definition("Yield manager", "A yield manager is the person")
+    assert not news.is_definition("Google bars AI agents from DV360", "Google will ban unauthorised AI agents") and not news.is_definition("Ad fraud", "Ad fraud losses rose again")
+
+
 def test_takes():
     cfg = {"root_url": "https://x.test"}
     t = lambda d, n: {"date": d + "T10:00:00+00:00", "url": "https://e.com/" + n, "title": n, "source": "S", "take": "<b>" + n}
