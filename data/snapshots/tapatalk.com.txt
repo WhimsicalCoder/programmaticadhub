@@ -505,6 +505,8 @@ sharethrough.com,3238,RESELLER
 sharethrough.com,49574e61,RESELLER
 sharethrough.com,5232,DIRECT
 sharethrough.com,5253,DIRECT
+sharethrough.com,5703,DIRECT
+sharethrough.com,5703-OB,RESELLER
 sharethrough.com,5pFlvV45,RESELLER
 sharethrough.com,62beb9db,DIRECT
 sharethrough.com,647fb47a,DIRECT
@@ -553,6 +555,8 @@ smartadserver.com,4932,RESELLER
 smartadserver.com,5086,RESELLER
 smartadserver.com,5232,DIRECT
 smartadserver.com,5253,DIRECT
+smartadserver.com,5703,DIRECT
+smartadserver.com,5703-OB,RESELLER
 smartyads.com,20133,DIRECT
 smartyads.com,300045,RESELLER
 smartyads.com,478,RESELLER
