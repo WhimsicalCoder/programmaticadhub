@@ -49,6 +49,7 @@ minutemedia.com,01hkmpfn2nne,DIRECT
 nativo.com,5705,DIRECT
 nativo.com,6078,RESELLER
 nativo.com,6153,DIRECT
+ogury.com,35ad0a91-5b72-471b-8566-80937a96c809,DIRECT
 omni-dex.io,100095,DIRECT
 onetag.com,95c9026ad15398d,DIRECT
 onetag.com,9688f9e05d60d08,DIRECT
@@ -103,12 +104,14 @@ rubiconproject.com,29091,RESELLER
 seedtag.com,68d41e72450be60007156a5a,DIRECT
 sharethrough.com,3050,RESELLER
 sharethrough.com,3860,DIRECT
+sharethrough.com,3860-OB,RESELLER
 sharethrough.com,47b99924,DIRECT
 sharethrough.com,Q9IzHdvp,DIRECT
 smaato.com,1100004890,DIRECT
 smaato.com,1100059964,DIRECT
 smartadserver.com,3050,DIRECT
 smartadserver.com,3860,DIRECT
+smartadserver.com,3860-OB,RESELLER
 smilewanted.com,5374,DIRECT
 sonobi.com,8884d461eb,DIRECT
 sovrn.com,217201,DIRECT

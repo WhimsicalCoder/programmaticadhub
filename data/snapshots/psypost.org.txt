@@ -98,6 +98,7 @@ nextmillennium.io,16291,DIRECT
 nobid.io,103,DIRECT
 nobid.io,21929081050,DIRECT
 ogury.com,1103306f-e76b-478a-b374-059bf435c2ef,RESELLER
+ogury.com,35ad0a91-5b72-471b-8566-80937a96c809,DIRECT
 ogury.com,beb6610e-87e6-4025-bc4d-4579159eb3e6,RESELLER
 omni-dex.io,100095,DIRECT
 onetag.com,62f40acb3086a26,DIRECT
@@ -174,6 +175,7 @@ saambaa.com,72000697,DIRECT
 seedtag.com,68d41e72450be60007156a5a,DIRECT
 sharethrough.com,3050,RESELLER
 sharethrough.com,3860,DIRECT
+sharethrough.com,3860-OB,RESELLER
 sharethrough.com,47b99924,DIRECT
 sharethrough.com,944ae2c3,DIRECT
 sharethrough.com,NWOek2BN,DIRECT
@@ -186,6 +188,7 @@ smartadserver.com,2491,RESELLER
 smartadserver.com,3050,DIRECT
 smartadserver.com,3389,RESELLER
 smartadserver.com,3860,DIRECT
+smartadserver.com,3860-OB,RESELLER
 smartadserver.com,5290,RESELLER
 smartyads.com,20036,DIRECT
 smilewanted.com,3664,DIRECT

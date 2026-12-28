@@ -498,8 +498,6 @@ triplelift.com,8843,DIRECT
 trustedstack.com,TS4Q65V18,DIRECT
 trustedstack.com,TSL5X6ONT,DIRECT
 undertone.com,3096,DIRECT
-undertone.com,3817,RESELLER
-undertone.com,3934,RESELLER
 verve.com,15503,RESELLER
 vidazoo.com,5ed509ed00b0a300153404fa,DIRECT
 vidazoo.com,6256b399535c2c12171a4e2d,DIRECT

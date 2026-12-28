@@ -11,6 +11,7 @@
 ad-generation.jp,12474,RESELLER
 adagio.io,1060,DIRECT
 adagio.io,1107,DIRECT
+adagio.io,1413,RESELLER
 adform.com,1924,DIRECT
 adform.com,1942,RESELLER
 adform.com,2078,RESELLER
@@ -29,6 +30,7 @@ adform.com,3296,RESELLER
 adform.com,3354,RESELLER
 adform.com,3359,RESELLER
 adform.com,768,RESELLER
+adform.com,961,RESELLER
 adgrid.io,29391,RESELLER
 adingo.jp,24553,DIRECT
 adipolosolutions.com,22652678936,RESELLER
@@ -40,6 +42,7 @@ admanmedia.com,2281,RESELLER
 admatic.com.tr,adm-pub-2977111241,RESELLER
 admatic.de,ade-pub-4633194374,DIRECT
 adnimation.com,20250004,RESELLER
+adsinteractive.com,1346433,RESELLER
 adswizz.com,383,RESELLER
 adswizz.com,484,RESELLER
 adswizz.com,80,RESELLER
@@ -75,6 +78,7 @@ appnexus.com,11924,RESELLER
 appnexus.com,12070,RESELLER
 appnexus.com,12190,RESELLER
 appnexus.com,12637,RESELLER
+appnexus.com,13044,RESELLER
 appnexus.com,13099,RESELLER
 appnexus.com,1321,RESELLER
 appnexus.com,14538,RESELLER
@@ -135,6 +139,7 @@ decide.co,6420664856883969,RESELLER
 didna.io,22647169314,RESELLER
 didna.io,22652678936,RESELLER
 doceree.com,44,DIRECT
+durationmedia.net,23381925021,DIRECT
 e-planning.net,901a809a65f984a4,RESELLER
 emxdgt.com,1918,RESELLER
 emxdgt.com,2009,RESELLER
@@ -161,6 +166,7 @@ getmediamx.com,1221310,RESELLER
 gingerad.com,1011,RESELLER
 google.com,pub-0942427266003794,RESELLER
 google.com,pub-0978064532142215,RESELLER
+google.com,pub-1051504991213440,RESELLER
 google.com,pub-1320774679920841,RESELLER
 google.com,pub-1343218370015870,RESELLER
 google.com,pub-1386280613967939,RESELLER
@@ -176,6 +182,7 @@ google.com,pub-4282252113865235,RESELLER
 google.com,pub-4299156005397946,RESELLER
 google.com,pub-4586415728471297,RESELLER
 google.com,pub-4673227357197067,RESELLER
+google.com,pub-4679359681480144,RESELLER
 google.com,pub-4836542095728076,RESELLER
 google.com,pub-4903453974745530,RESELLER
 google.com,pub-4983172728561290,RESELLER
@@ -217,6 +224,7 @@ impactify.io,3086,RESELLER
 improvedigital.com,1010,RESELLER
 improvedigital.com,1058,RESELLER
 improvedigital.com,1680,RESELLER
+improvedigital.com,1790,RESELLER
 improvedigital.com,1884,RESELLER
 improvedigital.com,2016,RESELLER
 improvedigital.com,2050,RESELLER
@@ -323,6 +331,7 @@ missena.com,SID-450529,RESELLER
 nativo.com,5745,DIRECT
 nativo.com,5923,RESELLER
 nextmillennium.io,16868,RESELLER
+nobid.io,21822851189,RESELLER
 odeeo.io,199479690,RESELLER
 ogury.com,22fc7e9b-1c37-495f-ba6b-8d88290bba54,RESELLER
 ogury.com,4baace2c-8ca5-4a26-b7d2-16d06f185ca4,DIRECT
@@ -336,6 +345,7 @@ onetag.com,5d49f482552c9b6,RESELLER
 onetag.com,5f8e06c2cbd2faa,DIRECT
 onetag.com,5f8e06c2cbd2faa-OB,DIRECT
 onetag.com,69f48c2160c8113,RESELLER
+onetag.com,6b859b96c564fbe,RESELLER
 onetag.com,6e053d779444c00,RESELLER
 onetag.com,74d276d460678b8,DIRECT
 onetag.com,74d276d460678b8-OB,DIRECT
@@ -425,6 +435,7 @@ pubmatic.com,157097,RESELLER
 pubmatic.com,157369,DIRECT
 pubmatic.com,157743,RESELLER
 pubmatic.com,157897,RESELLER
+pubmatic.com,158024,RESELLER
 pubmatic.com,158100,RESELLER
 pubmatic.com,158111,RESELLER
 pubmatic.com,158355,RESELLER
@@ -493,6 +504,7 @@ risecodes.com,672ca0b2468a120001c76ef9,RESELLER
 robust-apps.com,305,RESELLER
 rogerssportsandmedia.com,22597733940,RESELLER
 rtbhouse.com,TY1XNyxHAKlNth2R2lBg,RESELLER
+rtbhouse.com,XPSLDtnX92XNGGFB6ith,RESELLER
 rubiconproject.com,10278,RESELLER
 rubiconproject.com,10968,RESELLER
 rubiconproject.com,11006,RESELLER
@@ -545,6 +557,7 @@ rubiconproject.com,23644,RESELLER
 rubiconproject.com,23844,RESELLER
 rubiconproject.com,23876,RESELLER
 rubiconproject.com,24174,RESELLER
+rubiconproject.com,24298,RESELLER
 rubiconproject.com,24364,RESELLER
 rubiconproject.com,24548,RESELLER
 rubiconproject.com,24600,RESELLER
@@ -556,6 +569,7 @@ rubiconproject.com,26144,RESELLER
 rubiconproject.com,26800,RESELLER
 rubiconproject.com,26972,RESELLER
 rubiconproject.com,27460,RESELLER
+rubiconproject.com,28933,DIRECT
 rubiconproject.com,9655,RESELLER
 saharmedia.net,1683878,RESELLER
 seedtag.com,60e451f8c059c70600f7af70,RESELLER
@@ -779,6 +793,7 @@ yieldmo.com,3584282742088475163,RESELLER
 zeststack.com,396,RESELLER
 zetaglobal.net,533,RESELLER
 zetaglobal.net,562,RESELLER
+zetaglobal.net,693,RESELLER
 zetaglobal.net,964,RESELLER
 zetaglobal.net,989,RESELLER
 ziffdavis.com,22597733940,RESELLER

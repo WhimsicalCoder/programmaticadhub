@@ -1,0 +1,10 @@
+landsearch.com removed adagio.io last week.
+
+What else changed in the ads.txt files we track (7 sites made changes):
+
+- firstpost.com rewrote its file: 3 partners in, 35 out
+- landsearch.com removed FreeWheel
+- landsearch.com removed Improve Digital
+- landsearch.com removed Adform
+
+Every line: https://programmaticadhub.com/ads-txt-tracker/week/2026-W52/
