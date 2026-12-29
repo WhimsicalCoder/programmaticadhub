@@ -27,7 +27,6 @@ adelement.com,36004,RESELLER
 adform.com,1942,RESELLER
 adform.com,2078,RESELLER
 adform.com,2611,RESELLER
-adform.com,2643,RESELLER
 adform.com,2657,RESELLER
 adform.com,2926,RESELLER
 adform.com,3016,RESELLER
@@ -62,7 +61,6 @@ advertising.com,23089,RESELLER
 advertising.com,28246,RESELLER
 advertising.com,28605,RESELLER
 adwmg.com,100820,RESELLER
-adwmg.com,100984,RESELLER
 adyoulike.com,02bbfc5dd0707834f452ab1bbe855a83,RESELLER
 adyoulike.com,1f301d3bcd723f5c372070bdfd142940,RESELLER
 adyoulike.com,4a1e4698643cc42d52b7e2fab1bc4b8c,DIRECT
@@ -113,7 +111,6 @@ appnexus.com,16007,RESELLER
 appnexus.com,16912,RESELLER
 appnexus.com,1908,RESELLER
 appnexus.com,2758,RESELLER
-appnexus.com,2794,RESELLER
 appnexus.com,3153,RESELLER
 appnexus.com,3663,RESELLER
 appnexus.com,3703,RESELLER
@@ -135,7 +132,6 @@ aps.amazon.com,48266a61-b3d9-4cb7-b172-553abc6a42a4,DIRECT
 aps.amazon.com,4e8fb3b2-1c6c-42d6-890c-e5a6718315a3,RESELLER
 aps.amazon.com,842701b4-f689-4de3-9ff4-bc1999093771,DIRECT
 aps.amazon.com,842701b4-f689-4de3-9ff4-bc1999093771,RESELLER
-aps.amazon.com,cfee765f-a9ba-4867-af16-2ff8d62ed9ba,RESELLER
 aps.amazon.com,e5a6f2d1-7642-4cc5-a917-96dbe8c3ed8f,RESELLER
 aps.amazon.com,ec4e8edf-c46b-44a1-bcab-17b3a4420b9a,RESELLER
 audienciad.com,209222,DIRECT
@@ -193,14 +189,12 @@ criteo.com,B-068958,DIRECT
 datablocks.net,2726061,DIRECT
 dauup.com,34138,RESELLER
 didna.io,494n1p17081a,RESELLER
-didna.io,5f0784b4ae7cd40015fa86a0,DIRECT
 disqus.com,4715692,DIRECT
 districtm.io,100962,RESELLER
 driftpixel.ai,132969956,DIRECT
 durationmedia.net,21936799585,DIRECT
 emxdgt.com,1349,RESELLER
 emxdgt.com,1781,RESELLER
-emxdgt.com,1799,RESELLER
 emxdgt.com,2009,RESELLER
 eskimi.com,2020000768,RESELLER
 eskimi.com,2020000870,RESELLER
@@ -217,7 +211,6 @@ freewheel.tv,536359-r-523319,RESELLER
 freewheel.tv,536359-r-524565,RESELLER
 freewheel.tv,536419-r-523319,RESELLER
 freewheel.tv,536419-r-524565,RESELLER
-freewheel.tv,625393,RESELLER
 freewheel.tv,741650,RESELLER
 freewheel.tv,sg1260960,RESELLER
 gannett.com,22597229605,RESELLER
@@ -232,8 +225,6 @@ google.com,pub-3494520468788589,DIRECT
 google.com,pub-3494520468788589,RESELLER
 google.com,pub-3498196762569244,RESELLER
 google.com,pub-3565385483761681,RESELLER
-google.com,pub-3990748024667386,RESELLER
-google.com,pub-4282252113865235,RESELLER
 google.com,pub-4836542095728076,RESELLER
 google.com,pub-4903453974745530,RESELLER
 google.com,pub-5271106494767468,DIRECT
@@ -299,7 +290,6 @@ krushmedia.com,AJxF6R621a9M6CaTvK,RESELLER
 kueez.com,bae4f426e82cf25a61af7b1668cccb8f,DIRECT
 kulture.media,9533,RESELLER
 leanback.digital,ESS-C889,DIRECT
-lijit.com,222372,RESELLER
 lijit.com,246770,DIRECT
 lijit.com,246770,RESELLER
 lijit.com,246770-eb,DIRECT
@@ -327,7 +317,6 @@ loopme.com,11468,RESELLER
 loopme.com,11486,RESELLER
 loopme.com,11575,RESELLER
 loopme.com,11576,RESELLER
-loopme.com,11624,RESELLER
 loopme.com,12733,RESELLER
 loopme.com,15270,RESELLER
 loopme.com,5679,RESELLER
@@ -344,7 +333,6 @@ media.net,8CU864AMF,RESELLER
 media.net,8CUB46Z7R,RESELLER
 media.net,8CUH46N56,RESELLER
 media.net,8CUM6VBVM,RESELLER
-media.net,8CUN4Y5Y3,RESELLER
 media.net,8CUP5F2LD,RESELLER
 media.net,8CUWNDO6S,RESELLER
 media.net,8CUY1WO26,DIRECT
@@ -405,7 +393,6 @@ openx.com,540447793,DIRECT
 openx.com,540447793,RESELLER
 openx.com,540731760,RESELLER
 openx.com,541013810,RESELLER
-openx.com,541017750,RESELLER
 openx.com,541031350,RESELLER
 openx.com,541212803,RESELLER
 openx.com,543878511,RESELLER
@@ -456,8 +443,6 @@ pubmatic.com,159035,RESELLER
 pubmatic.com,159110,RESELLER
 pubmatic.com,159277,RESELLER
 pubmatic.com,159382,RESELLER
-pubmatic.com,159470,RESELLER
-pubmatic.com,159988,RESELLER
 pubmatic.com,160006,RESELLER
 pubmatic.com,160065,RESELLER
 pubmatic.com,160096,RESELLER
@@ -503,7 +488,6 @@ rhythmone.com,2564526802,RESELLER
 rhythmone.com,3463482822,RESELLER
 rhythmone.com,3736557092,RESELLER
 richaudience.com,1ru8dKmJJV,DIRECT
-richaudience.com,3MkIAgQBPw,RESELLER
 richaudience.com,3zQSAFCWRk,RESELLER
 richaudience.com,JAHJ4YZq4O,RESELLER
 richaudience.com,MMuGgvZcVd,RESELLER
@@ -527,7 +511,6 @@ rubiconproject.com,16392,RESELLER
 rubiconproject.com,16414,RESELLER
 rubiconproject.com,16920,RESELLER
 rubiconproject.com,17070,RESELLER
-rubiconproject.com,17130,RESELLER
 rubiconproject.com,17184,RESELLER
 rubiconproject.com,17598,RESELLER
 rubiconproject.com,17960,RESELLER
@@ -569,7 +552,6 @@ rubiconproject.com,26800,RESELLER
 saambaa.com,72000712,DIRECT
 seedtag.com,63ffbb5f62810c00078f83fd,DIRECT
 sellwild.com,8,DIRECT
-sharethrough.com,0c3ba0a3,RESELLER
 sharethrough.com,3436,RESELLER
 sharethrough.com,3554,RESELLER
 sharethrough.com,3c670613,RESELLER
@@ -581,7 +563,6 @@ sharethrough.com,K5WDGAsP,RESELLER
 sharethrough.com,KnLYRz1v,RESELLER
 sharethrough.com,OAW69Fon,RESELLER
 sharethrough.com,Q9IzHdvp,RESELLER
-sharethrough.com,S2rESyUH,RESELLER
 sharethrough.com,TZ1ahFV8,RESELLER
 sharethrough.com,UN5mGpO8,RESELLER
 sharethrough.com,UvcAx8IL,RESELLER
@@ -623,7 +604,6 @@ smartadserver.com,4342,RESELLER
 smartadserver.com,4401-OB,RESELLER
 smartadserver.com,4531,RESELLER
 smartadserver.com,4849,RESELLER
-smartadserver.com,4883,RESELLER
 smartadserver.com,4926,RESELLER
 smartadserver.com,4932,RESELLER
 smartadserver.com,5564,RESELLER
@@ -639,7 +619,6 @@ sonobi.com,7ad1b9f952,RESELLER
 sonobi.com,7f5fa520f8,RESELLER
 sonobi.com,911eaf6707,RESELLER
 sonobi.com,c48ac307a0,RESELLER
-sonobi.com,e32c07f4ba,RESELLER
 sonobi.com,fcfd8b567d,DIRECT
 sovrn.com,246770,RESELLER
 sovrn.com,260380,RESELLER
@@ -652,7 +631,6 @@ spotxchange.com,84294,RESELLER
 start.io,124401715,DIRECT
 start.io,124401715,RESELLER
 start.io,185522363,RESELLER
-supply.colossusssp.com,181,RESELLER
 supply.colossusssp.com,290,RESELLER
 supply.colossusssp.com,332,RESELLER
 synacor.com,82171,RESELLER
@@ -664,7 +642,6 @@ telaria.com,9l6ha-cpa8z,RESELLER
 telaria.com,mb9eo-oqsbf,RESELLER
 the-ozone-project.com,OZONEJWP0001,RESELLER
 thebrave.io,1234794,RESELLER
-themediagrid.com,3AW9JB,RESELLER
 themediagrid.com,8ZRKBE,RESELLER
 themediagrid.com,9EW6I3,DIRECT
 themediagrid.com,9EW6I3,RESELLER
@@ -682,7 +659,6 @@ tremorhub.com,9l6ha-cpa8z,RESELLER
 tremorhub.com,mb9eo-oqsbf,RESELLER
 triplelift.com,10504,RESELLER
 triplelift.com,11547,RESELLER
-triplelift.com,11883,RESELLER
 triplelift.com,11932,RESELLER
 triplelift.com,11932-EB,RESELLER
 triplelift.com,12158,RESELLER
@@ -701,13 +677,10 @@ trustedstack.com,TSIO6G4I5,RESELLER
 tvp.tv,AR40,RESELLER
 tvp.tv,BC15,RESELLER
 uis.mobfox.com,93308,RESELLER
-undertone.com,3934,RESELLER
-undertone.com,4151,RESELLER
 undertone.com,4205,RESELLER
 undertone.com,4261,RESELLER
 vi.ai,g-00d0a5e03d97d5d3139fdc27d1e67cc5b9,DIRECT
 vidazoo.com,1773068026,RESELLER
-vidazoo.com,5f0784b4ae7cd40015fa86a0,DIRECT
 vidazoo.com,67aa86ac8effa21af881368d,RESELLER
 video.unrulymedia.com,1014191143,RESELLER
 video.unrulymedia.com,1230894478,DIRECT
@@ -722,7 +695,6 @@ video.unrulymedia.com,2439829435,DIRECT
 video.unrulymedia.com,2444764291,RESELLER
 video.unrulymedia.com,2564526802,RESELLER
 video.unrulymedia.com,266978658,RESELLER
-video.unrulymedia.com,2743945877,RESELLER
 video.unrulymedia.com,335119963,RESELLER
 video.unrulymedia.com,3463482822,RESELLER
 video.unrulymedia.com,347774562,RESELLER
@@ -754,7 +726,6 @@ xandr.com,13171,RESELLER
 xandr.com,14082,RESELLER
 xandr.com,15905,RESELLER
 xandr.com,4009,DIRECT
-xapads.com,204666,RESELLER
 yahoo.com,49648,RESELLER
 yahoo.com,55029,RESELLER
 yahoo.com,55771,RESELLER
@@ -771,7 +742,6 @@ yieldmo.com,2954622693783052507,RESELLER
 yieldmo.com,3133660606033240149,RESELLER
 yieldmo.com,3286586829842621292,RESELLER
 yieldmo.com,3482865003332051270,RESELLER
-yieldmo.com,3624960084913628105,RESELLER
 zetaglobal.com,108,RESELLER
 zetaglobal.net,505,RESELLER
 zetaglobal.net,590,RESELLER

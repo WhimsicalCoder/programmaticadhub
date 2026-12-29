@@ -10,6 +10,7 @@ admanmedia.com,953,DIRECT
 advertising.com,82589,DIRECT
 amxrtb.com,105199663,DIRECT
 amxrtb.com,105199776,RESELLER
+apexflowsdk.com,8231,DIRECT
 appnexus.com,11180,RESELLER
 appnexus.com,11470,RESELLER
 appnexus.com,13099,RESELLER
@@ -21,6 +22,7 @@ appnexus.com,8354,RESELLER
 appnexus.com,8381,DIRECT
 appnexus.com,9316,RESELLER
 aps.amazon.com,3777,DIRECT
+aps.amazon.com,42df5c79-9a6a-4118-b46f-dd311cf16fb8,DIRECT
 aps.amazon.com,5220,DIRECT
 aps.amazon.com,6c3f03cd-6fa8-4477-ac05-2c0f4f8da092,RESELLER
 aps.amazon.com,da657530-03e5-4306-95bc-d4eb370426c9,RESELLER
@@ -130,6 +132,7 @@ loopme.com,11587,DIRECT
 loopme.com,11656,RESELLER
 loopme.com,11719,DIRECT
 loopme.com,22680,RESELLER
+media.net,8CAS0EJ6L,RESELLER
 media.net,8CU542LZU,DIRECT
 media.net,8CU5OXD2K,DIRECT
 media.net,8CU713ZQC,DIRECT

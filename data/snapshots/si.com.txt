@@ -6,10 +6,12 @@ adingo.jp,28959,RESELLER
 admanmedia.com,2273,DIRECT
 admanmedia.com,953,DIRECT
 amxrtb.com,105199663,DIRECT
+apexflowsdk.com,8231,DIRECT
 appnexus.com,11180,RESELLER
 appnexus.com,13099,RESELLER
 appnexus.com,7795,RESELLER
 appnexus.com,8381,DIRECT
+aps.amazon.com,42df5c79-9a6a-4118-b46f-dd311cf16fb8,DIRECT
 aps.amazon.com,5220,DIRECT
 aps.amazon.com,da657530-03e5-4306-95bc-d4eb370426c9,RESELLER
 axonix.com,59237,DIRECT
@@ -62,6 +64,7 @@ loopme.com,11227,RESELLER
 loopme.com,11555,DIRECT
 loopme.com,11719,DIRECT
 loopme.com,22680,RESELLER
+media.net,8CAS0EJ6L,RESELLER
 media.net,8CU87559X,RESELLER
 media.net,8CU8RX254,DIRECT
 media.net,8CUC60T8K,DIRECT
