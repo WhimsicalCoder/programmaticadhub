@@ -56,6 +56,7 @@ amxrtb.com,105199820,RESELLER
 amxrtb.com,105199830,RESELLER
 amxrtb.com,105199841,RESELLER
 amxrtb.com,105199993,DIRECT
+amxrtb.com,272486333,DIRECT
 appnexus.com,10040,RESELLER
 appnexus.com,1019,RESELLER
 appnexus.com,10264,RESELLER
@@ -140,6 +141,7 @@ conversantmedia.com,100270,RESELLER
 conversantmedia.com,100292,RESELLER
 conversantmedia.com,100435,RESELLER
 conversantmedia.com,100700,RESELLER
+conversantmedia.com,100978,RESELLER
 conversantmedia.com,100989,RESELLER
 conversantmedia.com,40510,DIRECT
 conversantmedia.com,40881,RESELLER
@@ -307,12 +309,14 @@ loopme.com,11480,RESELLER
 loopme.com,11712,RESELLER
 loopme.com,14118,RESELLER
 loopme.com,20222,RESELLER
+loopme.com,21043,RESELLER
 loopme.com,5679,RESELLER
 loopme.com,9724,RESELLER
 media.net,8CAA0510Q,DIRECT
 media.net,8CU11059L,DIRECT
 media.net,8CU2410EL,RESELLER
 media.net,8CU3BL6DB,DIRECT
+media.net,8CU67TH23,RESELLER
 media.net,8CUB46Z7R,RESELLER
 media.net,8CUB64530,RESELLER
 media.net,8CUDQA374,DIRECT
@@ -356,6 +360,7 @@ onetag.com,8dfbb6d493db2e8-OB,DIRECT
 onetag.com,8e0c7165936d9ed,DIRECT
 onetag.com,8e0c7165936d9ed-OB,DIRECT
 onetag.com,9677fda2f71f0c0,DIRECT
+onetag.com,97025f6439c3104,RESELLER
 onlinemediasolutions.com,21020,RESELLER
 onlinemediasolutions.com,21489,DIRECT
 opamarketplace.com,22597229605,RESELLER
@@ -458,6 +463,7 @@ pubmatic.com,162369,RESELLER
 pubmatic.com,162439,RESELLER
 pubmatic.com,162974,RESELLER
 pubmatic.com,163238,RESELLER
+pubmatic.com,164187,RESELLER
 pubmatic.com,164743,DIRECT
 pubmatic.com,164744,DIRECT
 pubmatic.com,164745,DIRECT
@@ -547,6 +553,7 @@ rubiconproject.com,24644,DIRECT
 rubiconproject.com,24646,DIRECT
 rubiconproject.com,25198,RESELLER
 rubiconproject.com,25386,RESELLER
+rubiconproject.com,26144,RESELLER
 rubiconproject.com,26184,RESELLER
 rubiconproject.com,27034,RESELLER
 rubiconproject.com,27232,DIRECT
@@ -561,6 +568,7 @@ sharethrough.com,1udopJ1S,RESELLER
 sharethrough.com,3050,RESELLER
 sharethrough.com,332baa08,RESELLER
 sharethrough.com,3389,RESELLER
+sharethrough.com,4005,RESELLER
 sharethrough.com,4080,DIRECT
 sharethrough.com,4284,RESELLER
 sharethrough.com,4949,RESELLER
@@ -704,6 +712,7 @@ triplelift.com,6732-EB,DIRECT
 triplelift.com,6998,RESELLER
 triplelift.com,8916,DIRECT
 triplelift.com,8916-EB,DIRECT
+trustedstack.com,TS7V6NUX5,DIRECT
 trustedstack.com,TSRIFIRO2,RESELLER
 uis.mobfox.com,165,RESELLER
 undertone.com,4205,RESELLER

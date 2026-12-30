@@ -117,6 +117,7 @@ copper6.com,764119,RESELLER
 criteo.com,B-071822,DIRECT
 dappier.com,661ead95bbdca268d2b02c77,DIRECT
 data-fusion.io,4374,DIRECT
+data-fusion.io,919585410,DIRECT
 districtm.io,100962,RESELLER
 e-planning.net,1bf7b5d803f178c4,RESELLER
 emxdgt.com,2009,RESELLER
@@ -298,6 +299,7 @@ ottadvisors.com,23294285109,DIRECT
 outbrain.com,004c518051450ce8180ca12f7a98a59c8b,DIRECT
 pgamssp.com,65c4dab8199399cda607f238,DIRECT
 pilotx.tv,4374,DIRECT
+pilotx.tv,4463,DIRECT
 pmbmonetize.com,22889856011,RESELLER
 pmc.com,1244224,DIRECT
 podium-audio.com,156,DIRECT

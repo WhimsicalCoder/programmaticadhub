@@ -3968,6 +3968,7 @@ smartadserver.com,4926,RESELLER
 smartadserver.com,4937,RESELLER
 smartadserver.com,4998,RESELLER
 smartadserver.com,5302,RESELLER
+smartadserver.com,5369,RESELLER
 smartadserver.com,5385,RESELLER
 smartadserver.com,5589,RESELLER
 smartclip.net,10870,RESELLER

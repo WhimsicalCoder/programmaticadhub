@@ -1,3 +1,8 @@
 [
-
+{"add": [["bloxdigital.com", "23361097839", "DIRECT", "Hardin News First Kentucky"], ["bloxdigital.com", "23365932645", "DIRECT", "Los Alamos Daily Post, LLC"], ["bloxdigital.com", "91263320", "DIRECT", "Teton Media Works"]], "date": "2026-12-30", "direct": true, "kind": "lines", "n_add": 3, "n_rem": 6, "partner": "bloxdigital.com", "pub": "winknews.com", "rem": [["bloxdigital.com", "21626255445", "DIRECT", null], ["bloxdigital.com", "21745780820", "DIRECT", null], ["bloxdigital.com", "21797104236", "DIRECT", null], ["bloxdigital.com", "22649905938", "DIRECT", null], ["bloxdigital.com", "23191433603", "DIRECT", null], ["bloxdigital.com", "5361", "DIRECT", null]], "seen": "2026-12-29", "size": 0},
+{"add": [["appnexus.com", "1356", "RESELLER", null], ["appnexus.com", "1908", "RESELLER", null]], "date": "2026-12-30", "direct": false, "kind": "lines", "n_add": 2, "n_rem": 0, "partner": "Xandr (Microsoft)", "pub": "winknews.com", "rem": [], "seen": "2026-12-29", "size": 0},
+{"add": [["imds.tv", "AM1601", "RESELLER", null]], "date": "2026-12-30", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "imds.tv", "pub": "winknews.com", "rem": [], "seen": "2026-12-29", "size": 0},
+{"add": [["openx.com", "544095453", "DIRECT", "SpaceMob"]], "date": "2026-12-30", "direct": true, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "OpenX", "pub": "winknews.com", "rem": [], "seen": "2026-12-29", "size": 0},
+{"add": [], "date": "2026-12-30", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 1, "partner": "Nativo", "pub": "winknews.com", "rem": [["nativo.com", "5711", "RESELLER", "Amazon Unified Ad Marketplace"]], "seen": "2026-12-29", "size": 0},
+{"add": [], "date": "2026-12-30", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 1, "partner": "thebrave.io", "pub": "winknews.com", "rem": [["thebrave.io", "1234794", "RESELLER", "amazon UAM"]], "seen": "2026-12-29", "size": 0}
 ]

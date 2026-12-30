@@ -93,12 +93,14 @@ media.net,8CU181Q54,DIRECT
 media.net,8CU7CN24G,DIRECT
 media.net,8CUFHX331,DIRECT
 media.net,8CUGHUQO3,DIRECT
+media.net,8CUQ6928Q,RESELLER
 microad.co.jp,40624,DIRECT
 nativo.com,5973,DIRECT
 netaddiction.it,2029,RESELLER
 nitropay.com,1287,DIRECT
 ogury.com,0077f552-4948-4d61-928b-a9b92f063a60,RESELLER
 onetag.com,922da1f246dbc17,DIRECT
+openx.com,537140488,RESELLER
 openx.com,537145117,RESELLER
 openx.com,539468036,RESELLER
 openx.com,540022851,RESELLER
@@ -139,6 +141,7 @@ pubmatic.com,158212,RESELLER
 pubmatic.com,158810,RESELLER
 pubmatic.com,158849,RESELLER
 pubmatic.com,158937,RESELLER
+pubmatic.com,160295,RESELLER
 pubmatic.com,160557,RESELLER
 pubmatic.com,160925,RESELLER
 pubmatic.com,161025,DIRECT
@@ -156,6 +159,7 @@ pubmatic.com,165875,RESELLER
 pubmatic.com,166421,RESELLER
 pubmatic.com,168551,RESELLER
 pubmatic.com,81564,RESELLER
+risecodes.com,5ce55a61802f5600016210dd,DIRECT
 rtbhouse.com,B1imUEluQTmWAwyMGy0R,DIRECT
 rtbhouse.com,XNEdtxheGMSt,RESELLER
 rtbhouse.com,hp8oHZXc5LhBoFbEQ0bi,RESELLER
@@ -172,6 +176,7 @@ rubiconproject.com,20736,RESELLER
 rubiconproject.com,21034,RESELLER
 rubiconproject.com,22424,RESELLER
 rubiconproject.com,23540,RESELLER
+rubiconproject.com,23876,RESELLER
 rubiconproject.com,24700,DIRECT
 rubiconproject.com,24702,DIRECT
 rubiconproject.com,25322,RESELLER
@@ -187,6 +192,7 @@ sharethrough.com,2tOQa9Uy,DIRECT
 sharethrough.com,3545,DIRECT
 sharethrough.com,3545-OB,DIRECT
 sharethrough.com,3713,RESELLER
+sharethrough.com,4284,RESELLER
 sharethrough.com,sIJe5xff,DIRECT
 shemedia.com,1242131,DIRECT
 showheroes.com,6596,DIRECT
@@ -199,6 +205,7 @@ smartadserver.com,3545,DIRECT
 smartadserver.com,3545-OB,DIRECT
 smartadserver.com,3627,RESELLER
 smartadserver.com,3827,RESELLER
+smartadserver.com,4284,RESELLER
 smartadserver.com,4741,RESELLER
 smartadserver.com,4756,RESELLER
 smartadserver.com,721,RESELLER

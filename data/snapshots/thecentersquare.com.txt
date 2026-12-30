@@ -340,7 +340,6 @@ bloxdigital.com,182188903,DIRECT
 bloxdigital.com,18548387,DIRECT
 bloxdigital.com,20542308,DIRECT
 bloxdigital.com,21335914,DIRECT
-bloxdigital.com,21626255445,DIRECT
 bloxdigital.com,21673021554,DIRECT
 bloxdigital.com,21677228157,DIRECT
 bloxdigital.com,21745780820,DIRECT
@@ -512,6 +511,8 @@ bloxdigital.com,23335102634,DIRECT
 bloxdigital.com,23335820009,DIRECT
 bloxdigital.com,23336090718,DIRECT
 bloxdigital.com,23342033310,DIRECT
+bloxdigital.com,23361097839,DIRECT
+bloxdigital.com,23365932645,DIRECT
 bloxdigital.com,23792623,DIRECT
 bloxdigital.com,26253285,DIRECT
 bloxdigital.com,26313543,DIRECT
@@ -548,6 +549,7 @@ bloxdigital.com,71877205,DIRECT
 bloxdigital.com,79609435,DIRECT
 bloxdigital.com,84182125,DIRECT
 bloxdigital.com,8664609,DIRECT
+bloxdigital.com,91263320,DIRECT
 bloxdigital.com,9538437,DIRECT
 bloxdigital.com,95765933,DIRECT
 boldcollective.co,800009,RESELLER
@@ -1236,6 +1238,7 @@ openx.com,540922801,RESELLER
 openx.com,541017750,RESELLER
 openx.com,542291481,RESELLER
 openx.com,543174347,RESELLER
+openx.com,544095453,DIRECT
 openx.com,545709546,DIRECT
 openx.com,558230700,RESELLER
 openx.com,558758631,RESELLER
@@ -1404,6 +1407,7 @@ pubmatic.com,163258,RESELLER
 pubmatic.com,163370,RESELLER
 pubmatic.com,163516,RESELLER
 pubmatic.com,163517,RESELLER
+pubmatic.com,163623,RESELLER
 pubmatic.com,163721,DIRECT
 pubmatic.com,164079,RESELLER
 pubmatic.com,164125,RESELLER

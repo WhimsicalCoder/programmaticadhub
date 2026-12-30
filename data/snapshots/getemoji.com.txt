@@ -68,6 +68,7 @@ appnexus.com,6849,RESELLER
 appnexus.com,7125,DIRECT
 appnexus.com,7911,RESELLER
 appnexus.com,7918,RESELLER
+appnexus.com,8173,RESELLER
 appnexus.com,8233,DIRECT
 appnexus.com,8381,RESELLER
 appnexus.com,8826,RESELLER
@@ -100,6 +101,7 @@ contextweb.com,558511,RESELLER
 contextweb.com,560138,RESELLER
 contextweb.com,560313,DIRECT
 contextweb.com,561516,RESELLER
+contextweb.com,562001,RESELLER
 contextweb.com,562263,RESELLER
 contextweb.com,562422,RESELLER
 contextweb.com,562541,RESELLER
@@ -189,6 +191,7 @@ insticator.com,3d7d65a4-e4d1-4c9d-ae32-77f4252b25eb,DIRECT
 insticator.com,e0247337-444d-44f9-8a10-45f38333b383,DIRECT
 iqzone.com,IQ161,RESELLER
 kargo.com,8824,RESELLER
+kargo.com,9138,DIRECT
 krushmedia.com,AJxF6R470a9M6CaTvK,RESELLER
 krushmedia.com,AJxF6R572a9M6CaTvK,RESELLER
 kueez.com,8fad90f4ead6a133d898ed92247fdd03,DIRECT
@@ -390,10 +393,12 @@ risecodes.com,653b9491697a4200010b373e,DIRECT
 risecodes.com,653b9491697a4200010b373e,RESELLER
 risecodes.com,6540fb5ad07e8400015b8339,DIRECT
 risecodes.com,661fc591c3a3ef0001984071,DIRECT
+risecodes.com,662a26f1f3d42a00015ffbad,RESELLER
 risecodes.com,6966070cfd38ff0001b7ec3e,DIRECT
 rubiconproject.com,10278,RESELLER
 rubiconproject.com,11006,RESELLER
 rubiconproject.com,11726,RESELLER
+rubiconproject.com,11864,RESELLER
 rubiconproject.com,12266,RESELLER
 rubiconproject.com,13510,RESELLER
 rubiconproject.com,15268,RESELLER
@@ -440,6 +445,7 @@ sharethrough.com,3262,RESELLER
 sharethrough.com,3525,RESELLER
 sharethrough.com,3525-OB,RESELLER
 sharethrough.com,40y1YYSV,DIRECT
+sharethrough.com,4106,RESELLER
 sharethrough.com,4194,RESELLER
 sharethrough.com,4194-OB,RESELLER
 sharethrough.com,5090,RESELLER
@@ -556,6 +562,7 @@ undertone.com,4205,RESELLER
 video.unrulymedia.com,136898039,RESELLER
 video.unrulymedia.com,149909276,DIRECT
 video.unrulymedia.com,1838093862,RESELLER
+video.unrulymedia.com,1858504412,RESELLER
 video.unrulymedia.com,1878624802,DIRECT
 video.unrulymedia.com,2439829435,DIRECT
 video.unrulymedia.com,2444764291,RESELLER

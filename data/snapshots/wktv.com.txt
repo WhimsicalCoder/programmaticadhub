@@ -278,12 +278,9 @@ bloxdigital.com,182188903,DIRECT
 bloxdigital.com,18548387,DIRECT
 bloxdigital.com,20542308,DIRECT
 bloxdigital.com,21335914,DIRECT
-bloxdigital.com,21626255445,DIRECT
 bloxdigital.com,21673021554,DIRECT
 bloxdigital.com,21677228157,DIRECT
-bloxdigital.com,21745780820,DIRECT
 bloxdigital.com,21750684002,DIRECT
-bloxdigital.com,21797104236,DIRECT
 bloxdigital.com,21798091349,DIRECT
 bloxdigital.com,21810385781,DIRECT
 bloxdigital.com,21839572942,DIRECT
@@ -310,7 +307,6 @@ bloxdigital.com,22649460774,DIRECT
 bloxdigital.com,22649527845,DIRECT
 bloxdigital.com,22649754404,DIRECT
 bloxdigital.com,22649774549,DIRECT
-bloxdigital.com,22649905938,DIRECT
 bloxdigital.com,22650178151,DIRECT
 bloxdigital.com,22652244713,DIRECT
 bloxdigital.com,22653461889,DIRECT
@@ -427,7 +423,6 @@ bloxdigital.com,23079415606,DIRECT
 bloxdigital.com,23111922244,DIRECT
 bloxdigital.com,23133655704,DIRECT
 bloxdigital.com,23141186175,DIRECT
-bloxdigital.com,23191433603,DIRECT
 bloxdigital.com,23200534627,DIRECT
 bloxdigital.com,23200844749,DIRECT
 bloxdigital.com,23201981059,DIRECT
@@ -447,6 +442,8 @@ bloxdigital.com,23335102634,DIRECT
 bloxdigital.com,23335820009,DIRECT
 bloxdigital.com,23336090718,DIRECT
 bloxdigital.com,23342033310,DIRECT
+bloxdigital.com,23361097839,DIRECT
+bloxdigital.com,23365932645,DIRECT
 bloxdigital.com,23792623,DIRECT
 bloxdigital.com,26253285,DIRECT
 bloxdigital.com,26313543,DIRECT
@@ -472,7 +469,6 @@ bloxdigital.com,4376660,DIRECT
 bloxdigital.com,50847294,DIRECT
 bloxdigital.com,51853864,DIRECT
 bloxdigital.com,53302672,DIRECT
-bloxdigital.com,5361,DIRECT
 bloxdigital.com,5466982,DIRECT
 bloxdigital.com,55274853,DIRECT
 bloxdigital.com,61475244,DIRECT
@@ -483,6 +479,7 @@ bloxdigital.com,71877205,DIRECT
 bloxdigital.com,79609435,DIRECT
 bloxdigital.com,84182125,DIRECT
 bloxdigital.com,8664609,DIRECT
+bloxdigital.com,91263320,DIRECT
 bloxdigital.com,9538437,DIRECT
 bloxdigital.com,95765933,DIRECT
 boldcollective.co,800009,RESELLER
@@ -680,6 +677,7 @@ hcodemedia.com,557,RESELLER
 ignitemediatech.com,pub_61112,RESELLER
 iion.io,10154,RESELLER
 imds.tv,82101,RESELLER
+imds.tv,AM1601,RESELLER
 improvedigital.com,1010,RESELLER
 improvedigital.com,1041,RESELLER
 improvedigital.com,1532,RESELLER
@@ -812,7 +810,6 @@ lkqd.net,49,RESELLER
 lkqd.net,593,RESELLER
 loopme.com,11186,RESELLER
 loopme.com,11362,RESELLER
-loopme.com,11439,RESELLER
 loopme.com,11480,RESELLER
 loopme.com,11554,RESELLER
 loopme.com,11556,RESELLER
@@ -880,7 +877,6 @@ mman.kr,32012,RESELLER
 motorik.io,100463,RESELLER
 my6sense.com,9732,RESELLER
 nativo.com,4315,DIRECT
-nativo.com,5711,RESELLER
 nativo.com,5736,RESELLER
 nativo.com,5740,DIRECT
 nativo.com,5848,RESELLER
@@ -960,6 +956,7 @@ openx.com,540780517,RESELLER
 openx.com,543174347,RESELLER
 openx.com,543531784,RESELLER
 openx.com,543878511,RESELLER
+openx.com,544095453,DIRECT
 openx.com,556895823,RESELLER
 openx.com,557080006,RESELLER
 openx.com,557894793,RESELLER
@@ -1095,6 +1092,7 @@ pubmatic.com,163091,RESELLER
 pubmatic.com,163106,RESELLER
 pubmatic.com,163258,RESELLER
 pubmatic.com,163370,RESELLER
+pubmatic.com,163623,RESELLER
 pubmatic.com,163735,RESELLER
 pubmatic.com,164079,RESELLER
 pubmatic.com,164125,RESELLER
@@ -1542,7 +1540,6 @@ telaria.com,p4dt2-jhelk,RESELLER
 telaria.com,p4dt2-t1by7,RESELLER
 thebrave.io,1234628,RESELLER
 thebrave.io,1234709,RESELLER
-thebrave.io,1234794,RESELLER
 thebrave.io,1234832,RESELLER
 thebrave.io,52353142,RESELLER
 theimpact.digital,321445,RESELLER

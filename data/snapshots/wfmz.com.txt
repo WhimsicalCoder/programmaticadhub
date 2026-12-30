@@ -680,6 +680,8 @@ bloxdigital.com,23335102634,DIRECT
 bloxdigital.com,23335820009,DIRECT
 bloxdigital.com,23336090718,DIRECT
 bloxdigital.com,23342033310,DIRECT
+bloxdigital.com,23361097839,DIRECT
+bloxdigital.com,23365932645,DIRECT
 bloxdigital.com,23792623,DIRECT
 bloxdigital.com,26253285,DIRECT
 bloxdigital.com,26313543,DIRECT
@@ -716,6 +718,7 @@ bloxdigital.com,71877205,DIRECT
 bloxdigital.com,79609435,DIRECT
 bloxdigital.com,84182125,DIRECT
 bloxdigital.com,8664609,DIRECT
+bloxdigital.com,91263320,DIRECT
 bloxdigital.com,9538437,DIRECT
 bloxdigital.com,95765933,DIRECT
 bluexad.ai,1965307965766373376,RESELLER
@@ -1977,6 +1980,7 @@ openx.com,541212803,RESELLER
 openx.com,543174347,RESELLER
 openx.com,543878511,RESELLER
 openx.com,544033134,RESELLER
+openx.com,544095453,DIRECT
 openx.com,545706894,RESELLER
 openx.com,545709546,DIRECT
 openx.com,556895823,RESELLER
@@ -2239,6 +2243,7 @@ pubmatic.com,163417,RESELLER
 pubmatic.com,163420,RESELLER
 pubmatic.com,163516,RESELLER
 pubmatic.com,163517,RESELLER
+pubmatic.com,163623,RESELLER
 pubmatic.com,163661,RESELLER
 pubmatic.com,163687,RESELLER
 pubmatic.com,163708,RESELLER

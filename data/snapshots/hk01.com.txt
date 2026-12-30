@@ -7,13 +7,17 @@ acquamedia.com.hk,A2673,DIRECT
 ad-generation.jp,12474,RESELLER
 ad360.live,3704037,RESELLER
 adagio.io,1056,RESELLER
+adagio.io,1442,RESELLER
+adagio.io,1575,RESELLER
 adagio.io,1618,RESELLER
 adcolony.com,44ef7fd4adebf701,RESELLER
 adcolony.com,801e49d1be83b5f9,RESELLER
 adform.com,1889,RESELLER
+adform.com,1942,RESELLER
 adform.com,2078,RESELLER
 adform.com,2464,RESELLER
 adform.com,2831,RESELLER
+adform.com,2865,RESELLER
 adform.com,3020,RESELLER
 adform.com,3027,RESELLER
 adform.com,3354,RESELLER
@@ -21,7 +25,9 @@ adiiix.com,db716a4c,RESELLER
 adingo.jp,23750,RESELLER
 adingo.jp,24315,RESELLER
 adipolo.com,102032,RESELLER
+adipolo.com,23050223808,RESELLER
 adipolosolutions.com,22652678936,RESELLER
+adipolosolutions.com,23050223808,RESELLER
 adlive.io,19937,RESELLER
 admanmedia.com,2063,RESELLER
 admanmedia.com,2248,RESELLER
@@ -31,6 +37,7 @@ admanmedia.com,726,RESELLER
 admedia.com,AM1601,RESELLER
 admixer.net,3bc509b2-6568-4bd8-a997-9859ba0c9118,RESELLER
 admixer.net,ec3d4242-62e6-4427-8dc1-a1d2d7054f0a,RESELLER
+adnimation.com,20260015,RESELLER
 adorphic.com,4067,RESELLER
 adsolut.in,15806,RESELLER
 adsolut.in,17839,RESELLER
@@ -47,6 +54,7 @@ adyoulike.com,e6a5125bb342550036f9e4aebefaacde,RESELLER
 alchemyx.io,9911351,DIRECT
 algorix.co,54190,RESELLER
 algorix.co,60097,RESELLER
+amxrtb.com,105199329,RESELLER
 amxrtb.com,105199725,RESELLER
 aniview.com,687cd4217bcba04b0304a514,DIRECT
 antipodesdigital.com,ad0010,RESELLER
@@ -68,9 +76,11 @@ appnexus.com,9979,RESELLER
 aps.amazon.com,0ab198dd-b265-462a-ae36-74e163ad6159,RESELLER
 aps.amazon.com,1ad7261b-91ea-4b6f-b9e9-b83522205b75,RESELLER
 aps.amazon.com,5d8ed25e-57cc-441a-b62a-127b34faae4e,RESELLER
+aps.amazon.com,b3d50ad3-eca1-4091-be72-de4a8bc67a3d,RESELLER
 aps.amazon.com,bcab2d03-65af-4e4d-932b-c9550bbe9c22,RESELLER
 aps.amazon.com,ec4e8edf-c46b-44a1-bcab-17b3a4420b9a,RESELLER
 aralego.com,par-E2B3A33EAA4286BEF7ADD9AA28A922D2,RESELLER
+atlas5.co,6090,RESELLER
 auth.inc,0000014,RESELLER
 axonix.com,57264,RESELLER
 axonix.com,57716,RESELLER
@@ -163,6 +173,7 @@ google.com,pub-3990748024667386,RESELLER
 google.com,pub-4305474543250232,RESELLER
 google.com,pub-4411967783398543,RESELLER
 google.com,pub-4586415728471297,RESELLER
+google.com,pub-4836542095728076,RESELLER
 google.com,pub-4903453974745530,RESELLER
 google.com,pub-5454875279695201,RESELLER
 google.com,pub-5717092533913515,RESELLER
@@ -175,8 +186,10 @@ google.com,pub-6716225838534735,RESELLER
 google.com,pub-7002491002409919,RESELLER
 google.com,pub-7007839368532837,RESELLER
 google.com,pub-7094677798399606,RESELLER
+google.com,pub-7528949385909099,RESELLER
 google.com,pub-8258660799960767,RESELLER
 google.com,pub-8431644635469171,RESELLER
+google.com,pub-8573325940152694,RESELLER
 google.com,pub-8584156348842922,RESELLER
 google.com,pub-8686615022940025,RESELLER
 google.com,pub-8731210765202237,RESELLER
@@ -469,6 +482,7 @@ truelift.media,156027,DIRECT
 trustedstack.com,TSLAU41Q2,RESELLER
 trustedstack.com,TSP4UUFB8,RESELLER
 undertone.com,4205,RESELLER
+vdo.ai,6090,RESELLER
 vdopia.com,15364,RESELLER
 video.unrulymedia.com,1166984029,RESELLER
 video.unrulymedia.com,158727213,RESELLER
@@ -495,6 +509,7 @@ video.unrulymedia.com,819070080,RESELLER
 video.unrulymedia.com,829160295,RESELLER
 video.unrulymedia.com,848837292,RESELLER
 videoheroes.tv,212459,RESELLER
+vidgyor.com,10033,RESELLER
 vidgyor.com,20081,RESELLER
 vidgyor.com,22385,RESELLER
 vidgyor.com,30000,RESELLER

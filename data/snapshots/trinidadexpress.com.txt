@@ -446,15 +446,12 @@ bloxdigital.com,18548387,RESELLER
 bloxdigital.com,20542308,DIRECT
 bloxdigital.com,21335914,DIRECT
 bloxdigital.com,21335914,RESELLER
-bloxdigital.com,21626255445,DIRECT
 bloxdigital.com,21673021554,DIRECT
 bloxdigital.com,21673021554,RESELLER
 bloxdigital.com,21677228157,DIRECT
 bloxdigital.com,21677228157,RESELLER
-bloxdigital.com,21745780820,DIRECT
 bloxdigital.com,21745780820,RESELLER
 bloxdigital.com,21750684002,DIRECT
-bloxdigital.com,21797104236,DIRECT
 bloxdigital.com,21797104236,RESELLER
 bloxdigital.com,21798091349,DIRECT
 bloxdigital.com,21798091349,RESELLER
@@ -508,7 +505,6 @@ bloxdigital.com,22649754404,DIRECT
 bloxdigital.com,22649754404,RESELLER
 bloxdigital.com,22649774549,DIRECT
 bloxdigital.com,22649774549,RESELLER
-bloxdigital.com,22649905938,DIRECT
 bloxdigital.com,22649905938,RESELLER
 bloxdigital.com,22650178151,DIRECT
 bloxdigital.com,22652244713,DIRECT
@@ -737,7 +733,6 @@ bloxdigital.com,23111922244,RESELLER
 bloxdigital.com,23133655704,DIRECT
 bloxdigital.com,23133655704,RESELLER
 bloxdigital.com,23141186175,DIRECT
-bloxdigital.com,23191433603,DIRECT
 bloxdigital.com,23191433603,RESELLER
 bloxdigital.com,23200534627,DIRECT
 bloxdigital.com,23200534627,RESELLER
@@ -764,6 +759,8 @@ bloxdigital.com,23335102634,DIRECT
 bloxdigital.com,23335820009,DIRECT
 bloxdigital.com,23336090718,DIRECT
 bloxdigital.com,23342033310,DIRECT
+bloxdigital.com,23361097839,DIRECT
+bloxdigital.com,23365932645,DIRECT
 bloxdigital.com,23792623,DIRECT
 bloxdigital.com,23792623,RESELLER
 bloxdigital.com,26253285,DIRECT
@@ -812,7 +809,6 @@ bloxdigital.com,51853864,DIRECT
 bloxdigital.com,51853864,RESELLER
 bloxdigital.com,53302672,DIRECT
 bloxdigital.com,53302672,RESELLER
-bloxdigital.com,5361,DIRECT
 bloxdigital.com,5361,RESELLER
 bloxdigital.com,5466982,DIRECT
 bloxdigital.com,5466982,RESELLER
@@ -832,6 +828,7 @@ bloxdigital.com,79609435,RESELLER
 bloxdigital.com,84182125,DIRECT
 bloxdigital.com,84182125,RESELLER
 bloxdigital.com,8664609,DIRECT
+bloxdigital.com,91263320,DIRECT
 bloxdigital.com,9538437,DIRECT
 bloxdigital.com,9538437,RESELLER
 bloxdigital.com,95765933,DIRECT
@@ -1231,6 +1228,7 @@ ijit.com,273644,RESELLER
 imds.tv,82290,RESELLER
 imds.tv,82604,DIRECT
 imds.tv,82604,RESELLER
+imds.tv,AM1601,RESELLER
 improvedigital.com,1041,RESELLER
 improvedigital.com,1057,RESELLER
 improvedigital.com,1066,RESELLER
@@ -1441,7 +1439,6 @@ lkqd.net,966,RESELLER
 lockerdome.com,11201047612067584,RESELLER
 loopme.com,10876,RESELLER
 loopme.com,11362,RESELLER
-loopme.com,11439,RESELLER
 loopme.com,11452,RESELLER
 loopme.com,11498,RESELLER
 loopme.com,11556,RESELLER
@@ -1530,7 +1527,6 @@ mman.kr,32012,RESELLER
 mobupps.com,c74d97b01eae257e44aa9d5bade97baf33171,RESELLER
 motorik.io,100463,RESELLER
 multimericamedia.com,68460,RESELLER
-nativo.com,5711,RESELLER
 nativo.com,5736,RESELLER
 nativo.com,5848,RESELLER
 nativo.com,5923,RESELLER
@@ -1663,6 +1659,7 @@ openx.com,541017750,RESELLER
 openx.com,543174347,DIRECT
 openx.com,543174347,RESELLER
 openx.com,544003091,RESELLER
+openx.com,544095453,DIRECT
 openx.com,544096208,RESELLER
 openx.com,545650440,RESELLER
 openx.com,557323449,RESELLER
@@ -1876,6 +1873,7 @@ pubmatic.com,163310,RESELLER
 pubmatic.com,163319,RESELLER
 pubmatic.com,163370,RESELLER
 pubmatic.com,163476,RESELLER
+pubmatic.com,163623,RESELLER
 pubmatic.com,163721,RESELLER
 pubmatic.com,163951,RESELLER
 pubmatic.com,164079,RESELLER
@@ -2566,7 +2564,6 @@ telaria.com,r2ez0-3xi2z,RESELLER
 telaria.com,r2ez0-5wsco,RESELLER
 thebrave.io,1234628,RESELLER
 thebrave.io,1234640,RESELLER
-thebrave.io,1234794,RESELLER
 thebrave.io,52353142,RESELLER
 theimpact.digital,321445,RESELLER
 themediagrid.com,4DQHAP,RESELLER

@@ -2728,6 +2728,7 @@ getmediamx.com,1220964,DIRECT
 getmediamx.com,1221288,DIRECT
 getmediamx.com,127442,DIRECT
 getmediamx.com,127442,RESELLER
+giga.pub,web-115,DIRECT
 gingerad.com,1004,RESELLER
 gitberry.com,42knb,RESELLER
 gitberry.com,577,DIRECT
@@ -8440,6 +8441,7 @@ truvid.com,7878,DIRECT
 truvidplayer.com,1441,DIRECT
 truvidplayer.com,1565,DIRECT
 truvidplayer.com,1770,DIRECT
+tsyndicate.com,359067,RESELLER
 tvnmedia.pl,1934884320,DIRECT
 tvp.tv,AR40,RESELLER
 tvp.tv,BC15,RESELLER

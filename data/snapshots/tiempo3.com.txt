@@ -81,6 +81,7 @@ adyoulike.com,19113f170392f279f86e9aa401ef3b57,RESELLER
 adyoulike.com,1f301d3bcd723f5c372070bdfd142940,RESELLER
 adyoulike.com,4a1e4698643cc42d52b7e2fab1bc4b8c,DIRECT
 adyoulike.com,6f0aefa427a46a5bcfe5b4b1f9cdbf7a,RESELLER
+adyoulike.com,78afbc34fac571736717317117dfa247,RESELLER
 adyoulike.com,7e16410ba3667b9583c748e3d4b91e35,RESELLER
 adyoulike.com,814ad5a7eb7601cc991ae83a976195b9,RESELLER
 adyoulike.com,83d15ef72d387a1e60e5a1399a2b0c03,DIRECT
@@ -174,7 +175,6 @@ bidstreammedia.com,2005,DIRECT
 blis.com,33,RESELLER
 brightcom.com,20480,RESELLER
 carliba.io,184099,DIRECT
-carliba.io,184116,DIRECT
 chartboost.com,5da62a1035b91e0aff190bf7,RESELLER
 chocolateplatform.com,20025,RESELLER
 connectad.io,456,RESELLER
@@ -218,7 +218,6 @@ conversantmedia.com,41784,DIRECT
 conversantmedia.com,41784,RESELLER
 conversantmedia.com,42132,DIRECT
 copper6.com,764103,DIRECT
-copper6.com,766218,DIRECT
 dauup.com,34141,RESELLER
 dauup.com,34203,RESELLER
 demand.supply,5ADqdNPhoGP3MHz5T,DIRECT
@@ -244,7 +243,6 @@ flashb.id,245b92b9-01a0-4a8a-bc70-077ce461b986,RESELLER
 flashb.id,3e50e533-7371-5197-8846-c579551fba97,RESELLER
 flashb.id,4e1f8e2b-ca8a-5a69-aa25-dab91d3c8ae0,RESELLER
 flashb.id,bddcfab3-7783-5075-b410-a33bb980b8b2,DIRECT
-flashb.id,fdc8c0eb-e66f-5feb-8cc5-50aafcbe2bf0,RESELLER
 floxis.tech,1004,DIRECT
 floxis.tech,1N5ZNK86EJ,DIRECT
 floxis.tech,4TZR714B7S,DIRECT
@@ -277,6 +275,7 @@ freewheel.tv,1568041,RESELLER
 freewheel.tv,534465-r-523319,RESELLER
 freewheel.tv,534608-r-523319,RESELLER
 freewheel.tv,535661-r-523319,RESELLER
+freewheel.tv,535664-r-523319,RESELLER
 freewheel.tv,536359-r-523319,RESELLER
 freewheel.tv,536359-r-524565,RESELLER
 freewheel.tv,sg1256491,RESELLER
@@ -380,7 +379,6 @@ lijit.com,541964,RESELLER
 lijit.com,551846,RESELLER
 lijit.com,562637,DIRECT
 lijit.com,580331,RESELLER
-lijit.com,583722,RESELLER
 lijit.com,585632,DIRECT
 lijit.com,585632,RESELLER
 lijit.com,595809,RESELLER
@@ -412,7 +410,6 @@ media.net,8CU67TH23,RESELLER
 media.net,8CU7B073B,RESELLER
 media.net,8CU816538,RESELLER
 media.net,8CU864AMF,RESELLER
-media.net,8CU9R878K,RESELLER
 media.net,8CUB46Z7R,RESELLER
 media.net,8CUG03E4B,RESELLER
 media.net,8CUH46N56,RESELLER
@@ -527,7 +524,6 @@ openx.com,559680764,RESELLER
 openx.com,559913615,RESELLER
 openx.com,560937568,RESELLER
 openx.com,563905670,DIRECT
-openx.com,563905670,RESELLER
 openx.com,564879531,RESELLER
 openx.com,566157277,DIRECT
 opera.com,pub10014056052800,RESELLER
@@ -644,6 +640,7 @@ richaudience.com,zT8VGhl43u,RESELLER
 risecodes.com,6022acddc8b2f90001767980,RESELLER
 risecodes.com,6124caed9c7adb0001c028d8,DIRECT
 risecodes.com,63832beef8189a00015cb6d3,RESELLER
+risecodes.com,649da002c8622400018ca33c,DIRECT
 risecodes.com,64c7a4acd6298f0001a7d867,RESELLER
 risecodes.com,65b9125633dab2000102902c,RESELLER
 risecodes.com,67237dda498f7100018d34ff,RESELLER
@@ -652,7 +649,6 @@ risecodes.com,672ca0b2468a120001c76ef9,RESELLER
 risecodes.com,673da70c91e2fd000109c6f6,RESELLER
 risecodes.com,67e16f676989420001405820,RESELLER
 risecodes.com,698b6a067accf6000133ca5d,RESELLER
-risecodes.com,69ba9792cc126e00018d637b,DIRECT
 rtbhouse.com,2mni2alLPOHhC6IYrXez,DIRECT
 rtbhouse.com,USClB5B3W8J14bR3SuDP,DIRECT
 rtbhouse.com,XPSLDtnX92XNGGFB6ith,RESELLER
@@ -728,7 +724,6 @@ seedtag.com,6362ced55be0f100077d245e,RESELLER
 seedtag.com,674f42e4de70100007eeab9d,RESELLER
 seedtag.com,67fe7b34e5acdb0008256ea4,DIRECT
 seedtag.com,67feadce79a77d0007b698a5,RESELLER
-seedtag.com,69849fd5adf28a0008bc0458,RESELLER
 seedtag.com,69d6b4f5234dda0007c77977,DIRECT
 seedtag.com,6a846aa0c387da0007c0f89a,RESELLER
 sharethrough.com,1692,RESELLER
@@ -858,7 +853,6 @@ spotim.market,4a1e4698643cc42d52b7e2fab1bc4b8c,DIRECT
 spotim.market,7e16410ba3667b9583c748e3d4b91e35,RESELLER
 spotim.market,e9a771d72c076dbe3cafc2c6477f9238,RESELLER
 spotim.market,sp_AYL2022,RESELLER
-start.io,184307711,RESELLER
 start.io,185522363,RESELLER
 sulvo.com,5ADqdNPhoGP3MHz5T,DIRECT
 sulvo.com,ynET2DXefsAgkEfut,DIRECT

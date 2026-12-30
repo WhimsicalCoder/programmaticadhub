@@ -97,6 +97,7 @@ conversantmedia.com,40881,RESELLER
 copper6.com,23033711203,RESELLER
 criteo.com,B-071822,DIRECT
 data-fusion.io,4374,DIRECT
+data-fusion.io,919585411,RESELLER
 districtm.io,100962,RESELLER
 emxdgt.com,2009,RESELLER
 eskimi.com,2020000030,RESELLER
@@ -264,6 +265,7 @@ opera.com,pub6871903319744,RESELLER
 outbrain.com,004c518051450ce8180ca12f7a98a59c8b,DIRECT
 pgamssp.com,65c4dab8199399cda607f238,DIRECT
 pilotx.tv,4374,DIRECT
+pilotx.tv,4463,RESELLER
 pmbmonetize.com,22889856011,RESELLER
 pmc.com,1244224,DIRECT
 programmaticx.ai,9021092,RESELLER
