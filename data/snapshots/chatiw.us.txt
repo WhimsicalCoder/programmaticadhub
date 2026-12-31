@@ -155,6 +155,7 @@ advertising.com,7574,DIRECT
 advertising.com,82104,RESELLER
 advertising.com,82616,RESELLER
 advertising.com,82786,RESELLER
+adwmg.com,100522,RESELLER
 adxplorers.com,195015,RESELLER
 adyoulike.com,0fbdac222a23692c19a21e4298e468d9,DIRECT
 adyoulike.com,13f72890d6eadc4755958004c95e9ed6,RESELLER
@@ -336,6 +337,7 @@ bidmatic.io,b-bb8db,DIRECT
 bidmatic.io,b-bd2e5,RESELLER
 bidmatic.io,b-bf91c,RESELLER
 bidmatic.io,b-bf9f0,DIRECT
+bidmatic.io,b-c20dc,RESELLER
 bidscube.com,5000542,DIRECT
 blabwire.com,b-bb8db,DIRECT
 blasto.ai,13,RESELLER
@@ -396,6 +398,7 @@ conversantmedia.com,100989,RESELLER
 conversantmedia.com,40881,RESELLER
 conversantmedia.com,41784,DIRECT
 conversantmedia.com,41784,RESELLER
+copper6.com,758771,RESELLER
 copper6.com,764117,RESELLER
 copper6.com,766168,RESELLER
 copper6.com,766228,RESELLER
@@ -450,6 +453,7 @@ eskimi.com,2020000812,RESELLER
 eskimi.com,2020000857,RESELLER
 eskimi.com,2020001274,RESELLER
 eskimi.com,2020001283,RESELLER
+eskimi.com,2020001345,RESELLER
 eskimi.com,2020001346,RESELLER
 eskimi.com,eas-2020000005,RESELLER
 firstimpression.io,5013,RESELLER
@@ -633,6 +637,7 @@ improvedigital.com,2621,RESELLER
 improvedigital.com,2625,RESELLER
 improvedigital.com,2650,RESELLER
 improvedigital.com,2891,RESELLER
+improvedigital.com,3099,RESELLER
 incrementx.com,60106,DIRECT
 incrementx.com,60192,DIRECT
 incrementx.com,60831,DIRECT
@@ -1040,6 +1045,7 @@ outbrain.com,00bba279fec6daa01a0cb6fdccb023f0d5,RESELLER
 oveeo.com,914477999,RESELLER
 oxiem.com,7ca9393691,RESELLER
 peak226.com,12700,RESELLER
+peopleads.co,37249,DIRECT
 performist.net,100057,DIRECT
 pgamssp.com,671a92a947f6b556e30146ac,RESELLER
 pixfuture.com,10442,DIRECT
@@ -1383,6 +1389,7 @@ rubiconproject.com,26274,RESELLER
 rubiconproject.com,26292,RESELLER
 rubiconproject.com,26296,RESELLER
 rubiconproject.com,26324,RESELLER
+rubiconproject.com,26360,RESELLER
 rubiconproject.com,26552,RESELLER
 rubiconproject.com,26800,RESELLER
 rubiconproject.com,26972,RESELLER
@@ -1467,6 +1474,7 @@ smaato.com,1100059219,RESELLER
 smaato.com,1100059375,RESELLER
 smaato.com,1100059464,RESELLER
 smaato.com,1100059540,RESELLER
+smaato.com,1100059548,RESELLER
 smaato.com,1100060203,RESELLER
 smartadline.com,22651381276,DIRECT
 smartadserver.com,1247,RESELLER
@@ -1698,6 +1706,7 @@ triplelift.com,8683,RESELLER
 triplelift.com,9267,RESELLER
 trustedstack.com,TS3MF8KJ3,RESELLER
 trustedstack.com,TS931XQ4D,DIRECT
+trustedstack.com,TSAIWBKOW,RESELLER
 trustedstack.com,TSG05L463,DIRECT
 trustedstack.com,TSIO6G4I5,RESELLER
 trustedstack.com,TSL72ADG4,DIRECT
@@ -1795,6 +1804,7 @@ weamcom.com,e46de7e1bcaaced9a54f1e9d0d2f800d39394,DIRECT
 wovenaudience.com,1024,DIRECT
 x.adprime.com,AJxF6R19a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R29a9M6CaTvK,RESELLER
+x.adprime.com,AJxF6R59a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R7a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R93a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R94a9M6CaTvK,RESELLER

@@ -1,4 +1,5 @@
 33across.com,0010b00002ODU4HAAX,RESELLER
+33across.com,0010b00002Xbn7QAAR,RESELLER
 33across.com,0013300001jlr99AAA,RESELLER
 33across.com,0015a00002egvRSAAY,RESELLER
 ad-generation.jp,12474,RESELLER
@@ -145,6 +146,7 @@ lijit.com,417620,RESELLER
 lijit.com,551846,RESELLER
 lijit.com,606325,DIRECT
 lijit.com,606325-eb,DIRECT
+loopme.com,11362,RESELLER
 loopme.com,11479,RESELLER
 loopme.com,11576,RESELLER
 loopme.com,11656,RESELLER
@@ -170,6 +172,7 @@ media.net,8CU2OO4Y3,RESELLER
 media.net,8CU58PCO4,RESELLER
 media.net,8CUB46Z7R,RESELLER
 media.net,8CUN37DCC,RESELLER
+media.net,8CUQ6928Q,RESELLER
 media.net,8CUSU8113,RESELLER
 media.net,8CUWNDO6S,RESELLER
 media.net,8CUZ1MK22,RESELLER
@@ -200,6 +203,7 @@ onlinemediasolutions.com,21020,RESELLER
 onlinemediasolutions.com,21384,DIRECT
 onomagic.com,213841,DIRECT
 openx.com,537100188,RESELLER
+openx.com,537140488,RESELLER
 openx.com,537143344,RESELLER
 openx.com,537149888,RESELLER
 openx.com,537153209,RESELLER
@@ -428,7 +432,6 @@ themediagrid.com,7H3QAS,RESELLER
 themediagrid.com,A8X5S7,RESELLER
 themediagrid.com,D62KON,DIRECT
 themediagrid.com,DQ6AMB,RESELLER
-themediagrid.com,GODNC4,RESELLER
 themediagrid.com,I2G5ZV,RESELLER
 themediagrid.com,IRK975,RESELLER
 themediagrid.com,JTQKMP,RESELLER
@@ -441,6 +444,7 @@ triplelift.com,11883,RESELLER
 triplelift.com,12158,RESELLER
 triplelift.com,12362-EB,RESELLER
 triplelift.com,12456,RESELLER
+triplelift.com,12465,RESELLER
 triplelift.com,12507,RESELLER
 triplelift.com,14073,RESELLER
 triplelift.com,14660,RESELLER
@@ -468,6 +472,7 @@ video.unrulymedia.com,1858504412,RESELLER
 video.unrulymedia.com,2148207460,RESELLER
 video.unrulymedia.com,2444764291,RESELLER
 video.unrulymedia.com,2743945877,RESELLER
+video.unrulymedia.com,335119963,RESELLER
 video.unrulymedia.com,3463482822,RESELLER
 video.unrulymedia.com,3486482593,RESELLER
 video.unrulymedia.com,3611299104,RESELLER

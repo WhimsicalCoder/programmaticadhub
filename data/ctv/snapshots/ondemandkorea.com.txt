@@ -640,6 +640,7 @@ krushmedia.com,AJxF6R551a9M6CaTvK,RESELLER
 krushmedia.com,AJxF6R572a9M6CaTvK,RESELLER
 krushmedia.com,AJxF6R719a9M6CaTvK,RESELLER
 krushmedia.com,AJxF6R720a9M6CaTvK,RESELLER
+krushmedia.com,AJxF6R772a9M6CaTvK,RESELLER
 league-m.de,116,RESELLER
 lemmatechnologies.com,2406,DIRECT
 lemmatechnologies.com,429,DIRECT
@@ -986,6 +987,7 @@ pubmatic.com,161094,RESELLER
 pubmatic.com,161144,RESELLER
 pubmatic.com,161151,RESELLER
 pubmatic.com,161162,RESELLER
+pubmatic.com,161171,RESELLER
 pubmatic.com,161212,RESELLER
 pubmatic.com,161332,RESELLER
 pubmatic.com,161368,RESELLER
@@ -1355,6 +1357,7 @@ sonobi.com,4a289cdd79,RESELLER
 sonobi.com,97e60f3067,RESELLER
 sonobi.com,b812bd55d6,RESELLER
 sonobi.com,bd99db1903,RESELLER
+sonobi.com,e128791470,RESELLER
 sonobi.com,f70fbb4d0a,RESELLER
 sovrn.com,232757,RESELLER
 sovrn.com,253233,RESELLER
@@ -1427,7 +1430,6 @@ telaria.com,mu1et-l6smm,RESELLER
 telaria.com,n9m2k-onlfr,RESELLER
 telaria.com,wixu4-vssbd,RESELLER
 theagenticx.ai,505995,RESELLER
-theagenticx.ai,689364,RESELLER
 theagenticx.ai,838826,DIRECT
 thebrave.io,1234568,RESELLER
 thebrave.io,1234589,RESELLER

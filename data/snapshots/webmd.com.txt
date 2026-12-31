@@ -48,7 +48,7 @@ appnexus.com,12290,RESELLER
 appnexus.com,1314,RESELLER
 appnexus.com,1356,RESELLER
 appnexus.com,13774,RESELLER
-appnexus.com,15127,RESELLER
+appnexus.com,15629,RESELLER
 appnexus.com,1908,RESELLER
 appnexus.com,1922,RESELLER
 appnexus.com,2758,RESELLER
@@ -169,7 +169,6 @@ iqzone.com,IQ39,RESELLER
 kargo.com,8641,DIRECT
 kntxy.com,68348,RESELLER
 krushmedia.com,AJxF6R572a9M6CaTvK,RESELLER
-krushmedia.com,AJxF6R781a9M6CaTvK,RESELLER
 lijit.com,230102,DIRECT
 lijit.com,230102-eb,DIRECT
 lijit.com,235520,RESELLER
@@ -339,7 +338,6 @@ risecodes.com,672b9be6468a120001c7664d,RESELLER
 risecodes.com,67a38418e115360001678324,RESELLER
 risecodes.com,690873a570baf10001b06207,DIRECT
 risecodes.com,690873a570baf10001b06207,RESELLER
-risecodes.com,6a589deb0901b30001569589,RESELLER
 rubiconproject.com,11006,RESELLER
 rubiconproject.com,11726,RESELLER
 rubiconproject.com,11864,RESELLER
@@ -361,6 +359,7 @@ rubiconproject.com,18020,RESELLER
 rubiconproject.com,18694,RESELLER
 rubiconproject.com,19396,RESELLER
 rubiconproject.com,20322,RESELLER
+rubiconproject.com,20416,RESELLER
 rubiconproject.com,20736,RESELLER
 rubiconproject.com,211134,DIRECT
 rubiconproject.com,21274,RESELLER
@@ -373,6 +372,7 @@ rubiconproject.com,23876,RESELLER
 rubiconproject.com,23978,RESELLER
 rubiconproject.com,24022,RESELLER
 rubiconproject.com,24042,RESELLER
+rubiconproject.com,24364,RESELLER
 rubiconproject.com,24434,RESELLER
 rubiconproject.com,24588,RESELLER
 rubiconproject.com,24600,RESELLER

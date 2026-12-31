@@ -18,8 +18,6 @@ adform.com,3126,RESELLER
 adform.com,3251,RESELLER
 adform.com,3359,RESELLER
 adipolo.com,22878776773,DIRECT
-adipolo.com,22889856011,RESELLER
-adipolosolutions.com,22889856011,RESELLER
 admanmedia.com,2050,RESELLER
 admanmedia.com,2063,RESELLER
 admanmedia.com,2396,RESELLER
@@ -65,7 +63,6 @@ appnexus.com,15127,RESELLER
 appnexus.com,15629,RESELLER
 appnexus.com,15670,RESELLER
 appnexus.com,1577,RESELLER
-appnexus.com,16912,RESELLER
 appnexus.com,2764,RESELLER
 appnexus.com,2794,RESELLER
 appnexus.com,3153,RESELLER
@@ -112,7 +109,6 @@ conversantmedia.com,101273,RESELLER
 conversantmedia.com,40881,RESELLER
 conversantmedia.com,41198,DIRECT
 conversantmedia.com,8636,DIRECT
-copper6.com,23033711203,RESELLER
 copper6.com,764119,RESELLER
 criteo.com,B-071822,DIRECT
 dappier.com,661ead95bbdca268d2b02c77,DIRECT
@@ -133,16 +129,10 @@ freewheel.tv,535661-r-523319,RESELLER
 getmediamx.com,1221344,DIRECT
 google.com,pub-2322157869609449,DIRECT
 google.com,pub-2930805104418204,RESELLER
-google.com,pub-4836542095728076,RESELLER
-google.com,pub-4903453974745530,RESELLER
 google.com,pub-5411868598318640,DIRECT
 google.com,pub-5616046187545019,RESELLER
 google.com,pub-5617098146054077,RESELLER
-google.com,pub-6804276076764268,RESELLER
 google.com,pub-7439041255533808,RESELLER
-google.com,pub-9135355251665930,RESELLER
-google.com,pub-9857612698505806,RESELLER
-google.com,pub-9966039342650298,RESELLER
 gumgum.com,13740,DIRECT
 gumgum.com,14141,RESELLER
 gumgum.com,16062,RESELLER
@@ -244,7 +234,6 @@ nativo.com,6072,RESELLER
 nativo.com,6180,DIRECT
 ogury.com,04af3c0f-0c7d-4e86-9e66-759ae0781a72,DIRECT
 ogury.com,534c7459-fba8-48b1-82d1-9a6c008551ea,RESELLER
-omgstudios.com,6428571,DIRECT
 omni-dex.io,100115,DIRECT
 onetag.com,5cca11704094eb8,RESELLER
 onetag.com,69f48c2160c8113,RESELLER
@@ -264,7 +253,6 @@ onetag.com,973abf4686535df,DIRECT
 onlinemediasolutions.com,21020,RESELLER
 onlinemediasolutions.com,21344,DIRECT
 onomagic.com,213441,DIRECT
-opamarketplace.com,22889856011,RESELLER
 openx.com,537100188,RESELLER
 openx.com,537140323,RESELLER
 openx.com,537140488,RESELLER
@@ -300,7 +288,6 @@ outbrain.com,004c518051450ce8180ca12f7a98a59c8b,DIRECT
 pgamssp.com,65c4dab8199399cda607f238,DIRECT
 pilotx.tv,4374,DIRECT
 pilotx.tv,4463,DIRECT
-pmbmonetize.com,22889856011,RESELLER
 pmc.com,1244224,DIRECT
 podium-audio.com,156,DIRECT
 programmaticx.ai,9021092,RESELLER
@@ -466,7 +453,6 @@ smaato.com,1100057947,RESELLER
 smaato.com,1100058263,RESELLER
 smaato.com,1100059110,RESELLER
 smaato.com,1100059464,RESELLER
-smartadline.com,22889856011,RESELLER
 smartadserver.com,2640,RESELLER
 smartadserver.com,2776,RESELLER
 smartadserver.com,3050,RESELLER

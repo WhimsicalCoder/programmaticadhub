@@ -1039,7 +1039,6 @@ eliteappgrade.com,494223,RESELLER
 eliteappgrade.com,494350,RESELLER
 eliteappgrade.com,514554,RESELLER
 embi-media.com,0599,DIRECT
-embi-media.com,0600,DIRECT
 emittenteeditoriale.it,AJxF6R130a9M6CaTvK,RESELLER
 emxdgt.com,1291,RESELLER
 emxdgt.com,1312,RESELLER
@@ -1141,7 +1140,6 @@ freewheel.tv,1601540,RESELLER
 freewheel.tv,1601541,RESELLER
 freewheel.tv,1601610,RESELLER
 freewheel.tv,1601851,RESELLER
-freewheel.tv,1601860,RESELLER
 freewheel.tv,1602344,RESELLER
 freewheel.tv,1602346,RESELLER
 freewheel.tv,1603124,RESELLER
@@ -4152,7 +4150,6 @@ videoheroes.tv,212581,RESELLER
 videoheroes.tv,212623,RESELLER
 videoheroes.tv,212648,RESELLER
 videoheroes.tv,212732,RESELLER
-vidgyor.com,20133,DIRECT
 vidgyor.com,22286,DIRECT
 vidgyor.com,22340,DIRECT
 vidoomy.com,100696,DIRECT

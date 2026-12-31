@@ -149,7 +149,6 @@ video.unrulymedia.com,1204009095,RESELLER
 video.unrulymedia.com,1858504412,RESELLER
 video.unrulymedia.com,3728224204249146186,RESELLER
 video.unrulymedia.com,3832544212,DIRECT
-video.unrulymedia.com,687806135,RESELLER
 video.unrulymedia.com,699546687,RESELLER
 wunderkind.co,7202,DIRECT
 xandr.com,4009,DIRECT

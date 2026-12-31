@@ -516,7 +516,6 @@ freewheel.tv,1585652,RESELLER
 freewheel.tv,1585681,RESELLER
 freewheel.tv,1588251,DIRECT
 freewheel.tv,1588252,DIRECT
-freewheel.tv,1596466,DIRECT
 freewheel.tv,1596466,RESELLER
 freewheel.tv,1596480,RESELLER
 freewheel.tv,1598455,RESELLER
@@ -885,9 +884,7 @@ lijit.com,381276,DIRECT
 lijit.com,381276,RESELLER
 lijit.com,381276-eb,DIRECT
 lijit.com,381276-eb,RESELLER
-lijit.com,391309,DIRECT
 lijit.com,391309,RESELLER
-lijit.com,391309-eb,DIRECT
 lijit.com,391309-eb,RESELLER
 lijit.com,397546,RESELLER
 lijit.com,411121,RESELLER
@@ -1677,7 +1674,6 @@ sonobi.com,5da11ba10e,RESELLER
 sonobi.com,68e4690cee,DIRECT
 sonobi.com,7f2347bb62,DIRECT
 sonobi.com,83729e979b,RESELLER
-sonobi.com,963032ef73,DIRECT
 sonobi.com,963032ef73,RESELLER
 sonobi.com,a47effb4c2,RESELLER
 sonobi.com,b66e03609e,RESELLER

@@ -4,13 +4,17 @@
 adform.com,1846,RESELLER
 adform.com,1889,RESELLER
 adform.com,1942,RESELLER
+adform.com,2150,RESELLER
 adform.com,2921,RESELLER
 adform.com,3125,RESELLER
 adform.com,3224,RESELLER
+adform.com,3441,RESELLER
 admagnetix.io,200829,DIRECT
 admanmedia.com,2218,DIRECT
 admanmedia.com,953,RESELLER
 adpone.com,4f3f47f60065773d4f40,DIRECT
+adrubi.com,adr-pub-6b324bae3c8addef0c6a3818,DIRECT
+adrubi.com,adr-pub-825134297,DIRECT
 adsmagic.com,8717016,DIRECT
 adyoulike.com,83d15ef72d387a1e60e5a1399a2b0c03,RESELLER
 adyoulike.com,bcf6c423bc90ec180005086dd9935a1b,RESELLER
@@ -39,6 +43,7 @@ conversantmedia.com,100398,DIRECT
 conversantmedia.com,101272,RESELLER
 dianomi.com,3055,DIRECT
 e-planning.net,b37ed21aa3e45e7e,RESELLER
+easybid.it,eb_adr-061126,RESELLER
 empower.net,5dca51f0e4b073c65db866f1,DIRECT
 flashb.id,58b5cc02-96f3-5f56-bafd-17bb69b152e4,RESELLER
 flashb.id,8ef205b5-4292-5cf5-8ada-ad7a430e6a4f,DIRECT
@@ -97,6 +102,7 @@ media.net,8CUQ6928Q,RESELLER
 media.net,8CUWNDO6S,RESELLER
 media.net,8CUYUXEG4,DIRECT
 minutemedia.com,01h7sgvh628s,DIRECT
+missena.com,SID-544869,RESELLER
 nextmillennium.io,15720,DIRECT
 nobeta.com.br,2450,DIRECT
 ogury.com,0698bf31-338c-42bb-888e-3abc25accb6f,DIRECT
@@ -111,6 +117,7 @@ onetag.com,79c9089f60042c0,RESELLER
 onetag.com,7e42d776fe3e25a,RESELLER
 onetag.com,87f58fe90234d0e,RESELLER
 onetag.com,8db071771c0f9c7,RESELLER
+onetag.com,9383f01b6e69310,RESELLER
 onlinemediasolutions.com,20951,DIRECT
 openx.com,537100188,RESELLER
 openx.com,537140488,RESELLER

@@ -1311,6 +1311,7 @@ themediagrid.com,B9YKSI,RESELLER
 themediagrid.com,BI716F,RESELLER
 themediagrid.com,DI2GUZ,RESELLER
 themediagrid.com,DY1OVP,RESELLER
+themediagrid.com,FALINO,DIRECT
 themediagrid.com,FALINO,RESELLER
 themediagrid.com,IOY14K,RESELLER
 themediagrid.com,IRK975,RESELLER

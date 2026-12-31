@@ -976,7 +976,6 @@ indexexchange.com,197200,RESELLER
 indexexchange.com,199307,RESELLER
 indexexchange.com,199987,DIRECT
 indexexchange.com,201092,RESELLER
-indexexchange.com,204998,DIRECT
 indexexchange.com,204998,RESELLER
 indexexchange.com,207221,RESELLER
 inmobi.com,03ee0fc0ee404814b636b7f3f105ee7d,RESELLER
@@ -1225,7 +1224,6 @@ mintegral.com,10003,RESELLER
 mintegral.com,10043,RESELLER
 minutemedia.com,01g7qagjtx2p,DIRECT
 minutemedia.com,01garg96c88b,RESELLER
-minutemedia.com,01gya4708ddm,RESELLER
 minutemedia.com,01h5jhgvy3jd,RESELLER
 minutemedia.com,01jvq6exmmgq,RESELLER
 minutemedia.com,01kvttdb5e5g,DIRECT
@@ -1238,7 +1236,6 @@ monetixads.com,mix-pub-8581777135,RESELLER
 monetizemore.com,dd695c8dde,DIRECT
 motorik.io,100463,RESELLER
 mowplayer.com,pubfuture,DIRECT
-nativo.com,5711,RESELLER
 nativo.com,5740,RESELLER
 nativo.com,5848,RESELLER
 nativo.com,5996,DIRECT
@@ -1349,7 +1346,6 @@ onetag.com,94b3b9e537d5d58-OB,DIRECT
 onetag.com,94b3b9e537d5d58-OB,RESELLER
 onetag.com,973abf4686535df,DIRECT
 onlinemediasolutions.com,20360,DIRECT
-onlinemediasolutions.com,21020,RESELLER
 onlinemediasolutions.com,21159,DIRECT
 onlinemediasolutions.com,21268,DIRECT
 onomagic.com,203601,DIRECT
@@ -1433,7 +1429,6 @@ openx.com,561852381,RESELLER
 openx.com,563905670,DIRECT
 openx.com,566642314,RESELLER
 openx.com,83499,RESELLER
-opera.com,pub12058951686464,RESELLER
 opera.com,pub4444433466368,RESELLER
 opera.com,pub5865193350528,RESELLER
 opera.com,pub5925993551616,RESELLER
@@ -1572,7 +1567,6 @@ pubmatic.com,161026,RESELLER
 pubmatic.com,161056,RESELLER
 pubmatic.com,161058,RESELLER
 pubmatic.com,161102,RESELLER
-pubmatic.com,161103,DIRECT
 pubmatic.com,161103,RESELLER
 pubmatic.com,161104,RESELLER
 pubmatic.com,161136,RESELLER
@@ -1780,7 +1774,6 @@ rubiconproject.com,18486,RESELLER
 rubiconproject.com,18516,DIRECT
 rubiconproject.com,18518,RESELLER
 rubiconproject.com,18694,RESELLER
-rubiconproject.com,18812,DIRECT
 rubiconproject.com,18812,RESELLER
 rubiconproject.com,19116,RESELLER
 rubiconproject.com,19396,RESELLER
@@ -1917,7 +1910,6 @@ sharethrough.com,6Hhup0n5,RESELLER
 sharethrough.com,6KW1z7oe,RESELLER
 sharethrough.com,6qlnf8SY,RESELLER
 sharethrough.com,7144eb80,RESELLER
-sharethrough.com,81c1429f,DIRECT
 sharethrough.com,8fab8ce2,DIRECT
 sharethrough.com,AXS5NfBr,DIRECT
 sharethrough.com,AgltJqgT,RESELLER
@@ -2123,7 +2115,6 @@ sovrn.com,270524,RESELLER
 sovrn.com,273644,RESELLER
 sovrn.com,380632,RESELLER
 sovrn.com,400766,RESELLER
-sovrn.com,54916,DIRECT
 spinx.biz,1373698865,RESELLER
 spotim.market,4a1e4698643cc42d52b7e2fab1bc4b8c,DIRECT
 spotim.market,sp_AYL2022,DIRECT
@@ -2160,7 +2151,6 @@ supply.colossusssp.com,423,RESELLER
 supply.colossusssp.com,610,RESELLER
 supply.colossusssp.com,831,RESELLER
 supply.colossusssp.com,832,DIRECT
-supply.colossusssp.com,836,RESELLER
 supply.colossusssp.com,856,RESELLER
 supply.colossusssp.com,933,RESELLER
 synacor.com,82171,RESELLER
@@ -2332,7 +2322,6 @@ ucfunnel.com,par-8A2AD843B76A2B93CB24D4B7D694B67E,RESELLER
 ucfunnel.com,par-9A2627866DA4BBE4F4AA4A67A3DDE686,RESELLER
 ucfunnel.com,par-AA7B236BA32DD484C838E249362437B8,RESELLER
 uis.mobfox.com,165,RESELLER
-uis.mobfox.com,93308,RESELLER
 undertone.com,4205,RESELLER
 undertone.com,4261,RESELLER
 unruly.co,2979066401945419350,RESELLER

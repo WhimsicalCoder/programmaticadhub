@@ -241,6 +241,7 @@ advertising.com,7574,DIRECT
 advertising.com,82616,RESELLER
 advertising.com,82786,RESELLER
 advibe.media,820956,DIRECT
+adwmg.com,100522,RESELLER
 adwmg.com,100746,RESELLER
 adwmg.com,100820,RESELLER
 adwmg.com,101195,DIRECT
@@ -518,6 +519,7 @@ bidmatic.io,b-bd2e5,RESELLER
 bidmatic.io,b-bf91c,RESELLER
 bidmatic.io,b-bf9f0,DIRECT
 bidmatic.io,b-c1187,DIRECT
+bidmatic.io,b-c20dc,RESELLER
 bidscube.com,5000577,DIRECT
 bidster.net,1ec0e1db-3bcf-4a2b-ac6f-659eec590a8e,DIRECT
 blabwire.com,b-bb8db,DIRECT
@@ -599,6 +601,7 @@ copper6.com,22676593736,RESELLER
 copper6.com,22785811991,DIRECT
 copper6.com,23033711203,RESELLER
 copper6.com,23111011252,DIRECT
+copper6.com,758771,RESELLER
 copper6.com,764117,RESELLER
 copper6.com,766102,RESELLER
 copper6.com,766168,DIRECT
@@ -680,6 +683,7 @@ eskimi.com,2020000857,RESELLER
 eskimi.com,2020001193,DIRECT
 eskimi.com,2020001274,RESELLER
 eskimi.com,2020001283,RESELLER
+eskimi.com,2020001345,RESELLER
 eskimi.com,2020001346,RESELLER
 exchange.loyal.app,AJxF6R2a9M6CaTvK,RESELLER
 fatchillimedia.com,23009869890,DIRECT
@@ -992,6 +996,7 @@ improvedigital.com,2702,RESELLER
 improvedigital.com,2891,RESELLER
 improvedigital.com,2918,DIRECT
 improvedigital.com,3070,RESELLER
+improvedigital.com,3099,RESELLER
 improvedigital.com,543,RESELLER
 incrementx.com,50003,DIRECT
 incrementx.com,50008,DIRECT
@@ -1249,6 +1254,7 @@ media.net,8CU42SA73,RESELLER
 media.net,8CU4FR18I,DIRECT
 media.net,8CU507GON,RESELLER
 media.net,8CU675N41,RESELLER
+media.net,8CU67TH23,RESELLER
 media.net,8CU6O74SF,RESELLER
 media.net,8CU7H33B7,RESELLER
 media.net,8CU816538,DIRECT
@@ -1545,6 +1551,7 @@ outbrain.com,00915d9acab1644d0a492a36e3d577a340,DIRECT
 oveeo.com,914477999,RESELLER
 oxiem.com,7ca9393691,RESELLER
 partnersgoogle.com,pub-2930805104418204,RESELLER
+peopleads.co,37249,DIRECT
 performist.net,100057,DIRECT
 pgamssp.com,6425ca042cf1d9a1a10a7955,RESELLER
 pgamssp.com,671a92a947f6b556e30146ac,RESELLER
@@ -2017,6 +2024,7 @@ rubiconproject.com,26274,RESELLER
 rubiconproject.com,26292,RESELLER
 rubiconproject.com,26296,RESELLER
 rubiconproject.com,26324,RESELLER
+rubiconproject.com,26360,RESELLER
 rubiconproject.com,26552,RESELLER
 rubiconproject.com,26584,RESELLER
 rubiconproject.com,26800,RESELLER
@@ -2149,6 +2157,7 @@ smaato.com,1100059375,RESELLER
 smaato.com,1100059450,RESELLER
 smaato.com,1100059464,RESELLER
 smaato.com,1100059540,RESELLER
+smaato.com,1100059548,RESELLER
 smaato.com,1100060203,RESELLER
 smartadline.com,21378692,DIRECT
 smartadline.com,21677545451,DIRECT
@@ -2521,6 +2530,7 @@ tritondigital.com,106423,RESELLER
 trustedstack.com,TS24FF16G,DIRECT
 trustedstack.com,TS3MF8KJ3,RESELLER
 trustedstack.com,TS4Q65V18,DIRECT
+trustedstack.com,TSAIWBKOW,RESELLER
 trustedstack.com,TSIO6G4I5,RESELLER
 trustedstack.com,TSL72ADG4,DIRECT
 trustedstack.com,TSNC78R17,RESELLER
@@ -2664,6 +2674,7 @@ wovenaudience.com,1024,DIRECT
 x.adprime.com,AJxF6R19a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R20a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R29a9M6CaTvK,RESELLER
+x.adprime.com,AJxF6R59a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R7a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R93a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R94a9M6CaTvK,RESELLER

@@ -377,7 +377,6 @@ video.unrulymedia.com,346830101,RESELLER
 video.unrulymedia.com,3728224204249146186,RESELLER
 video.unrulymedia.com,3832544212,DIRECT
 video.unrulymedia.com,538551360,DIRECT
-video.unrulymedia.com,687806135,RESELLER
 video.unrulymedia.com,699546687,RESELLER
 visiblemeasures.com,2009VM,RESELLER
 wunderkind.co,7202,DIRECT

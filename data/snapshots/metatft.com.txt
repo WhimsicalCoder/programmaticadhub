@@ -45,7 +45,6 @@ admanmedia.com,799,RESELLER
 admatic.com.tr,mix-pub-2357925702,RESELLER
 admixer.co.kr,1511,RESELLER
 adnimation.com,20250004,RESELLER
-adsolut.in,17164,DIRECT
 adswizz.com,115,RESELLER
 adswizz.com,383,RESELLER
 adswizz.com,484,RESELLER
@@ -90,7 +89,6 @@ appnexus.com,10264,RESELLER
 appnexus.com,10450,RESELLER
 appnexus.com,10478,RESELLER
 appnexus.com,11450,RESELLER
-appnexus.com,11470,RESELLER
 appnexus.com,11664,RESELLER
 appnexus.com,11701,RESELLER
 appnexus.com,11801,RESELLER
@@ -133,7 +131,6 @@ appnexus.com,9979,RESELLER
 aps.amazon.com,171208af-037d-48f1-af92-1c24c2ee644a,DIRECT
 aps.amazon.com,1ad7261b-91ea-4b6f-b9e9-b83522205b75,RESELLER
 aps.amazon.com,48266a61-b3d9-4cb7-b172-553abc6a42a4,DIRECT
-aps.amazon.com,5d8ed25e-57cc-441a-b62a-127b34faae4e,DIRECT
 aps.amazon.com,5d8ed25e-57cc-441a-b62a-127b34faae4e,RESELLER
 aps.amazon.com,bcab2d03-65af-4e4d-932b-c9550bbe9c22,RESELLER
 aps.amazon.com,c581afbf-1c21-414a-bc75-cca4502836b4,DIRECT
@@ -192,12 +189,10 @@ copper6.com,766174,RESELLER
 criteo.com,B-057955,RESELLER
 criteo.com,B-060555,RESELLER
 crystall.io,311936,RESELLER
-datawrkz.com,2478,DIRECT
 dauup.com,44440,RESELLER
 didna.io,22647169314,RESELLER
 didna.io,22652678936,RESELLER
 e-planning.net,bae4c0d7fd84057c,RESELLER
-embi-media.com,0600,DIRECT
 engagebdr.com,10252,RESELLER
 engagebdr.com,10294,RESELLER
 engagebdr.com,10423,RESELLER
@@ -217,8 +212,6 @@ flashb.id,a7fb3d32-bd76-5062-b4f0-e083a9a78123,DIRECT
 flashb.id,bddcfab3-7783-5075-b410-a33bb980b8b2,DIRECT
 flashb.id,c295d1a2-ea6d-54bb-b1b4-dd4b46eb1ed9,DIRECT
 freewheel.tv,1139281,RESELLER
-freewheel.tv,1601851,RESELLER
-freewheel.tv,1601860,RESELLER
 freewheel.tv,534608-r-523319,RESELLER
 freewheel.tv,536418-r-523319,RESELLER
 freewheel.tv,536418-r-524565,RESELLER
@@ -238,19 +231,15 @@ google.com,pub-1714061154748628,RESELLER
 google.com,pub-1937576406332709,DIRECT
 google.com,pub-1937576406332709,RESELLER
 google.com,pub-2128757167812663,RESELLER
-google.com,pub-2561470205289901,RESELLER
-google.com,pub-2768830610135793,RESELLER
 google.com,pub-2915053785761950,RESELLER
 google.com,pub-2930805104418204,RESELLER
 google.com,pub-2990964355293172,DIRECT
-google.com,pub-3494520468788589,DIRECT
 google.com,pub-3565385483761681,RESELLER
 google.com,pub-3619133031508264,DIRECT
 google.com,pub-3619133031508264,RESELLER
 google.com,pub-3872674820285626,RESELLER
 google.com,pub-4104675640276663,RESELLER
 google.com,pub-4568609371004228,RESELLER
-google.com,pub-4586415728471297,DIRECT
 google.com,pub-4586415728471297,RESELLER
 google.com,pub-4673227357197067,RESELLER
 google.com,pub-4836542095728076,RESELLER
@@ -261,7 +250,6 @@ google.com,pub-5717092533913515,RESELLER
 google.com,pub-5738383349802109,DIRECT
 google.com,pub-5862389829718358,RESELLER
 google.com,pub-5929271809940885,DIRECT
-google.com,pub-6070398767421094,RESELLER
 google.com,pub-6254331789601537,RESELLER
 google.com,pub-6346866704322274,RESELLER
 google.com,pub-6716225838534735,RESELLER
@@ -287,8 +275,6 @@ google.com,pub-8371749267191729,RESELLER
 google.com,pub-8573325940152694,RESELLER
 google.com,pub-8584156348842922,RESELLER
 google.com,pub-8686615022940025,RESELLER
-google.com,pub-8856559311549217,RESELLER
-google.com,pub-8863191426564274,RESELLER
 google.com,pub-8897412533447051,RESELLER
 google.com,pub-8926073280154137,DIRECT
 google.com,pub-9035087792692775,DIRECT
@@ -425,7 +411,6 @@ nobid.io,68812,RESELLER
 odeeo.io,199479690,RESELLER
 ogury.com,534c7459-fba8-48b1-82d1-9a6c008551ea,RESELLER
 ogury.com,7da7d692-ab6c-4f75-832a-999661def25d,RESELLER
-ogury.com,f93dbbc2-8c8e-455d-b2fc-935fdf93c958,DIRECT
 omgstudios.com,301020262,RESELLER
 omni-dex.io,100019,RESELLER
 onetag.com,57e618150c70d90,RESELLER
@@ -500,7 +485,6 @@ openx.com,558230700,RESELLER
 openx.com,558414488,RESELLER
 openx.com,558899373,RESELLER
 openx.com,559466726,RESELLER
-openx.com,559803239,RESELLER
 openx.com,559911747,RESELLER
 openx.com,559913615,RESELLER
 openx.com,560689258,RESELLER
@@ -525,7 +509,6 @@ peak226.com,12901,RESELLER
 pgamssp.com,6425ca042cf1d9a1a10a7955,RESELLER
 pgamssp.com,65c4dab8199399cda607f238,RESELLER
 pixfuture.com,10103,RESELLER
-playstream.media,2294,DIRECT
 pmbmonetize.com,22655109307,RESELLER
 pmbmonetize.com,22893781514,DIRECT
 pmbmonetize.com,23033085077,DIRECT
@@ -583,11 +566,9 @@ pubmatic.com,161939,RESELLER
 pubmatic.com,161944,RESELLER
 pubmatic.com,162110,RESELLER
 pubmatic.com,162171,RESELLER
-pubmatic.com,162319,DIRECT
 pubmatic.com,162545,RESELLER
 pubmatic.com,162770,RESELLER
 pubmatic.com,162838,RESELLER
-pubmatic.com,163238,RESELLER
 pubmatic.com,163370,RESELLER
 pubmatic.com,164187,RESELLER
 pubmatic.com,164400,RESELLER
@@ -680,7 +661,6 @@ rubiconproject.com,22586,DIRECT
 rubiconproject.com,22586,RESELLER
 rubiconproject.com,22588,DIRECT
 rubiconproject.com,22588,RESELLER
-rubiconproject.com,22884,DIRECT
 rubiconproject.com,23390,RESELLER
 rubiconproject.com,23434,RESELLER
 rubiconproject.com,23564,RESELLER
@@ -689,15 +669,11 @@ rubiconproject.com,23600,RESELLER
 rubiconproject.com,23718,RESELLER
 rubiconproject.com,23822,RESELLER
 rubiconproject.com,23876,RESELLER
-rubiconproject.com,24246,RESELLER
 rubiconproject.com,24364,RESELLER
 rubiconproject.com,24548,RESELLER
 rubiconproject.com,24634,RESELLER
 rubiconproject.com,24636,RESELLER
-rubiconproject.com,24872,RESELLER
-rubiconproject.com,24874,RESELLER
 rubiconproject.com,25100,RESELLER
-rubiconproject.com,25198,RESELLER
 rubiconproject.com,25322,RESELLER
 rubiconproject.com,25572,RESELLER
 rubiconproject.com,26144,RESELLER
@@ -792,9 +768,6 @@ smartadserver.com,4253,RESELLER
 smartadserver.com,4255,RESELLER
 smartadserver.com,4284,RESELLER
 smartadserver.com,4342,RESELLER
-smartadserver.com,4537,RESELLER
-smartadserver.com,4734,RESELLER
-smartadserver.com,4734-OB,RESELLER
 smartadserver.com,4831,RESELLER
 smartadserver.com,5302,RESELLER
 smartadserver.com,5385,RESELLER
@@ -846,7 +819,6 @@ teal.works,0000065,DIRECT
 teal.works,0000070,RESELLER
 teal.works,0000081,DIRECT
 thebrave.io,1234568,RESELLER
-thebrave.io,1234746,RESELLER
 thegermanemedia.com,481,DIRECT
 thegermanemedia.com,689,DIRECT
 themediagrid.com,4ZVFEU,RESELLER
@@ -893,7 +865,6 @@ triplelift.com,424-EB,RESELLER
 triplelift.com,6998,RESELLER
 triplelift.com,7001,RESELLER
 triplelift.com,7613,RESELLER
-triplelift.com,7660,DIRECT
 triplelift.com,9267,RESELLER
 tritondigital.com,28113,RESELLER
 tritondigital.com,94813,RESELLER
@@ -934,7 +905,6 @@ video.unrulymedia.com,3900851377692564083,RESELLER
 video.unrulymedia.com,404985931,RESELLER
 video.unrulymedia.com,436431924,RESELLER
 video.unrulymedia.com,460076256,RESELLER
-video.unrulymedia.com,533898005,RESELLER
 video.unrulymedia.com,553875126,RESELLER
 video.unrulymedia.com,564934834,RESELLER
 video.unrulymedia.com,586616193,RESELLER
@@ -949,10 +919,8 @@ video.unrulymedia.com,799061815,RESELLER
 video.unrulymedia.com,815095640,RESELLER
 videoheroes.tv,212430,RESELLER
 videoheroes.tv,212648,RESELLER
-vidgyor.com,20133,DIRECT
 vidoomy.com,60653,RESELLER
 visiblemeasures.com,1002,RESELLER
-vuukle.com,f6efd7fb-07ab-4cd7-886f-44bfc6549ad0,DIRECT
 waardex.com,211935,RESELLER
 wovenaudience.com,1004,DIRECT
 wovenaudience.com,1051,RESELLER

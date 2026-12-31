@@ -98,6 +98,7 @@ bidmachine.io,36,RESELLER
 bidmachine.io,60,RESELLER
 bidmachine.io,74,RESELLER
 bidmachine.io,77,RESELLER
+bidmatic.io,b-bf706,DIRECT
 blis.com,33,RESELLER
 blis.com,86,RESELLER
 bold-win.com,148,RESELLER

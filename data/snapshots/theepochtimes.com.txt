@@ -158,6 +158,7 @@ rubiconproject.com,26904,RESELLER
 rubiconproject.com,27688,DIRECT
 rubiconproject.com,27690,DIRECT
 seedtag.com,65b0462c40230300074ccf9c,DIRECT
+seedtag.com,69849fd5adf28a0008bc0458,RESELLER
 sharethrough.com,4284,RESELLER
 sharethrough.com,5302,RESELLER
 sharethrough.com,5926d422,RESELLER
