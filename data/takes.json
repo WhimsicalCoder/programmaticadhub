@@ -1,5 +1,26 @@
 [
  {
+  "date": "2027-01-01T05:32:54+00:00",
+  "source": "PPC Land",
+  "title": "Amazon drops 13 ad pacing metrics from its API, with no replacement",
+  "url": "https://ppc.land/amazon-drops-13-ad-pacing-metrics-from-its-api-with-no-replacement/",
+  "take": "Reports that request Amazon’s old pacing fields will fail from January 15, and those fields already come back null. Check your dashboards now, because a null read as zero can make a live campaign look finished."
+ },
+ {
+  "date": "2027-01-01T05:32:53+00:00",
+  "source": "PPC Land",
+  "title": "Streaming TV ads rose 2% in price. The ones that can be checked rose 20%",
+  "url": "https://ppc.land/streaming-tv-ads-rose-2-in-price-the-ones-that-can-be-checked-rose-20/",
+  "take": "Verified CTV costs $32.26 per thousand, against a $20.37 average. Ask each seller what share of your impressions can be measured, because 24% of CTV spend in this study couldn’t be."
+ },
+ {
+  "date": "2027-01-01T05:32:52+00:00",
+  "source": "PPC Land",
+  "title": "Half of YouTube's TV ads play to an empty room, says the rival with the meter",
+  "url": "https://ppc.land/half-of-youtubes-tv-ads-play-to-an-empty-room-says-the-rival-with-the-meter/",
+  "take": "Viant, which owns the meter, says 52% of YouTube’s TV ads played to an empty room. Its DSP can’t sell YouTube, so run your own test before you cut."
+ },
+ {
   "date": "2026-12-25T06:36:16+00:00",
   "source": "PPC Land",
   "title": "Google bars AI agents from DV360 as it tests ads inside its AI answers",
