@@ -110,7 +110,6 @@ trustedstack.com,TS7V6NUX5,DIRECT
 trustx.org,12063,DIRECT
 video.unrulymedia.com,335119963,RESELLER
 video.unrulymedia.com,3832544212,DIRECT
-video.unrulymedia.com,687806135,RESELLER
 wunderkind.co,7202,DIRECT
 xandr.com,4009,DIRECT
 yahoo.com,100031,DIRECT

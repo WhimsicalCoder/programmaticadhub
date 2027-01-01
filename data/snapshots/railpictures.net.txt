@@ -181,6 +181,7 @@ video.unrulymedia.com,3948367200,RESELLER
 video.unrulymedia.com,645663965,RESELLER
 vindicosuite.com,6679,RESELLER
 xandr.com,3251,RESELLER
+yahoo.com,100026,RESELLER
 yahoo.com,55771,RESELLER
 yahoo.com,57289,RESELLER
 yahoo.com,57403,RESELLER

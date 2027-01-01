@@ -606,6 +606,7 @@ adwmg.com,100355,DIRECT
 adwmg.com,100409,DIRECT
 adwmg.com,100410,DIRECT
 adwmg.com,100514,DIRECT
+adwmg.com,100522,RESELLER
 adwmg.com,100746,RESELLER
 adwmg.com,100758,RESELLER
 adwmg.com,100820,RESELLER
@@ -1286,6 +1287,7 @@ bidmatic.io,b-bd2e5,RESELLER
 bidmatic.io,b-bf91c,RESELLER
 bidmatic.io,b-bf9f0,DIRECT
 bidmatic.io,b-c1187,DIRECT
+bidmatic.io,b-c20dc,RESELLER
 bidscube.com,5000275,RESELLER
 bidster.net,1ec0e1db-3bcf-4a2b-ac6f-659eec590a8e,DIRECT
 bidstreammedia.com,2005,DIRECT
@@ -1528,6 +1530,7 @@ coolbootsmedia.com,2492522815704139,DIRECT
 coolbootsmedia.com,2799222680852361,DIRECT
 copper6.com,23033711203,RESELLER
 copper6.com,23096300634,DIRECT
+copper6.com,758771,RESELLER
 copper6.com,764117,RESELLER
 copper6.com,766168,DIRECT
 copper6.com,766168,RESELLER
@@ -1812,6 +1815,7 @@ eskimi.com,2020001193,RESELLER
 eskimi.com,2020001200,RESELLER
 eskimi.com,2020001274,RESELLER
 eskimi.com,2020001283,RESELLER
+eskimi.com,2020001345,RESELLER
 eskimi.com,2020001346,RESELLER
 eskimi.com,eas-2020000005,RESELLER
 etarget.cz,15502,DIRECT
@@ -2837,6 +2841,7 @@ improvedigital.com,2891,RESELLER
 improvedigital.com,2918,DIRECT
 improvedigital.com,2919,RESELLER
 improvedigital.com,3070,RESELLER
+improvedigital.com,3099,RESELLER
 improvedigital.com,335,RESELLER
 improvedigital.com,543,RESELLER
 improvedigital.com,803,DIRECT
@@ -4256,6 +4261,7 @@ oxiem.com,7ca9393691,RESELLER
 partnersgoogle.com,pub-2930805104418204,RESELLER
 peak226.com,12700,RESELLER
 peak226.com,12900,RESELLER
+peopleads.co,37249,DIRECT
 performist.net,100057,DIRECT
 pgamssp.com,6425ca042cf1d9a1a10a7955,RESELLER
 pgamssp.com,6627cc2b5ac124fc77038fa9,DIRECT
@@ -5666,6 +5672,7 @@ smaato.com,1100059375,RESELLER
 smaato.com,1100059450,RESELLER
 smaato.com,1100059464,RESELLER
 smaato.com,1100059540,RESELLER
+smaato.com,1100059548,RESELLER
 smaato.com,1100060203,RESELLER
 smartadline.com,21378692,DIRECT
 smartadline.com,21677545451,DIRECT
@@ -6698,6 +6705,7 @@ trustedstack.com,TS3MF8KJ3,RESELLER
 trustedstack.com,TS3YM7Z35,RESELLER
 trustedstack.com,TS4Q65V18,DIRECT
 trustedstack.com,TS7LELSN3,DIRECT
+trustedstack.com,TSAIWBKOW,RESELLER
 trustedstack.com,TSIO6G4I5,RESELLER
 trustedstack.com,TSL72ADG4,DIRECT
 trustedstack.com,TSNC78R17,DIRECT
@@ -7092,6 +7100,7 @@ wpartner.pl,437,DIRECT
 wpartner.pl,441,DIRECT
 x.adprime.com,AJxF6R20a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R29a9M6CaTvK,RESELLER
+x.adprime.com,AJxF6R59a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R7a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R93a9M6CaTvK,RESELLER
 x.adprime.com,AJxF6R94a9M6CaTvK,RESELLER

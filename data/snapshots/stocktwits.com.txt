@@ -14,6 +14,7 @@ admatic.de,ade-pub-5323913819,RESELLER
 adyoulike.com,7463c359225e043c111036d7a29affa5,RESELLER
 adyoulike.com,83d15ef72d387a1e60e5a1399a2b0c03,RESELLER
 adyoulike.com,a139ca0a98689a058d21904c3c44f8e6,RESELLER
+adyoulike.com,b4bf4fdd9b0b915f746f6747ff432bde,RESELLER
 adyoulike.com,dc900ec8491c694744e32ccbb5fa3d5a,RESELLER
 amxrtb.com,105199691,RESELLER
 amxrtb.com,105199881,RESELLER
@@ -24,6 +25,7 @@ appnexus.com,16007,RESELLER
 appnexus.com,1908,RESELLER
 appnexus.com,2758,RESELLER
 appnexus.com,3663,RESELLER
+appnexus.com,3703,RESELLER
 appnexus.com,6849,RESELLER
 appnexus.com,8173,RESELLER
 appnexus.com,8233,RESELLER
@@ -36,6 +38,7 @@ ascendeum.com,asc191088,DIRECT
 bidgx.com,fzjsIkXSqCXvADG4,RESELLER
 blis.com,1259,RESELLER
 contextweb.com,558355,RESELLER
+contextweb.com,560288,RESELLER
 contextweb.com,562001,RESELLER
 contextweb.com,562541,RESELLER
 conversantmedia.com,100400,RESELLER
@@ -143,7 +146,9 @@ pmc.com,1240739,RESELLER
 prado.co,15580,RESELLER
 primis.tech,27127,DIRECT
 pubmatic.com,137711,RESELLER
+pubmatic.com,154037,RESELLER
 pubmatic.com,156212,RESELLER
+pubmatic.com,156439,RESELLER
 pubmatic.com,156538,RESELLER
 pubmatic.com,156557,RESELLER
 pubmatic.com,156595,RESELLER
@@ -178,6 +183,7 @@ pubmatic.com,81564,RESELLER
 pubnative.net,1018060,RESELLER
 resetdigital.co,101,RESELLER
 rhythmone.com,217819044,RESELLER
+rhythmone.com,2564526802,RESELLER
 rhythmone.com,3611299104,RESELLER
 richaudience.com,dAs91iDiUH,RESELLER
 richaudience.com,uZBUkzcLJe,RESELLER
@@ -189,6 +195,7 @@ rubiconproject.com,11864,RESELLER
 rubiconproject.com,13510,RESELLER
 rubiconproject.com,13894,RESELLER
 rubiconproject.com,15268,RESELLER
+rubiconproject.com,16114,RESELLER
 rubiconproject.com,16924,RESELLER
 rubiconproject.com,17280,RESELLER
 rubiconproject.com,17960,RESELLER
@@ -215,6 +222,7 @@ sevio.com,84896deb-8cd7-47f6-83e3-3e5b4efa4b8a,DIRECT
 sharethrough.com,1SghQadK,RESELLER
 sharethrough.com,3436,RESELLER
 sharethrough.com,4284,RESELLER
+sharethrough.com,4309,RESELLER
 sharethrough.com,5926d422,RESELLER
 sharethrough.com,6qlnf8SY,RESELLER
 sharethrough.com,7144eb80,RESELLER
@@ -235,7 +243,11 @@ smartadserver.com,3238,RESELLER
 smartadserver.com,3436,RESELLER
 smartadserver.com,4005,RESELLER
 smartadserver.com,4012,RESELLER
+smartadserver.com,4071,RESELLER
+smartadserver.com,4228,RESELLER
 smartadserver.com,4245,RESELLER
+smartadserver.com,4247,RESELLER
+smartadserver.com,4309,DIRECT
 smartadserver.com,4342,RESELLER
 smartadserver.com,4537,RESELLER
 smartadserver.com,4625,RESELLER

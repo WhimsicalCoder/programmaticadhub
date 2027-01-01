@@ -251,6 +251,7 @@ smilewanted.com,6338,RESELLER
 start.io,115409084,DIRECT
 stnvideo.com,STN_0005759,DIRECT
 tappx.com,37788,DIRECT
+teads.tv,5568,DIRECT
 themediagrid.com,3AW9JB,RESELLER
 themediagrid.com,4ST96F,DIRECT
 themediagrid.com,A8X5S7,RESELLER

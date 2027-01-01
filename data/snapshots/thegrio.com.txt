@@ -170,6 +170,7 @@ lijit.com,502742,RESELLER
 lijit.com,551846,RESELLER
 lijit.com,569106,RESELLER
 lijit.com,569106-eb,RESELLER
+liveintent.com,92656,DIRECT
 lkqd.net,605,RESELLER
 loopme.com,11362,RESELLER
 loopme.com,11438,RESELLER

@@ -80,6 +80,7 @@ improvedigital.com,2050,RESELLER
 improvedigital.com,2106,RESELLER
 indexexchange.com,191503,RESELLER
 indexexchange.com,191730,RESELLER
+infolinks.com,3206501,DIRECT
 inmobi.com,0a9d875916034437b220eba9df2adfa3,RESELLER
 inmobi.com,21dafc7bf4da4c399c6916da78462fb4,RESELLER
 inmobi.com,9e311c7a68e94888aac7fbb4272381e2,RESELLER

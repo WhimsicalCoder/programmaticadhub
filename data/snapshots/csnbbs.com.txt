@@ -172,6 +172,7 @@ google.com,pub-8622186303703569,RESELLER
 google.com,pub-9135355251665930,RESELLER
 google.com,pub-9665351610288016,DIRECT
 google.com,pub-9665351610288016,RESELLER
+growintech.co,2092241,DIRECT
 gumgum.com,13295,RESELLER
 gumgum.com,14141,RESELLER
 imds.tv,AM1601,RESELLER
@@ -202,6 +203,7 @@ insticator.com,f2ff22ea-9f29-4053-974c-2cda89954d3f,RESELLER
 interdogmedia.com,EXU5948,RESELLER
 kargo.com,8824,RESELLER
 krushmedia.com,AJxF6R572a9M6CaTvK,RESELLER
+krushmedia.com,AJxF6R781a9M6CaTvK,RESELLER
 kueez.com,bae4f426e82cf25a61af7b1668cccb8f,DIRECT
 lijit.com,222372,RESELLER
 lijit.com,246770,DIRECT
@@ -416,6 +418,7 @@ rubiconproject.com,24400,RESELLER
 rubiconproject.com,24434,RESELLER
 rubiconproject.com,25060,RESELLER
 rubiconproject.com,25206,RESELLER
+rubiconproject.com,25572,RESELLER
 rubiconproject.com,26144,RESELLER
 rubiconproject.com,26184,RESELLER
 rubiconproject.com,26250,RESELLER
@@ -505,6 +508,7 @@ themediagrid.com,UI4ZER,RESELLER
 themediagrid.com,ZG1DBN,RESELLER
 themediagrid.com,uot45z,RESELLER
 tremorhub.com,9l6ha-cpa8z,RESELLER
+triplelift.com,10250,RESELLER
 triplelift.com,10504,RESELLER
 triplelift.com,11883,RESELLER
 triplelift.com,11932,RESELLER
@@ -518,6 +522,7 @@ triplelift.com,14716,RESELLER
 triplelift.com,14733,RESELLER
 triplelift.com,14829,RESELLER
 triplelift.com,14848,RESELLER
+triplelift.com,14951,RESELLER
 trustedstack.com,TS9V5HI46,DIRECT
 trustedstack.com,TSIO6G4I5,RESELLER
 tvp.tv,AR40,RESELLER

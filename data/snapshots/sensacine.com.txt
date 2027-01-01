@@ -45,6 +45,7 @@ adagio.io,1420,DIRECT
 adagio.io,1420-OB,RESELLER
 adagio.io,1437,RESELLER
 adagio.io,1439,RESELLER
+adagio.io,1442,RESELLER
 adagio.io,1473,RESELLER
 adagio.io,1503,DIRECT
 adagio.io,1507,RESELLER
@@ -107,9 +108,11 @@ adform.com,3272,RESELLER
 adform.com,3296,RESELLER
 adform.com,3320,RESELLER
 adform.com,3360,RESELLER
+adform.com,3423,RESELLER
 adform.com,582,DIRECT
 adform.com,582,RESELLER
 adform.com,622,RESELLER
+adform.com,648,DIRECT
 adform.com,648,RESELLER
 adform.com,716,RESELLER
 adform.com,768,RESELLER
@@ -203,6 +206,7 @@ adsocy.com,635_001_735_459,DIRECT
 adsocy.com,635_001_735_460,DIRECT
 adsolut.in,17773,DIRECT
 adster.tech,22903361807,DIRECT
+adswag.ai,pub-2a288991-cb17-4bfc-82cc-a9b444f8c881,DIRECT
 adswizz.com,115,RESELLER
 adswizz.com,122,RESELLER
 adswizz.com,172,RESELLER
@@ -443,6 +447,7 @@ appnexus.com,9569,RESELLER
 appnexus.com,9733,RESELLER
 appnexus.com,9795,RESELLER
 appnexus.com,9818,DIRECT
+appnexus.com,994,DIRECT
 appnexus.com,994,RESELLER
 appnexus.com,996,RESELLER
 appnexus.com,997,RESELLER
@@ -652,6 +657,7 @@ eskimi.com,eas-2020000005,RESELLER
 flashb.id,0c9f34ea-b90b-5ea5-bdd0-04e39efa35c8,RESELLER
 flashb.id,0f58f4fc-0e6a-5ec4-9979-3845cebc7e3f,RESELLER
 flashb.id,1c826ce8-eb3c-5ed6-b5ed-c3bb495982eb,RESELLER
+flashb.id,22a897ca-8cd1-59a3-b4d5-a3cd7a23486b,DIRECT
 flashb.id,22a897ca-8cd1-59a3-b4d5-a3cd7a23486b,RESELLER
 flashb.id,26c86f63-1b27-5ddb-ac1a-9aa948841c46,DIRECT
 flashb.id,3e50e533-7371-5197-8846-c579551fba97,RESELLER
@@ -891,6 +897,8 @@ gumgum.com,13245,DIRECT
 gumgum.com,13845,RESELLER
 gumgum.com,13939,RESELLER
 gumgum.com,14141,RESELLER
+gumgum.com,15339,DIRECT
+gumgum.com,15339,RESELLER
 gumgum.com,15769,RESELLER
 gumgum.com,16054,DIRECT
 hcodemedia.com,585,DIRECT
@@ -1243,6 +1251,7 @@ minutemedia.com,01gya4708ddm,RESELLER
 minutemedia.com,01he30fmyamn,RESELLER
 minutemedia.com,01jsf5my8xgr,DIRECT
 missena.com,SID-791142,DIRECT
+missena.com,SID-857058,DIRECT
 missena.com,sid-939705,DIRECT
 mobfox.com,45499,RESELLER
 mobfox.com,74240,RESELLER
@@ -1289,6 +1298,7 @@ ogury.com,8a18c5b6-cc22-4670-90cc-4f4d7c8f5d15,RESELLER
 ogury.com,8a87d9a2-7699-437a-b201-0cfa19426582,RESELLER
 ogury.com,9b3557e1-59f8-4656-849b-313b81c11ce6,RESELLER
 ogury.com,9ffe04c7-a6ba-4ae3-990d-29d904954cea,RESELLER
+ogury.com,bbc819de-bd0c-45bf-8f68-4f101c9dada6,DIRECT
 ogury.com,d8b1462c-0732-4c90-99d4-0dc8a111a518,RESELLER
 ogury.com,d90314fa-1e79-44e6-bcc6-1fbefb7fd4f9,DIRECT
 ogury.com,ede8d6ba-5a3f-4dfa-85aa-8cfb3c42f970,RESELLER
@@ -1515,6 +1525,7 @@ pubmatic.com,156424,RESELLER
 pubmatic.com,156425,RESELLER
 pubmatic.com,156439,RESELLER
 pubmatic.com,156458,RESELLER
+pubmatic.com,156487,DIRECT
 pubmatic.com,156487,RESELLER
 pubmatic.com,156494,RESELLER
 pubmatic.com,156500,RESELLER
@@ -1935,6 +1946,7 @@ screencore.io,276,RESELLER
 screencore.io,3,DIRECT
 seedtag.com,5a09962c51f6c5060026db24,DIRECT
 seedtag.com,5a099ae1b9d194070046c7c0,DIRECT
+seedtag.com,5ea850e54638320600db0519,DIRECT
 seedtag.com,5f1ee800dca5610600ec4104,DIRECT
 seedtag.com,607f0bf57c16440600b7bda8,RESELLER
 seedtag.com,65a6761b39be3f0007c13e98,RESELLER
@@ -2068,6 +2080,7 @@ smaato.com,1100059563,RESELLER
 smaato.com,1100059753,DIRECT
 smaato.com,1100060475,RESELLER
 smaato.com,1100060477,RESELLER
+smaato.com,1100060574,RESELLER
 smartadline.com,21872262621,DIRECT
 smartadline.com,22843771578,RESELLER
 smartadline.com,22866438000,RESELLER
@@ -2175,6 +2188,7 @@ smartadserver.com,5393,RESELLER
 smartadserver.com,5393-OB,RESELLER
 smartadserver.com,5397,RESELLER
 smartadserver.com,5427,RESELLER
+smartadserver.com,5446,RESELLER
 smartadserver.com,5450,RESELLER
 smartadserver.com,5670,RESELLER
 smartadserver.com,6003,RESELLER
@@ -2295,6 +2309,7 @@ stailamedia.com,722038,RESELLER
 start.io,123111883,RESELLER
 start.io,135561422,RESELLER
 start.io,189473321,RESELLER
+streamads.media,JKHGrlkjds4,DIRECT
 streamlyn.com,bsrvptr20167,RESELLER
 stroeer.com,17938,RESELLER
 stroeer.com,26738,RESELLER
@@ -2332,6 +2347,7 @@ teads.tv,15593,DIRECT
 teads.tv,15682,DIRECT
 teads.tv,20687,DIRECT
 teads.tv,21563,RESELLER
+teads.tv,23894,RESELLER
 teads.tv,24712,DIRECT
 telaria.com,0ygi1-bat67,RESELLER
 telaria.com,2onby-15q67,RESELLER
@@ -2489,6 +2505,7 @@ undertone.com,3734,RESELLER
 undertone.com,3934,RESELLER
 undertone.com,4151,RESELLER
 undertone.com,4205,RESELLER
+vdo.ai,20133,DIRECT
 vdo.ai,4593,DIRECT
 vdo.ai,5479,DIRECT
 vdopia.com,15364,DIRECT
@@ -2590,6 +2607,7 @@ waardex.com,209227,DIRECT
 walletcircle.co,4593,DIRECT
 walletcircle.co,5479,RESELLER
 webads.eu,310033,RESELLER
+webads.eu,310090,DIRECT
 webedia-group.com,1,DIRECT
 webeyemob.com,70080,RESELLER
 weborama.nl,10697,RESELLER

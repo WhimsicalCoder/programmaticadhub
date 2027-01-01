@@ -8,7 +8,9 @@ adform.com,2078,RESELLER
 adform.com,2083,RESELLER
 adform.com,2671,RESELLER
 adform.com,3354,RESELLER
+adform.com,3393,RESELLER
 admanmedia.com,2199,RESELLER
+admanmedia.com,2487,DIRECT
 admanmedia.com,726,RESELLER
 admatic.de,ade-pub-330756133,DIRECT
 advertising.com,82781,DIRECT
@@ -16,6 +18,7 @@ amxrtb.com,105199734,RESELLER
 anzu.io,68c683b24d4ef3d76dbc0f93,DIRECT
 appnexus.com,10040,RESELLER
 appnexus.com,13099,RESELLER
+appnexus.com,15349,RESELLER
 appnexus.com,16007,RESELLER
 appnexus.com,3663,RESELLER
 appnexus.com,8233,RESELLER
@@ -86,11 +89,13 @@ pubmatic.com,156344,RESELLER
 pubmatic.com,156595,RESELLER
 pubmatic.com,157150,RESELLER
 pubmatic.com,158111,RESELLER
+pubmatic.com,158481,RESELLER
 pubmatic.com,158810,RESELLER
 pubmatic.com,159855,DIRECT
 pubmatic.com,160006,RESELLER
 pubmatic.com,160096,RESELLER
 pubmatic.com,162974,RESELLER
+pubmatic.com,165117,RESELLER
 pubmatic.com,167377,RESELLER
 pubmatic.com,168522,DIRECT
 pubmatic.com,168523,DIRECT
@@ -120,6 +125,7 @@ sharethrough.com,5900-OB,DIRECT
 sharethrough.com,7144eb80,RESELLER
 smaato.com,1100044650,RESELLER
 smaato.com,1100053415,RESELLER
+smaato.com,1100058015,RESELLER
 smaato.com,1100058894,DIRECT
 smaato.com,1100060674,DIRECT
 smartadserver.com,2491,RESELLER
@@ -142,6 +148,7 @@ themediagrid.com,JTQKMP,RESELLER
 themediagrid.com,Q6VXLE,RESELLER
 triplelift.com,10250,RESELLER
 triplelift.com,11617,RESELLER
+triplelift.com,12456,RESELLER
 triplelift.com,12572,RESELLER
 triplelift.com,13482,RESELLER
 triplelift.com,14829,RESELLER
@@ -156,6 +163,7 @@ video.unrulymedia.com,592590137,RESELLER
 video.unrulymedia.com,776418614052335749,RESELLER
 videoheroes.tv,212473,RESELLER
 visiblemeasures.com,1052,RESELLER
+xandr.com,18048,RESELLER
 yieldmo.com,2719019867620450718,RESELLER
 yieldmo.com,2757543169808605705,RESELLER
 zetaglobal.net,757,RESELLER

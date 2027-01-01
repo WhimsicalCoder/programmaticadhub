@@ -11,7 +11,6 @@ appnexus.com,11470,RESELLER
 appnexus.com,11550,DIRECT
 appnexus.com,12290,RESELLER
 appnexus.com,1792,RESELLER
-appnexus.com,2758,RESELLER
 appnexus.com,3781,DIRECT
 appnexus.com,6849,RESELLER
 appnexus.com,8233,RESELLER
@@ -36,7 +35,6 @@ google.com,pub-2082625223352086,RESELLER
 google.com,pub-5286346120013326,RESELLER
 gourmetads.com,15146,RESELLER
 gourmetads.com,16878,DIRECT
-gumgum.com,13886,DIRECT
 imds.tv,82386,RESELLER
 improvedigital.com,2058,RESELLER
 indexexchange.com,184268,DIRECT
@@ -59,11 +57,10 @@ onetag.com,7e28cbe57f30119,RESELLER
 openx.com,537119862,DIRECT
 openx.com,537142979,DIRECT
 openx.com,537142979,RESELLER
-openx.com,537149485,RESELLER
 openx.com,556665488,DIRECT
 openx.com,559680764,RESELLER
+openx.com,699226654,RESELLER
 pinelake.media,12508,DIRECT
-pubmatic.com,157897,RESELLER
 pubmatic.com,158355,RESELLER
 pubmatic.com,159277,RESELLER
 pubmatic.com,160037,DIRECT
@@ -79,7 +76,6 @@ rubiconproject.com,10617,RESELLER
 rubiconproject.com,13510,RESELLER
 rubiconproject.com,13708,DIRECT
 rubiconproject.com,15268,RESELLER
-rubiconproject.com,23434,RESELLER
 rubiconproject.com,23844,RESELLER
 rubiconproject.com,25198,RESELLER
 sharethrough.com,1c3179bc,RESELLER

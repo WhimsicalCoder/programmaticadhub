@@ -1,6 +1,7 @@
 ad-generation.jp,12474,RESELLER
 adform.com,2083,RESELLER
 adform.com,2668,RESELLER
+adform.com,3064,RESELLER
 adform.com,3080,DIRECT
 adingo.jp,30305,RESELLER
 admanmedia.com,616,DIRECT
@@ -8,6 +9,7 @@ admanmedia.com,726,RESELLER
 admanmedia.com,953,RESELLER
 admatic.de,ade-pub-633665557,RESELLER
 admedia.com,AM1601,RESELLER
+adsinteractive.com,1346433,RESELLER
 adyoulike.com,7463c359225e043c111036d7a29affa5,RESELLER
 amxrtb.com,105199664,RESELLER
 amxrtb.com,105199787,RESELLER
@@ -16,6 +18,7 @@ amxrtb.com,105199977,DIRECT
 appnexus.com,10040,RESELLER
 appnexus.com,10102,DIRECT
 appnexus.com,11470,RESELLER
+appnexus.com,12070,RESELLER
 appnexus.com,12290,RESELLER
 appnexus.com,13099,RESELLER
 appnexus.com,1908,RESELLER
@@ -40,12 +43,14 @@ conversantmedia.com,40881,RESELLER
 conversantmedia.com,40888,DIRECT
 districtm.io,100962,RESELLER
 emxdgt.com,2009,RESELLER
+gingerad.com,1011,RESELLER
 google.com,pub-7439041255533808,RESELLER
 google.com,pub-9872233689689746,DIRECT
 gumgum.com,13892,DIRECT
 gumgum.com,14141,RESELLER
 improvedigital.com,1884,RESELLER
 improvedigital.com,2050,RESELLER
+improvedigital.com,2745,RESELLER
 indexexchange.com,185177,DIRECT
 indexexchange.com,187476,DIRECT
 indexexchange.com,190351,DIRECT
@@ -61,6 +66,7 @@ inmobi.com,acfdcfcb6f6e4e22b8f72e68330f74a3,DIRECT
 insticator.com,5954e780-3109-4f11-9903-d80b3ec9068f,RESELLER
 kargo.com,8824,RESELLER
 kargo.com,9175,DIRECT
+league-m.de,130,DIRECT
 lijit.com,251959,DIRECT
 lijit.com,251959-eb,DIRECT
 lijit.com,257618,RESELLER
@@ -122,6 +128,7 @@ prismamedia.com,pri-ditfg25e3t7d,RESELLER
 pubmatic.com,137711,RESELLER
 pubmatic.com,156212,RESELLER
 pubmatic.com,156500,RESELLER
+pubmatic.com,156538,RESELLER
 pubmatic.com,156557,RESELLER
 pubmatic.com,156737,DIRECT
 pubmatic.com,156931,RESELLER
@@ -148,7 +155,9 @@ pubmatic.com,164187,RESELLER
 pubmatic.com,165117,RESELLER
 pubmatic.com,165788,RESELLER
 pubmatic.com,166397,RESELLER
+pubmatic.com,81564,RESELLER
 rhythmone.com,1654642120,RESELLER
+richaudience.com,MyF2u2dd6p,RESELLER
 richaudience.com,l4JhADYwsX,RESELLER
 risecodes.com,658411edcb25ef0001905b69,DIRECT
 rtbhouse.com,Bl90aHDHpnUdxORfqhhI,RESELLER
@@ -243,6 +252,7 @@ video.unrulymedia.com,2014616652,RESELLER
 video.unrulymedia.com,266978658,RESELLER
 video.unrulymedia.com,335119963,RESELLER
 video.unrulymedia.com,455557771,RESELLER
+video.unrulymedia.com,512231327,RESELLER
 video.unrulymedia.com,533898005,RESELLER
 video.unrulymedia.com,553875126,RESELLER
 video.unrulymedia.com,563864823,DIRECT

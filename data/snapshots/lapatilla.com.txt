@@ -269,6 +269,7 @@ google.com,pub-4219948434523868,RESELLER
 google.com,pub-4299156005397946,RESELLER
 google.com,pub-4586415728471297,RESELLER
 google.com,pub-4673227357197067,RESELLER
+google.com,pub-4679359681480144,RESELLER
 google.com,pub-4824951468046394,DIRECT
 google.com,pub-4836542095728076,RESELLER
 google.com,pub-4903453974745530,RESELLER
@@ -331,6 +332,7 @@ indexexchange.com,189872,RESELLER
 indexexchange.com,190532,RESELLER
 indexexchange.com,190549,DIRECT
 indexexchange.com,191306,DIRECT
+indexexchange.com,191306,RESELLER
 indexexchange.com,191503,RESELLER
 indexexchange.com,191973,RESELLER
 indexexchange.com,192077,RESELLER
@@ -678,6 +680,7 @@ rubiconproject.com,19286,RESELLER
 rubiconproject.com,19396,RESELLER
 rubiconproject.com,19564,RESELLER
 rubiconproject.com,19814,RESELLER
+rubiconproject.com,20322,RESELLER
 rubiconproject.com,20416,RESELLER
 rubiconproject.com,20736,RESELLER
 rubiconproject.com,20740,RESELLER
@@ -943,6 +946,7 @@ xandr.com,16546,RESELLER
 xandr.com,17781,RESELLER
 xandr.com,3251,RESELLER
 xandr.com,4009,DIRECT
+yahoo.com,100026,RESELLER
 yahoo.com,100051,DIRECT
 yahoo.com,21750,RESELLER
 yahoo.com,49648,RESELLER

@@ -2,6 +2,7 @@
 152media.info,152M1024,RESELLER
 152media.info,152M1098,RESELLER
 152media.info,152M11,RESELLER
+152media.info,152M1170,RESELLER
 152media.info,152M166,RESELLER
 152media.info,152M178,RESELLER
 152media.info,152M253,RESELLER
@@ -23,6 +24,7 @@
 33across.com,0010b00002KBtyLAAT,DIRECT
 33across.com,0010b00002Mq2FYAAZ,DIRECT
 33across.com,0010b00002Mq2FYAAZ,RESELLER
+33across.com,0010b00002ODU4HAAX,RESELLER
 33across.com,0010b00002PIxPJAA1,DIRECT
 33across.com,0010b00002QK3z6AAD,RESELLER
 33across.com,0010b00002SdxzxAAB,DIRECT
@@ -30,6 +32,7 @@
 33across.com,0010b00002SlIKjAAN,RESELLER
 33across.com,0010b00002T3JniAAF,DIRECT
 33across.com,0010b00002VZJneAAH,DIRECT
+33across.com,0010b00002Xbn7QAAR,RESELLER
 33across.com,0010b00002ZoRYhAAN,DIRECT
 33across.com,0010b00002cGp2AAAS,RESELLER
 33across.com,0010b00002e4MRRAA2,RESELLER
@@ -44,6 +47,7 @@
 33across.com,0015a00002egvRSAAY,RESELLER
 33across.com,0015a00002fO3V4AAK,DIRECT
 33across.com,0015a00002oUk4aAAC,DIRECT
+33across.com,0015a00002oUk4aAAC,RESELLER
 33across.com,0015a00002vNEdMAAW,DIRECT
 33across.com,0015a00002vQAiXAAW,DIRECT
 33across.com,0015a00002y4bCYAAY,RESELLER
@@ -86,6 +90,8 @@ adagio.io,1263,RESELLER
 adagio.io,1397,RESELLER
 adagio.io,1424,RESELLER
 adagio.io,1586,RESELLER
+adagio.io,1593,RESELLER
+adagio.io,1595,RESELLER
 adagio.io,1609,RESELLER
 adaptmx.com,105199734,RESELLER
 adbite.com,202171,RESELLER
@@ -132,6 +138,7 @@ adform.com,2631,DIRECT
 adform.com,2631,RESELLER
 adform.com,2656,RESELLER
 adform.com,2664,RESELLER
+adform.com,2668,RESELLER
 adform.com,2671,RESELLER
 adform.com,2688,RESELLER
 adform.com,2708,DIRECT
@@ -144,8 +151,10 @@ adform.com,2804,RESELLER
 adform.com,2845,RESELLER
 adform.com,2865,RESELLER
 adform.com,2904,DIRECT
+adform.com,2904,RESELLER
 adform.com,2919,RESELLER
 adform.com,2926,RESELLER
+adform.com,2968,RESELLER
 adform.com,2995,RESELLER
 adform.com,3004,RESELLER
 adform.com,3027,RESELLER
@@ -154,9 +163,13 @@ adform.com,3035,RESELLER
 adform.com,3041,RESELLER
 adform.com,3062,RESELLER
 adform.com,3083,RESELLER
+adform.com,3125,RESELLER
 adform.com,3215,RESELLER
+adform.com,3240,RESELLER
 adform.com,3251,RESELLER
 adform.com,3266,DIRECT
+adform.com,3266,RESELLER
+adform.com,3296,RESELLER
 adform.com,3354,RESELLER
 adform.com,37,DIRECT
 adform.com,582,DIRECT
@@ -198,6 +211,7 @@ adipolosolutions.com,22611285429,RESELLER
 adipolosolutions.com,22652678936,RESELLER
 adipolosolutions.com,22898733152,DIRECT
 adipolosolutions.com,22934895009,DIRECT
+adipolosolutions.com,23015084430,RESELLER
 adipolosolutions.com,23073767008,DIRECT
 adipolosolutions.com,23085506440,DIRECT
 adipolosolutions.com,23102879383,DIRECT
@@ -209,6 +223,7 @@ admanmedia.com,2050,RESELLER
 admanmedia.com,2063,RESELLER
 admanmedia.com,2083,RESELLER
 admanmedia.com,2212,DIRECT
+admanmedia.com,2334,RESELLER
 admanmedia.com,43,RESELLER
 admanmedia.com,552,RESELLER
 admanmedia.com,556,RESELLER
@@ -232,6 +247,7 @@ admanmedia.com,f85eeb2e,RESELLER
 admatic.com.tr,adm-pub-185375301865,DIRECT
 admatic.com.tr,adm-pub-185375301865,RESELLER
 admatic.com.tr,adm-pub-2870580877,DIRECT
+admatic.com.tr,adm-pub-2870580877,RESELLER
 admatic.com.tr,adm-pub-2977111241,RESELLER
 admatic.com.tr,mix-pub-1227101010,RESELLER
 admatic.com.tr,mix-pub-361773992,RESELLER
@@ -366,6 +382,7 @@ advertising.com,7372,RESELLER
 advertising.com,7574,DIRECT
 advertising.com,7574,RESELLER
 advertising.com,82616,RESELLER
+advertising.com,82643,RESELLER
 advertising.com,8603,RESELLER
 advertising.com,9516,RESELLER
 advibe.media,820131,DIRECT
@@ -384,6 +401,7 @@ adwmg.com,100514,DIRECT
 adwmg.com,100700,DIRECT
 adwmg.com,142088,RESELLER
 adwmg.com,23485,DIRECT
+adwmg.com,786918cf6bd5b158ab6111ed4d830693,RESELLER
 adwmg.com,9663,DIRECT
 adyoulike.com,0993d3fa8116265a85dd6a6fd1d3fa75,DIRECT
 adyoulike.com,0bce3861af1d6e06fbaaf13529e76b6e,DIRECT
@@ -420,6 +438,7 @@ adyoulike.com,b814341502fdec139fe6835967407ffc,RESELLER
 adyoulike.com,bf84d126b359e9031dd4931d7464a0d5,DIRECT
 adyoulike.com,c1cb20fa2bbc39a8f2ec564ac0c157f7,DIRECT
 adyoulike.com,c1cb20fa2bbc39a8f2ec564ac0c157f7,RESELLER
+adyoulike.com,d998cf7555df9e6ca57a436031f5a1a9,RESELLER
 adyoulike.com,f15f921e8523dda73e32ff2a6069788f,RESELLER
 adyoulike.com,f1dfbb7f133fbdb25c96e7d85a5e628b,DIRECT
 adyoulike.com,f1e9cd7b291282fcad240a455fd65c12,DIRECT
@@ -484,6 +503,9 @@ amxrtb.com,105199731,RESELLER
 amxrtb.com,105199746,DIRECT
 amxrtb.com,105199747,DIRECT
 amxrtb.com,105199787,RESELLER
+amxrtb.com,105199806,RESELLER
+amxrtb.com,105199830,RESELLER
+amxrtb.com,105199853,DIRECT
 amxrtb.com,105199874,RESELLER
 amxrtb.com,105199904,RESELLER
 amxrtb.com,105199918,RESELLER
@@ -505,6 +527,7 @@ aniview.com,6147069a4daab331e769a250,RESELLER
 aniview.com,621cca388ba47d78a102e506,RESELLER
 aniview.com,6229e046286f660f8b1f0456,DIRECT
 aniview.com,6229e046286f660f8b1f0456,RESELLER
+aniview.com,62f53b2c7850d0786f227f64,RESELLER
 aniview.com,647c2bc216888ec57d0f1107,DIRECT
 aniview.com,6960dc1469411be87d0ad78e,DIRECT
 anyclip.com,001Te00000Tqn2NIAR,DIRECT
@@ -891,6 +914,7 @@ chocolateplatform.com,22222,RESELLER
 condenast.com,22597404845,RESELLER
 condenast.com,22597733940,RESELLER
 condigolabs.com,c6blkn6kv5dumh3tsfj0,RESELLER
+condorx.io,202084,RESELLER
 connatix.com,101804,DIRECT
 connatix.com,880271937754689,DIRECT
 connatix.com,902584221577817,DIRECT
@@ -1029,6 +1053,7 @@ conversantmedia.com,42132,DIRECT
 coolbootsmedia.com,2492522815704139,DIRECT
 coolbootsmedia.com,2799222680852361,DIRECT
 copper6.com,763604,DIRECT
+copper6.com,766102,RESELLER
 coxmt.com,2000067907202,RESELLER
 coxmt.com,2000067995202,RESELLER
 crads.in,CR-0029,DIRECT
@@ -1051,6 +1076,7 @@ criteo.com,B-062035,RESELLER
 criteo.com,B-062041,DIRECT
 criteo.com,B-062041,RESELLER
 criteo.com,B-062285,RESELLER
+criteo.com,B-064389,RESELLER
 criteo.com,B-068458,RESELLER
 criteo.com,B-071797,RESELLER
 criteo.com,B-071800,DIRECT
@@ -1204,6 +1230,8 @@ escalax.io,19,RESELLER
 eskimi.com,2020000011,RESELLER
 eskimi.com,2020000030,RESELLER
 eskimi.com,2020000676,DIRECT
+eskimi.com,2020000676,RESELLER
+eskimi.com,2020000792,RESELLER
 eskimi.com,2020000802,RESELLER
 eskimi.com,2020000857,RESELLER
 eskimi.com,2020001193,DIRECT
@@ -1215,6 +1243,7 @@ exmarketplace.com,2354,DIRECT
 fatchillimedia.com,22591979220,DIRECT
 fatchillimedia.com,22733116700,DIRECT
 fatchillimedia.com,23314744336,DIRECT
+flashb.id,0f58f4fc-0e6a-5ec4-9979-3845cebc7e3f,RESELLER
 flashb.id,3e50e533-7371-5197-8846-c579551fba97,RESELLER
 flashb.id,48d6f078-164e-5504-bfe6-e532d167aefa,RESELLER
 flashb.id,7ea636d8-701f-5b93-9d03-0e5cd43bc8fa,DIRECT
@@ -1402,6 +1431,7 @@ gamaigroup.com,320201,RESELLER
 gammassp.com,1516331892,RESELLER
 gamoshi.io,267-b5549,RESELLER
 gamoshi.io,267-b6098,DIRECT
+gamoshi.io,267-b6098,RESELLER
 gannett.com,22597404845,DIRECT
 gannett.com,22652678936,RESELLER
 getmediamx.com,1220131,DIRECT
@@ -1628,6 +1658,7 @@ google.com,pub-8327928897197923,RESELLER
 google.com,pub-8330421035796418,DIRECT
 google.com,pub-8376169300140203,RESELLER
 google.com,pub-8388909051722168,RESELLER
+google.com,pub-8431378150853188,RESELLER
 google.com,pub-8435397869796667,DIRECT
 google.com,pub-8464227089050793,RESELLER
 google.com,pub-8469965667274063,RESELLER
@@ -1905,6 +1936,7 @@ improvedigital.com,1533,RESELLER
 improvedigital.com,1552,RESELLER
 improvedigital.com,1556,RESELLER
 improvedigital.com,1602,RESELLER
+improvedigital.com,1616,RESELLER
 improvedigital.com,1628,RESELLER
 improvedigital.com,1633,RESELLER
 improvedigital.com,1635,RESELLER
@@ -2112,6 +2144,7 @@ inmobi.com,3068e448cc0543aaa44220e2fa2b0bad,RESELLER
 inmobi.com,3a4f7da341dd490cbb7dde02b126275e,RESELLER
 inmobi.com,415b6c4550d84cca8f79342fda8d7161,DIRECT
 inmobi.com,44ce8dca19d54696bbb793d4607fecb0,DIRECT
+inmobi.com,4b73679c67824cda8507ac967efecda6,RESELLER
 inmobi.com,55049d2e109d4ac1820ca1432dda4e13,RESELLER
 inmobi.com,8553511ff9e24ce2b1f5d98addcc3340,RESELLER
 inmobi.com,869337b2b76b4835be34aab0845f61fc,DIRECT
@@ -2122,6 +2155,7 @@ inmobi.com,8f261ace12c3486ba2e0d2011cd97976,RESELLER
 inmobi.com,94262e51745c4a88863d51a61d0af6b6,RESELLER
 inmobi.com,94b8345847224537a5416d397b89209c,DIRECT
 inmobi.com,94d702ada29c4b059e9aca837748b9fc,RESELLER
+inmobi.com,a965035908784080abf2f9253bcb87a9,RESELLER
 inmobi.com,a985e39014a94721a8e97c929d32ef9d,RESELLER
 inmobi.com,b01aa06531c543d8a5fb9982f60afb00,RESELLER
 inmobi.com,b4821b1325c44dc581b04d743ca46575,RESELLER
@@ -2164,6 +2198,7 @@ kueez.com,37593fdf8691b30f3d5f396800196fc7,RESELLER
 kueez.com,47dddf0cd264011878c0f76b8d4a5362,DIRECT
 kueez.com,4d2d14414cb66850e7b8fe2333036c66,RESELLER
 kueez.com,4e6bcaa6797e0019a2362406888380d6,RESELLER
+kueez.com,4f2805b3399db66bebab78814b83b2a2,RESELLER
 kueez.com,5b1478072411bdab85f7aa36d26ec65c,DIRECT
 kueez.com,ba148f09994c39d52b094407afdd4733,DIRECT
 kueez.com,d5c45fdc8f4365bfa4b981b3990d476c,DIRECT
@@ -2211,6 +2246,7 @@ lijit.com,257618,DIRECT
 lijit.com,259022,DIRECT
 lijit.com,259022-eb,DIRECT
 lijit.com,260380,RESELLER
+lijit.com,261548,RESELLER
 lijit.com,267974,RESELLER
 lijit.com,268479,RESELLER
 lijit.com,268479-eb,RESELLER
@@ -2266,6 +2302,7 @@ lijit.com,346012-eb,RESELLER
 lijit.com,348134,DIRECT
 lijit.com,348134,RESELLER
 lijit.com,348134-eb,DIRECT
+lijit.com,367236,RESELLER
 lijit.com,372166,DIRECT
 lijit.com,372166-eb,DIRECT
 lijit.com,373810,RESELLER
@@ -2282,6 +2319,7 @@ lijit.com,395866,DIRECT
 lijit.com,395866-eb,DIRECT
 lijit.com,396247,DIRECT
 lijit.com,396247-eb,DIRECT
+lijit.com,407406,RESELLER
 lijit.com,408376,DIRECT
 lijit.com,408376,RESELLER
 lijit.com,408376-eb,DIRECT
@@ -2310,6 +2348,7 @@ lijit.com,509119-eb,DIRECT
 lijit.com,555137,RESELLER
 lijit.com,555140,RESELLER
 lijit.com,555140-eb,RESELLER
+lijit.com,580331,RESELLER
 lijit.com,585632,RESELLER
 limpid.tv,920131,DIRECT
 limpid.tv,920223,DIRECT
@@ -2341,6 +2380,7 @@ loopme.com,11322,RESELLER
 loopme.com,11343,RESELLER
 loopme.com,11356,DIRECT
 loopme.com,11356,RESELLER
+loopme.com,11362,RESELLER
 loopme.com,11368,RESELLER
 loopme.com,11378,RESELLER
 loopme.com,11386,RESELLER
@@ -2372,8 +2412,10 @@ luponmedia.com,1994122,DIRECT
 luponmedia.com,1994549,DIRECT
 luponmedia.com,1994716,DIRECT
 luponmedia.com,19956462,DIRECT
+luponmedia.com,19956462,RESELLER
 luponmedia.com,19957079,DIRECT
 madopi.media,172165,RESELLER
+magicbid.ai,03092011,RESELLER
 mantisadnetwork.com,5c3404d83e048a00261ad27f,DIRECT
 markappmedia.site,587286,RESELLER
 markappmedia.site,C-1210,RESELLER
@@ -2384,6 +2426,7 @@ mars.media,1010450,RESELLER
 mars.media,106054,RESELLER
 mars.media,107876,RESELLER
 media.net,8CU1A2W6B,DIRECT
+media.net,8CU1G827Y,RESELLER
 media.net,8CU1MXMOP,DIRECT
 media.net,8CU2BX48Z,DIRECT
 media.net,8CU322PTV,RESELLER
@@ -2412,6 +2455,7 @@ media.net,8CULQ3LW5,RESELLER
 media.net,8CUN37DCC,RESELLER
 media.net,8CUNNMO4T,DIRECT
 media.net,8CUOMF1PP,DIRECT
+media.net,8CUQ6928Q,RESELLER
 media.net,8CUQU8HYT,DIRECT
 media.net,8CUQWX43D,DIRECT
 media.net,8CUT3342T,DIRECT
@@ -2493,9 +2537,11 @@ mowplayer.com,bg,DIRECT
 mowplayer.com,bidgear,DIRECT
 nativo.com,5677,DIRECT
 nativo.com,5677,RESELLER
+nativo.com,5848,RESELLER
 nativo.com,6067,RESELLER
 nend.net,11072,RESELLER
 netaddiction.it,1064,DIRECT
+netaddiction.it,1064,RESELLER
 netaddiction.it,1092,RESELLER
 netaddiction.tech,net-pub-6615266254,DIRECT
 netmore.media,5dab6d0a906f56378a841bb750f8e7dc,DIRECT
@@ -2511,6 +2557,7 @@ nextmillennium.io,16203,RESELLER
 nextmillennium.io,16206,DIRECT
 nextmillennium.io,16425,DIRECT
 nextmillennium.io,16628,DIRECT
+nobid.io,170256,RESELLER
 nobid.io,21872987305,DIRECT
 nobid.io,21968366300,DIRECT
 nobid.io,22360290126,RESELLER
@@ -2523,11 +2570,14 @@ nobid.io,22761202860,RESELLER
 nobid.io,22853635813,RESELLER
 nobid.io,22873392021,DIRECT
 nobid.io,41141,RESELLER
+nobid.io,50603,RESELLER
 nsightvideo.com,128388946,DIRECT
 nsightvideo.com,134295479,DIRECT
 nsightvideo.com,156047252,RESELLER
 ogury.com,0846bb3e-49b2-4f45-97f2-eb808c71c416,RESELLER
+ogury.com,6daed14b-1822-4904-8e4c-a21d4be0b210,RESELLER
 ogury.com,870611c7-e67d-4c44-be3e-95c6d4e082d6,DIRECT
+ogury.com,8a87d9a2-7699-437a-b201-0cfa19426582,RESELLER
 ogury.com,9b3557e1-59f8-4656-849b-313b81c11ce6,RESELLER
 ogury.com,e91052177a44df900ef9977b4b8314fe,RESELLER
 ogury.com,f00b15ea-6210-4e34-bb76-384d7003d8e8,DIRECT
@@ -2597,6 +2647,7 @@ onetag.com,79b477c31000ac4,DIRECT
 onetag.com,79b477c31000ac4,RESELLER
 onetag.com,79b477c31000ac4-OB,DIRECT
 onetag.com,79c9089f60042c0-OB,DIRECT
+onetag.com,7a07370227fc000,RESELLER
 onetag.com,7a4244b2979db22,DIRECT
 onetag.com,7a4244b2979db22,RESELLER
 onetag.com,7a4244b2979db22-OB,DIRECT
@@ -2619,6 +2670,8 @@ onetag.com,8c90176af2e65c8,RESELLER
 onetag.com,8cbe65196700300,DIRECT
 onetag.com,8df98d922363ab8,RESELLER
 onetag.com,8e4c756bde8b2d3,DIRECT
+onetag.com,8e4c756bde8b2d3,RESELLER
+onetag.com,94b3b9e537d5d58-OB,RESELLER
 onlinemediasolutions.com,20131,DIRECT
 onlinemediasolutions.com,20223,DIRECT
 onlinemediasolutions.com,20900,DIRECT
@@ -2721,6 +2774,7 @@ openx.com,540650310,RESELLER
 openx.com,540653789,RESELLER
 openx.com,540679900,RESELLER
 openx.com,540717738,RESELLER
+openx.com,540717821,RESELLER
 openx.com,540742273,RESELLER
 openx.com,540786724,RESELLER
 openx.com,540790539,RESELLER
@@ -2731,6 +2785,7 @@ openx.com,540838151,RESELLER
 openx.com,540847510,RESELLER
 openx.com,540847574,RESELLER
 openx.com,540860183,DIRECT
+openx.com,540861995,RESELLER
 openx.com,540862677,RESELLER
 openx.com,540866936,DIRECT
 openx.com,540899591,RESELLER
@@ -2738,6 +2793,7 @@ openx.com,540922801,RESELLER
 openx.com,540943654,DIRECT
 openx.com,540952727,DIRECT
 openx.com,540999880,RESELLER
+openx.com,541017750,RESELLER
 openx.com,541031350,RESELLER
 openx.com,541048855,RESELLER
 openx.com,541053221,RESELLER
@@ -2782,10 +2838,12 @@ openx.com,557904194,RESELLER
 openx.com,558218698,DIRECT
 openx.com,558218698,RESELLER
 openx.com,558228330,RESELLER
+openx.com,558237126,RESELLER
 openx.com,558318483,DIRECT
 openx.com,558318483,RESELLER
 openx.com,558414488,RESELLER
 openx.com,558428805,RESELLER
+openx.com,558899373,RESELLER
 openx.com,559611024,RESELLER
 openx.com,559680764,RESELLER
 openx.com,559792583,RESELLER
@@ -2810,6 +2868,7 @@ opera.com,pub7580576986688,RESELLER
 opera.com,pub7733135167424,DIRECT
 opera.com,pub9443931419968,RESELLER
 optidigital.com,p184,RESELLER
+optidigital.com,p190,RESELLER
 optima.tech,25040,RESELLER
 optimanetwork.com,18580,DIRECT
 optimanetwork.com,18581,DIRECT
@@ -2906,6 +2965,7 @@ pubmatic.com,150561,RESELLER
 pubmatic.com,154037,RESELLER
 pubmatic.com,155495,RESELLER
 pubmatic.com,155967,RESELLER
+pubmatic.com,155968,RESELLER
 pubmatic.com,155975,RESELLER
 pubmatic.com,156030,RESELLER
 pubmatic.com,156077,RESELLER
@@ -3022,6 +3082,7 @@ pubmatic.com,158697,RESELLER
 pubmatic.com,158723,RESELLER
 pubmatic.com,158772,RESELLER
 pubmatic.com,158810,RESELLER
+pubmatic.com,158849,RESELLER
 pubmatic.com,158853,RESELLER
 pubmatic.com,158883,RESELLER
 pubmatic.com,158901,RESELLER
@@ -3056,12 +3117,14 @@ pubmatic.com,159941,RESELLER
 pubmatic.com,159950,RESELLER
 pubmatic.com,159955,RESELLER
 pubmatic.com,159970,RESELLER
+pubmatic.com,159988,RESELLER
 pubmatic.com,160006,RESELLER
 pubmatic.com,160008,RESELLER
 pubmatic.com,160042,RESELLER
 pubmatic.com,160048,RESELLER
 pubmatic.com,160065,RESELLER
 pubmatic.com,160094,RESELLER
+pubmatic.com,160107,RESELLER
 pubmatic.com,160113,RESELLER
 pubmatic.com,160114,RESELLER
 pubmatic.com,160145,RESELLER
@@ -3070,6 +3133,7 @@ pubmatic.com,160195,RESELLER
 pubmatic.com,160205,RESELLER
 pubmatic.com,160260,RESELLER
 pubmatic.com,160265,RESELLER
+pubmatic.com,160295,RESELLER
 pubmatic.com,160318,RESELLER
 pubmatic.com,160319,RESELLER
 pubmatic.com,160350,RESELLER
@@ -3092,6 +3156,7 @@ pubmatic.com,160726,RESELLER
 pubmatic.com,160842,RESELLER
 pubmatic.com,160888,RESELLER
 pubmatic.com,160907,DIRECT
+pubmatic.com,160925,RESELLER
 pubmatic.com,160974,RESELLER
 pubmatic.com,160987,RESELLER
 pubmatic.com,160998,RESELLER
@@ -3112,6 +3177,7 @@ pubmatic.com,161480,RESELLER
 pubmatic.com,161523,RESELLER
 pubmatic.com,161527,RESELLER
 pubmatic.com,161542,DIRECT
+pubmatic.com,161593,RESELLER
 pubmatic.com,161652,RESELLER
 pubmatic.com,161674,RESELLER
 pubmatic.com,161763,RESELLER
@@ -3163,6 +3229,9 @@ pubmatic.com,165117,RESELLER
 pubmatic.com,165146,DIRECT
 pubmatic.com,165266,RESELLER
 pubmatic.com,165708,RESELLER
+pubmatic.com,166234,RESELLER
+pubmatic.com,166248,RESELLER
+pubmatic.com,166273,RESELLER
 pubmatic.com,166553,RESELLER
 pubmatic.com,50758,RESELLER
 pubmatic.com,55990,RESELLER
@@ -3314,14 +3383,17 @@ richaudience.com,25BiP9IMgN,RESELLER
 richaudience.com,3BAffwBauH,DIRECT
 richaudience.com,3MkIAgQBPw,RESELLER
 richaudience.com,4AoWPWXbVu,RESELLER
+richaudience.com,8BXjYU0gEi,RESELLER
 richaudience.com,8ungxVGrTW,DIRECT
 richaudience.com,FNLqPBrv0T,DIRECT
 richaudience.com,HLWr9WfM73,DIRECT
+richaudience.com,JAHJ4YZq4O,RESELLER
 richaudience.com,MhQRvL255v,RESELLER
 richaudience.com,RxVFrJzPTg,RESELLER
 richaudience.com,UkO03TguJm,DIRECT
 richaudience.com,VUWZwLAio1,DIRECT
 richaudience.com,YjM934wHo4,DIRECT
+richaudience.com,kBjBHJPcXM,RESELLER
 richaudience.com,lDF5XleM05,DIRECT
 richaudience.com,lDSMHtz7au,DIRECT
 richaudience.com,mA6M9Pbvib,DIRECT
@@ -3341,9 +3413,11 @@ risecodes.com,63ea59eef828de0001cf1773,DIRECT
 risecodes.com,649047cf01889e0001cb85f1,RESELLER
 risecodes.com,64a420c03a7fe2000132115a,DIRECT
 risecodes.com,64c290167304e80001e3edd3,DIRECT
+risecodes.com,64c7a4acd6298f0001a7d867,RESELLER
 risecodes.com,66446aeed3708c0001731817,DIRECT
 risecodes.com,672ca0b2468a120001c76ef9,RESELLER
 risecodes.com,6878c6a1d8a38d000182aeba,DIRECT
+risecodes.com,698b6a067accf6000133ca5d,RESELLER
 rogerssportsandmedia.com,22597733940,RESELLER
 rtbdemand.com,34010352,DIRECT
 rtbhouse.com,2mx4prqrgcrkscfvvhio,DIRECT
@@ -3351,7 +3425,9 @@ rtbhouse.com,36401e736811e8034581,DIRECT
 rtbhouse.com,36401e736811e8034581,RESELLER
 rtbhouse.com,AMuPksjBXvwLaZh4akLX,DIRECT
 rtbhouse.com,Bl90aHDHpnUdxORfqhhI,DIRECT
+rtbhouse.com,Bl90aHDHpnUdxORfqhhI,RESELLER
 rtbhouse.com,KicWDRpi0GCWX2lQJcYn,DIRECT
+rtbhouse.com,KicWDRpi0GCWX2lQJcYn,RESELLER
 rtbhouse.com,RcZfc1nKUmkHGXLIwZQb,DIRECT
 rtbhouse.com,RcZfc1nKUmkHGXLIwZQb,RESELLER
 rtbhouse.com,RlWjKokeUOHRIH9PD08W,DIRECT
@@ -3360,6 +3436,7 @@ rtbhouse.com,eDr4TCudLLHttcPmswNj,DIRECT
 rtbhouse.com,eqt3MD0DmNFukxfZqFm0,DIRECT
 rtbhouse.com,eqt3MD0DmNFukxfZqFm0,RESELLER
 rtbhouse.com,f2PMUrbTLheS4d67McTq,DIRECT
+rtbhouse.com,f2PMUrbTLheS4d67McTq,RESELLER
 rtbhouse.com,huJQwT0mUClpXEpxGoUN,DIRECT
 rtbhouse.com,mSu1piUSmB9TF4AQDGk4,RESELLER
 rtbhouse.com,ofNe4Md3yOLt0qckkfER,DIRECT
@@ -3370,6 +3447,7 @@ rubiconproject.com,10617,DIRECT
 rubiconproject.com,10968,RESELLER
 rubiconproject.com,11006,RESELLER
 rubiconproject.com,11352,RESELLER
+rubiconproject.com,11398,RESELLER
 rubiconproject.com,11498,RESELLER
 rubiconproject.com,11504,RESELLER
 rubiconproject.com,11726,RESELLER
@@ -3539,6 +3617,7 @@ rubiconproject.com,24138,RESELLER
 rubiconproject.com,24170,RESELLER
 rubiconproject.com,24244,RESELLER
 rubiconproject.com,24246,RESELLER
+rubiconproject.com,24266,RESELLER
 rubiconproject.com,24298,RESELLER
 rubiconproject.com,24362,RESELLER
 rubiconproject.com,24386,RESELLER
@@ -3576,6 +3655,8 @@ rubiconproject.com,26250,RESELLER
 rubiconproject.com,26380,RESELLER
 rubiconproject.com,26800,RESELLER
 rubiconproject.com,27026,RESELLER
+rubiconproject.com,27558,RESELLER
+rubiconproject.com,27560,RESELLER
 rubiconproject.com,8769,DIRECT
 rubiconproject.com,8769,RESELLER
 rubiconproject.com,9655,RESELLER
@@ -3603,6 +3684,7 @@ rwadx.com,sdsjdjasdlasdsakjshjsdshddsja,DIRECT
 rwadx.com,sjdkdwhhwdskhdhsdwdsdsdwd,DIRECT
 saambaa.com,71021127,DIRECT
 saambaa.com,72000621,DIRECT
+screencore.io,276,RESELLER
 screencore.io,292,DIRECT
 se7en.es,212430,RESELLER
 se7en.es,212459,RESELLER
@@ -3763,6 +3845,7 @@ smaato.com,1100056735,DIRECT
 smaato.com,1100057444,RESELLER
 smaato.com,1100058165,RESELLER
 smaato.com,1100058906,RESELLER
+smaato.com,1100059464,RESELLER
 smaato.com,1100059563,RESELLER
 smartadline.com,21677545451,DIRECT
 smartadline.com,22672447847,DIRECT
@@ -3904,6 +3987,7 @@ smartadserver.com,5533,RESELLER
 smartadserver.com,5811,RESELLER
 smartadserver.com,710,DIRECT
 smartadserver.com,710,RESELLER
+smartadserver.com,989,RESELLER
 smartadserver.com,undefined,RESELLER
 smartclip.net,10720,RESELLER
 smartclip.net,11958,DIRECT
@@ -3925,6 +4009,7 @@ smartyads.com,478,RESELLER
 smartyads.com,523,RESELLER
 smilewanted.com,1362,DIRECT
 smilewanted.com,1362,RESELLER
+smilewanted.com,1494,RESELLER
 smilewanted.com,3125,DIRECT
 smilewanted.com,3125,RESELLER
 smilewanted.com,3242,DIRECT
@@ -3961,6 +4046,7 @@ sonobi.com,3ac1bc6ff8,RESELLER
 sonobi.com,489d31688d,RESELLER
 sonobi.com,49df131b31,DIRECT
 sonobi.com,4a289cdd79,RESELLER
+sonobi.com,4c4fba1717,RESELLER
 sonobi.com,4d443a3ea2,RESELLER
 sonobi.com,4dd284a06a,RESELLER
 sonobi.com,4fafe55642,DIRECT
@@ -4173,6 +4259,7 @@ ssp.e-volution.ai,AJxF6R378a9M6CaTvK,RESELLER
 ssp.e-volution.ai,AJxF6R4a9M6CaTvK,RESELLER
 ssp.logan.ai,LG9,RESELLER
 ssp.ynxs.io,185,DIRECT
+start.io,185522363,RESELLER
 start.io,inm,RESELLER
 startapp.com,smt,RESELLER
 stellormedia.com,600517758,RESELLER
@@ -4186,6 +4273,7 @@ stroeer.com,17462,DIRECT
 stroeer.com,17580,DIRECT
 stroeer.com,17938,DIRECT
 stroeer.com,17938,RESELLER
+strongmetrics.io,219562,RESELLER
 sublime.xyz,3337,DIRECT
 sublime.xyz,825,DIRECT
 sulvo.com,yYZfkBgWaKSKzzAiF,DIRECT
@@ -4204,6 +4292,7 @@ supply.colossusssp.com,563,DIRECT
 supply.colossusssp.com,679,DIRECT
 supply.colossusssp.com,831,RESELLER
 supply.colossusssp.com,832,DIRECT
+supply.colossusssp.com,933,RESELLER
 surgeprice.com,yYZfkBgWaKSKzzAiF,DIRECT
 synacor.com,82078,RESELLER
 synacor.com,82101,RESELLER
@@ -4264,8 +4353,10 @@ telaria.com,pi979-n0ct6,RESELLER
 telaria.com,r3222-wec7r,RESELLER
 telaria.com,tkz15-14wqj,RESELLER
 temedya.com,a9ec2751-1174-4f07-bd9a-84383de7b6b0,DIRECT
+temedya.com,a9ec2751-1174-4f07-bd9a-84383de7b6b0,RESELLER
 testepl.com,test.e-planning.,RESELLER
 thebrave.io,1234568,RESELLER
+thebrave.io,1234679,RESELLER
 thebrave.io,212430,RESELLER
 thegermanemedia.com,389,DIRECT
 thegermanemedia.com,481,DIRECT
@@ -4276,9 +4367,11 @@ themediagrid.com,3aw9jb,RESELLER
 themediagrid.com,4AJU2M,DIRECT
 themediagrid.com,4AJU2M,RESELLER
 themediagrid.com,6VZ9I7,DIRECT
+themediagrid.com,7H3QAS,RESELLER
 themediagrid.com,7WYFHG,DIRECT
 themediagrid.com,8USKI6,RESELLER
 themediagrid.com,BG415O,DIRECT
+themediagrid.com,BIH5U6,RESELLER
 themediagrid.com,CIQERY,RESELLER
 themediagrid.com,DAQTOP,RESELLER
 themediagrid.com,FH3TKJ,RESELLER
@@ -4313,6 +4406,7 @@ themediagrid.com,VIY354,DIRECT
 themediagrid.com,VIY354,RESELLER
 themediagrid.com,ZVIHR5,DIRECT
 themediagrid.com,ZY4GIQ,DIRECT
+themediagrid.com,uot45z,RESELLER
 themoneytizer.com,110691,DIRECT
 themoneytizer.com,21982,DIRECT
 themoneytizer.com,84588,DIRECT
@@ -4363,6 +4457,7 @@ triplelift.com,11895,RESELLER
 triplelift.com,11895-EB,RESELLER
 triplelift.com,12157,RESELLER
 triplelift.com,12240,RESELLER
+triplelift.com,12465,RESELLER
 triplelift.com,12503,RESELLER
 triplelift.com,12507,RESELLER
 triplelift.com,12570,RESELLER
@@ -4375,6 +4470,7 @@ triplelift.com,12911-EB,RESELLER
 triplelift.com,12913,DIRECT
 triplelift.com,13252,DIRECT
 triplelift.com,13252-EB,DIRECT
+triplelift.com,13482,RESELLER
 triplelift.com,13530,RESELLER
 triplelift.com,13654,RESELLER
 triplelift.com,14073,RESELLER
@@ -4413,7 +4509,9 @@ tritondigital.com,123193,RESELLER
 tritondigital.com,41183,DIRECT
 trmqb.com,4512,DIRECT
 trustedstack.com,TS3YM7Z35,RESELLER
+trustedstack.com,TSIO6G4I5,RESELLER
 trustedstack.com,TSNC78R17,DIRECT
+trustedstack.com,TSNC78R17,RESELLER
 truvid.com,1565,DIRECT
 truvid.com,1770,DIRECT
 truvidplayer.com,1565,DIRECT
@@ -4468,6 +4566,7 @@ vi.ai,g-0091b305632b7bb4473876de6199905d0e,DIRECT
 vi.ai,g-00dc020106e5f63c61840b7dc445820b97,DIRECT
 vi.ai,g-00dc020106e5f63c61840b7dc445820b97,RESELLER
 vi.ai,g-00f44bb9f57d2bb96162c9eda0981f48c2,DIRECT
+vi.ai,g-00f44bb9f57d2bb96162c9eda0981f48c2,RESELLER
 viads.com,104975,DIRECT
 vidazoo.com,1773068026,RESELLER
 vidazoo.com,5ed509ed00b0a300153404fa,DIRECT
@@ -4534,6 +4633,7 @@ video.unrulymedia.com,2745492395,RESELLER
 video.unrulymedia.com,2823123989,DIRECT
 video.unrulymedia.com,2823123989,RESELLER
 video.unrulymedia.com,2922715733,RESELLER
+video.unrulymedia.com,297618916,RESELLER
 video.unrulymedia.com,2997140015,DIRECT
 video.unrulymedia.com,3010032404,RESELLER
 video.unrulymedia.com,3046607108,RESELLER
@@ -4547,6 +4647,7 @@ video.unrulymedia.com,336401860,RESELLER
 video.unrulymedia.com,3403014119,DIRECT
 video.unrulymedia.com,3463482822,RESELLER
 video.unrulymedia.com,347774562,RESELLER
+video.unrulymedia.com,3486482593,RESELLER
 video.unrulymedia.com,367782854,RESELLER
 video.unrulymedia.com,3728224204249146186,RESELLER
 video.unrulymedia.com,3736557092,RESELLER
@@ -4571,9 +4672,12 @@ video.unrulymedia.com,572325444,DIRECT
 video.unrulymedia.com,57651,DIRECT
 video.unrulymedia.com,579227028,RESELLER
 video.unrulymedia.com,583925374,RESELLER
+video.unrulymedia.com,586616193,RESELLER
 video.unrulymedia.com,592590137,RESELLER
 video.unrulymedia.com,609241817,RESELLER
 video.unrulymedia.com,6111915185540403805,DIRECT
+video.unrulymedia.com,6111915185540403805,RESELLER
+video.unrulymedia.com,639501697,RESELLER
 video.unrulymedia.com,76764238648089251,RESELLER
 video.unrulymedia.com,776418614052335749,RESELLER
 video.unrulymedia.com,788829884,RESELLER
@@ -4807,6 +4911,7 @@ yieldmo.com,3081538394287710485,RESELLER
 yieldmo.com,3098818686006273011,RESELLER
 yieldmo.com,3117806966060032819,RESELLER
 yieldmo.com,3123991800553873581,RESELLER
+yieldmo.com,3133660606033240149,RESELLER
 yieldmo.com,3192930039360332408,RESELLER
 yieldmo.com,3357506016601120771,RESELLER
 yieldmo.com,3377199372461613093,RESELLER
@@ -4823,5 +4928,6 @@ zetaglobal.net,591,RESELLER
 zetaglobal.net,757,RESELLER
 zetaglobal.net,762,RESELLER
 zetaglobal.net,790,DIRECT
+zetaglobal.net,891,RESELLER
 zippormedia.com,22672447847,DIRECT
 zippormedia.com,22738518951,DIRECT

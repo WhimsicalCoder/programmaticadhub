@@ -89,7 +89,6 @@ triplelift.com,8916-EB,DIRECT
 trustedstack.com,TS7V6NUX5,DIRECT
 video.unrulymedia.com,1858504412,RESELLER
 video.unrulymedia.com,3832544212,DIRECT
-video.unrulymedia.com,687806135,RESELLER
 wunderkind.co,7202,DIRECT
 xandr.com,4009,DIRECT
 yahoo.com,100031,DIRECT

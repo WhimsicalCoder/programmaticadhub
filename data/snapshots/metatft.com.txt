@@ -399,6 +399,7 @@ meitu.com,698,RESELLER
 mintegral.com,10003,RESELLER
 missena.com,SID-424516,RESELLER
 missena.com,SID-450529,DIRECT
+missena.com,SID-800453,DIRECT
 monetixads.com,mix-pub-2357925702,RESELLER
 nativo.com,5758,RESELLER
 nativo.com,5975,DIRECT

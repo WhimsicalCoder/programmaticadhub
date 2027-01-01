@@ -785,6 +785,7 @@ smartadserver.com,4734-OB,RESELLER
 smartadserver.com,4926,RESELLER
 smartadserver.com,4937,RESELLER
 smartyads.com,100034,RESELLER
+smartyads.com,21653,DIRECT
 smartyads.com,478,RESELLER
 smilewanted.com,3664,DIRECT
 smilewanted.com,3664,RESELLER

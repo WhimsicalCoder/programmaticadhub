@@ -22,6 +22,7 @@ openx.com,537119862,DIRECT
 openx.com,537149485,RESELLER
 openx.com,556665488,DIRECT
 openx.com,559680764,RESELLER
+openx.com,699226654,RESELLER
 pubmatic.com,157897,RESELLER
 pubmatic.com,158355,RESELLER
 pubmatic.com,159277,RESELLER
@@ -43,7 +44,7 @@ sharethrough.com,5772,DIRECT
 smaato.com,1100053415,RESELLER
 smartadserver.com,4537,RESELLER
 smartadserver.com,5772,DIRECT
-triplelift.com,14128,RESELLER
+triplelift.com,14128,DIRECT
 triplelift.com,9045,DIRECT
-triplelift.com,9091,RESELLER
+triplelift.com,9091,DIRECT
 video.unrulymedia.com,8958776761568691051,DIRECT
