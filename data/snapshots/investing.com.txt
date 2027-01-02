@@ -1,6 +1,4 @@
 152media.info,152M684,DIRECT
-33across.com,0010b00002Xbn7QAAR,RESELLER
-33across.com,0013300001kQj2HAAS,RESELLER
 adform.com,1846,RESELLER
 adform.com,1889,RESELLER
 adform.com,1942,RESELLER
@@ -16,10 +14,6 @@ adpone.com,4f3f47f60065773d4f40,DIRECT
 adrubi.com,adr-pub-6b324bae3c8addef0c6a3818,DIRECT
 adrubi.com,adr-pub-825134297,DIRECT
 adsmagic.com,8717016,DIRECT
-adyoulike.com,83d15ef72d387a1e60e5a1399a2b0c03,RESELLER
-adyoulike.com,bcf6c423bc90ec180005086dd9935a1b,RESELLER
-adyoulike.com,d759914f8b58659527a9a57b5a036424,RESELLER
-adyoulike.com,f1dfbb7f133fbdb25c96e7d85a5e628b,RESELLER
 amxrtb.com,105199734,RESELLER
 appnexus.com,10040,RESELLER
 appnexus.com,10264,RESELLER
@@ -42,7 +36,6 @@ bidmatic.io,b-c1454,RESELLER
 conversantmedia.com,100398,DIRECT
 conversantmedia.com,101272,RESELLER
 dianomi.com,3055,DIRECT
-e-planning.net,b37ed21aa3e45e7e,RESELLER
 easybid.it,eb_adr-061126,RESELLER
 empower.net,5dca51f0e4b073c65db866f1,DIRECT
 flashb.id,58b5cc02-96f3-5f56-bafd-17bb69b152e4,RESELLER
@@ -56,7 +49,6 @@ google.com,pub-7782545053471182,RESELLER
 google.com,pub-7983651257838282,RESELLER
 google.com,pub-8541590135395559,RESELLER
 google.com,pub-9505823743978337,RESELLER
-gumgum.com,16112,RESELLER
 improvedigital.com,2154,RESELLER
 indexexchange.com,185225,DIRECT
 indexexchange.com,187621,RESELLER

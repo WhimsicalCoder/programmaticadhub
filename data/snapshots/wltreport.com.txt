@@ -230,6 +230,9 @@ lijit.com,419488,DIRECT
 lijit.com,419488-eb,DIRECT
 lijit.com,588741,RESELLER
 lijit.com,588741-eb,RESELLER
+liveintent.com,203697,DIRECT
+liveintent.com,203698,DIRECT
+liveintent.com,203699,DIRECT
 loopme.com,11480,RESELLER
 loopme.com,11575,RESELLER
 loopme.com,14872,RESELLER

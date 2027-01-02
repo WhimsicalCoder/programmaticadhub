@@ -46,12 +46,18 @@ appnexus.com,9733,RESELLER
 aps.amazon.com,3310,DIRECT
 atlas5.co,5394,DIRECT
 awg.la,IC-001,DIRECT
+axonix.com,59204,RESELLER
 beachfront.com,14563,DIRECT
 beachfront.com,14563,RESELLER
 beachfront.com,15250,RESELLER
 behave.com,1858,DIRECT
+betweendigital.com,44098,RESELLER
 bidinfluence.com,700177,RESELLER
+bidmachine.io,1085,RESELLER
+bidmachine.io,1135,RESELLER
+bidmachine.io,1176,RESELLER
 blis.com,1259,RESELLER
+blitz.gg,562,RESELLER
 connatix.com,852647891702020,DIRECT
 connectad.io,456,RESELLER
 contextweb.com,560921,RESELLER
@@ -59,6 +65,7 @@ contextweb.com,561340,RESELLER
 conversantmedia.com,100010,DIRECT
 conversantmedia.com,100357,RESELLER
 conversantmedia.com,101273,RESELLER
+conversantmedia.com,101343,RESELLER
 conversantmedia.com,42111,RESELLER
 criteo.com,26003,DIRECT
 criteo.com,B-060407,DIRECT
@@ -70,6 +77,7 @@ dianomi.com,687,DIRECT
 didna.io,494n1p17081a,RESELLER
 districtm.io,100955,DIRECT
 districtm.io,101810,RESELLER
+driftpixel.ai,8211664501,DIRECT
 e-planning.net,83c06e81531537f4,RESELLER
 flashb.id,498c6c70-2ff8-5569-a246-2d20bd17d58f,DIRECT
 freewheel.tv,1064705,RESELLER
@@ -113,6 +121,7 @@ inmobi.com,0a9d875916034437b220eba9df2adfa3,RESELLER
 inmobi.com,64d831e7ed4840ac8ea2283745f07d75,RESELLER
 inmobi.com,7ea47bc95de442dcb5954b1c1717e855,RESELLER
 inmobi.com,c3a886ef9c614af684c33b35c92fd7f5,RESELLER
+inmobi.com,db3d339b12704479887118bedf4965c4,DIRECT
 insticator.com,9dc0dcd3-c2e6-43f3-a7e7-61eed661006c,DIRECT
 insticator.com,a78e40a6-21d9-4d7a-92b6-6cf278e55862,DIRECT
 insticator.com,f2ff22ea-9f29-4053-974c-2cda89954d3f,RESELLER
@@ -130,6 +139,7 @@ lijit.com,65426,DIRECT
 lijit.com,65426-eb,DIRECT
 lockerdome.com,8446544659752193,DIRECT
 loopme.com,11186,RESELLER
+loopme.com,11414,RESELLER
 loopme.com,11637,RESELLER
 loopme.com,12733,RESELLER
 media.net,8CA6VB5YL,DIRECT
@@ -142,6 +152,7 @@ media.net,8CUB46Z7R,RESELLER
 media.net,8CUP5F2LD,RESELLER
 media.net,8CUTXFTRK,RESELLER
 media.net,8CUUWGC8M,DIRECT
+mintegral.com,10003,RESELLER
 minutemedia.com,01hxc4c8kh7s,RESELLER
 mobfox.com,82187,RESELLER
 nativo.com,5711,RESELLER
@@ -216,6 +227,7 @@ pubmatic.com,164187,RESELLER
 pubmatic.com,166748,RESELLER
 pubmatic.com,166832,RESELLER
 pubmatic.com,52041,DIRECT
+pubnative.net,1009046,RESELLER
 resetdigital.co,210,RESELLER
 rhythmone.com,1644621255,DIRECT
 rhythmone.com,2698508172,DIRECT
@@ -264,6 +276,7 @@ sharethrough.com,UvcAx8IL,RESELLER
 sharethrough.com,ZyFU6AWv,RESELLER
 sharethrough.com,caf7e432,DIRECT
 sharethrough.com,xz7QjFBY,RESELLER
+smaato.com,1100058938,RESELLER
 smartadserver.com,1692,RESELLER
 smartadserver.com,2491,RESELLER
 smartadserver.com,3050,RESELLER
@@ -302,11 +315,13 @@ themediagrid.com,DQ6AMB,RESELLER
 themediagrid.com,DXW9CT,RESELLER
 themediagrid.com,IRK975,RESELLER
 themediagrid.com,N71MIF,RESELLER
+themediagrid.com,OD62J8,RESELLER
 themediagrid.com,OEXP61,DIRECT
 themediagrid.com,TR634Q,DIRECT
 themediagrid.com,UOT45Z,RESELLER
 triplelift.com,12200,RESELLER
 triplelift.com,13482,RESELLER
+triplelift.com,14680,RESELLER
 triplelift.com,14797,RESELLER
 triplelift.com,14797-EB,RESELLER
 triplelift.com,14829,RESELLER

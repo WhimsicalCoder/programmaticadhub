@@ -8,6 +8,7 @@ adtonos.com,PUB182938064,RESELLER
 amplifier.audio,PUB182938064,RESELLER
 appnexus.com,1577,RESELLER
 appnexus.com,7265,RESELLER
+google.com,pub-8830453868332036,DIRECT
 improvedigital.com,2734,RESELLER
 katzdigital.com,318,RESELLER
 katzdigital.com,80,RESELLER

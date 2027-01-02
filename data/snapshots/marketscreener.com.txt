@@ -1624,6 +1624,7 @@ pubmatic.com,159463,RESELLER
 pubmatic.com,159477,RESELLER
 pubmatic.com,159668,RESELLER
 pubmatic.com,159727,RESELLER
+pubmatic.com,159855,DIRECT
 pubmatic.com,159855,RESELLER
 pubmatic.com,159892,RESELLER
 pubmatic.com,159950,RESELLER

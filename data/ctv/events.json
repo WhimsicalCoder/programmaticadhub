@@ -12,5 +12,8 @@
 {"add": [["pubmatic.com", "161171", "RESELLER", "agenticX"]], "date": "2026-12-31", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "PubMatic", "pub": "ondemandkorea.com", "rem": [], "seen": "2026-12-30", "size": 0},
 {"add": [["sonobi.com", "e128791470", "RESELLER", "agenticX"]], "date": "2026-12-31", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "Sonobi", "pub": "ondemandkorea.com", "rem": [], "seen": "2026-12-30", "size": 0},
 {"add": [], "date": "2026-12-31", "direct": false, "kind": "lines", "n_add": 0, "n_rem": 1, "partner": "theagenticx.ai", "pub": "ondemandkorea.com", "rem": [["theagenticx.ai", "689364", "RESELLER", null]], "seen": "2026-12-30", "size": 0},
-{"add": [["inmobi.com", "d88cb34104224146aa16dfd2914ec240", "RESELLER", "VideoElephant"]], "date": "2026-12-31", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "InMobi", "pub": "play.works", "rem": [], "seen": "2026-12-30", "size": 0}
+{"add": [["inmobi.com", "d88cb34104224146aa16dfd2914ec240", "RESELLER", "VideoElephant"]], "date": "2026-12-31", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "InMobi", "pub": "play.works", "rem": [], "seen": "2026-12-30", "size": 0},
+{"add": [["selectmedia.asia", "l0p95a31e427dc0a87017lz8", "RESELLER", "Redmob"]], "date": "2027-01-02", "direct": false, "kind": "new", "n_add": 1, "n_rem": 0, "partner": "selectmedia.asia", "pub": "truecaller.com", "rem": [], "seen": "2027-01-01", "size": 0},
+{"add": [["vdo.ai", "20230", "RESELLER", "Redmob"]], "date": "2027-01-02", "direct": false, "kind": "new", "n_add": 1, "n_rem": 0, "partner": "vdo.ai", "pub": "truecaller.com", "rem": [], "seen": "2027-01-01", "size": 0},
+{"add": [["nexverse.ai", "24328", "RESELLER", "Redmob Digital - FZCO"]], "date": "2027-01-02", "direct": false, "kind": "lines", "n_add": 1, "n_rem": 0, "partner": "nexverse.ai", "pub": "truecaller.com", "rem": [], "seen": "2027-01-01", "size": 0}
 ]

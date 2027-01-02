@@ -3520,6 +3520,7 @@ nexverse.ai,24138,RESELLER
 nexverse.ai,24218,RESELLER
 nexverse.ai,24239,RESELLER
 nexverse.ai,24312,RESELLER
+nexverse.ai,24328,RESELLER
 nitrouppi.com,588928,RESELLER
 nitrouppi.com,889928,RESELLER
 nobid.io,211925,RESELLER
@@ -5067,6 +5068,7 @@ seedtag.com,674f42e4de70100007eeab9d,RESELLER
 seedtag.com,679d11fbd962b2000734922e,RESELLER
 seedtag.com,6a859b1a83a23f0007d1990a,RESELLER
 seedtag.com,6afe0340287f3c31f2e98635,RESELLER
+selectmedia.asia,l0p95a31e427dc0a87017lz8,RESELLER
 serpensx.com,SRP25080073,RESELLER
 sharethrough.com,0CDxBhsW,RESELLER
 sharethrough.com,1692,RESELLER
@@ -6333,6 +6335,7 @@ vaayamedia.com,57342,RESELLER
 vaayamedia.com,VM1116,RESELLER
 vaayamedia.com,VM1122,RESELLER
 vaayamedia.com,VM1123,RESELLER
+vdo.ai,20230,RESELLER
 velismedia.com,1137,RESELLER
 velismedia.com,725,RESELLER
 velonium.com,133428,RESELLER

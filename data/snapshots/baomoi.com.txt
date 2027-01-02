@@ -22,6 +22,7 @@ adsolut.in,15668,DIRECT
 adsolut.in,15905,DIRECT
 adsolut.in,17164,DIRECT
 adsolut.in,18051,DIRECT
+adsolut.in,18787,DIRECT
 adtelligent.com,742654,DIRECT
 advertising.com,28246,RESELLER
 adwmg.com,101195,DIRECT
@@ -297,6 +298,7 @@ playstream.media,1035,DIRECT
 playstream.media,2294,DIRECT
 playstream.media,2305,DIRECT
 playstream.media,3680,DIRECT
+playstream.media,3825,DIRECT
 playstream.media,77799,DIRECT
 playwire.com,1025119,RESELLER
 pmbmonetize.com,22655109307,RESELLER
@@ -373,6 +375,7 @@ risecodes.com,66572a3e903caf0001748cf9,DIRECT
 risecodes.com,672ca0b2468a120001c76ef9,RESELLER
 risecodes.com,67e16f676989420001405820,RESELLER
 risecodes.com,686ea3dfe2c0d50001e494e2,RESELLER
+rtbhouse.com,jmd5zfwNpT7dNOk4LDit,DIRECT
 rubiconproject.com,11006,RESELLER
 rubiconproject.com,11106,DIRECT
 rubiconproject.com,11726,RESELLER
